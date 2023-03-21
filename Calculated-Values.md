@@ -31,6 +31,9 @@ In the `JavaScript` section enter your calculation for the field you wish to dis
 
 ![value = data.myTestRadio * 10;](images/calculated_js.png)
 
+With this example you could add up an assigned value for a set of radio buttons and assign each question a weighting:
+`value = (data.questionAbc * 5) +  (data.questionDef * 5) +  (data.questionGhi * 5) +  (data.questionJkl * 5)`
+
 You can use this section to create complex calculated values using JavaScript, by referencing one or more existing fields on your form with the data `data.*` variable. You can calculate numerical values, build String values, do conditional logic and much more.
 
 If you need to know the field name for a field you wish to base a calculated value on, look at the API tab and the Property Name box for the name.
