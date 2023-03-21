@@ -19,8 +19,8 @@ value = diffInDays; // assigns the calculated number of days to the value that w
 ```
 
 For the text field that you want the calculated number of days between two dates to show on, perform the following steps:  
-1. Go into the field setting, on the data tab, expand the calculated values section, and past the code above into the javascript section.  
-2. The only thing you should have to change to make this work is to make sure that the names of your two Date Time fields match ones in the javaScript code (```startDateTime``` and ```endDateTime```).  To set those names go to the API tab of the settings for each Date Time field. 
+1. Go into the field settings, on the data tab, scroll to the bottom and expand the calculated values section, and paste the code above into the javaScript section.   
+2. The names of your two Date Time fields must match the ones in the javaScript code (```startDateTime``` and ```endDateTime```).  To set those names go to the API tab of the settings for each Date Time field. Alternatively you can modify the javaScript code to make them each match the "property name" showing on the API tab.   
 3. Save your form design and try it out in the preview mode.  
 
 _Note for developers_: It appears that the data type for the Date/Time field that returns with data.dateTime is a string. So it first has to be converted back to a date before you can simple subtract the two dates and take advantage of javaScript's automatic converting from date to number.
