@@ -12,6 +12,7 @@
   - [Example forms and features](Examples-of-CHEFS-forms-and-features)
   - [Printing from a browser](Printing-from-a-browser)
   - [Calculated values](Calculated-Values)
+  - [Calculating values with Dates](Calculating-Values-with-Dates)
   - [CDOGS template upload](CDOGS-Template-Upload)
   - [Conditional forms fields](Conditional-forms-fields)
   - [Custom default value](Custom-Default-Value)
