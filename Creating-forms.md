@@ -19,3 +19,4 @@
   - [Advanced Progress Bar](Advanced-Progress-Bar) - create an advanced progress bar to navigate between tabs or hidden components
   - [View my submissions](View-my-submissions) - how to view your own submissions for a form
   - [BC-Address-Component](BC-Address-Component) - using the BC Address Component to autocomplete BC addresses
+  - [Allow multiple submission upload](Allow-multiple-submission-upload) - Allow multiple submission upload
