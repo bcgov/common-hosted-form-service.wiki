@@ -21,3 +21,4 @@
   - [BC-Address-Component](BC-Address-Component) - using the BC Address Component to autocomplete BC addresses
   - [Allow multiple submission upload](Allow-multiple-submission-upload) - Allow multiple submission upload
   - [Copy an existing submission](Copy-an-existing-submission) - Copy an existing submission
+  - [Schedule and Reminder notification](Schedule-and-Reminder-notification) - Schedule and Reminder notification
