@@ -32,6 +32,7 @@
   - [Advanced Progress Bar](Advanced-Progress-Bar)
   - [View my submissions](View-my-submissions)
   - [BC Address Component](BC-Address-Component)
+  - [Allow multiple submission upload](Allow-multiple-submission-upload)
 - [Accessing and managing data](Accessing-and-managing-data)
   - [Populating a form design with External Data](Populating-a-form-design-with-External-Data)
   - [Generating API keys](Generating-API-Keys)
