@@ -1,8 +1,8 @@
 **On this page**
-* [Form schedule](#Form-schedule)
-* [Reminder notfications](#Reminder-notfications)
+- [Form schedule](#Form-schedule)
+- [Reminder notifications](#Reminder-notifications)
 
-## # Form schedule 
+## Form schedule 
 
 This feature allows the form designer to schedule form submissions. By enabling this feature form designer can Limit the submissions to a form by selecting Open and Close submission dates or a specific period. The schedule feature can be enabled by clicking on the "Form Submission Schedule" checkbox under the Form schedule settings on form settings. 
 
@@ -26,7 +26,7 @@ Upon closing a form, the Form designer can set a custom message for the end user
 
 ![image](https://user-images.githubusercontent.com/87393930/228071730-1f26536f-cc92-476f-8b1f-892f9d8224f7.png)
 
-# Reminder Notifications
+## Reminder Notifications
 
 Reminder notifications is a service of chefs that allows the system to send reminder emails to the submitter of a specific form during the open submission period. Generally, it sends three emails, one on the first day of opening, the second in the middle, and the last one day before the end of the period.
 
