@@ -1,6 +1,6 @@
-Table of content:
-
-
+**On this page**
+* [Form schedule](#Form-schedule)
+* [Reminder notfications](#Reminder-notfications)
 
 ## # Form schedule 
 
@@ -25,3 +25,22 @@ One advanced feature here is to set up a Repeat period, Where a Form Designer ca
 Upon closing a form, the Form designer can set a custom message for the end user as well. That can be seen on the frontend once the form gets close for a specific period. This feature can be used by clicking on the "Set custom closing message" checkbox.
 
 ![image](https://user-images.githubusercontent.com/87393930/228071730-1f26536f-cc92-476f-8b1f-892f9d8224f7.png)
+
+# Reminder Notifications
+
+Reminder notifications is a service of chefs that allows the system to send reminder emails to the submitter of a specific form during the open submission period. Generally, it sends three emails, one on the first day of opening, the second in the middle, and the last one day before the end of the period.
+
+We have three types of form schedules that trigger reminder emails:
+
+1. form without an End Date
+1. form with a Start and End Date
+1. form with a Repeat Section
+
+When the form has no end date, we send only one email the first, but if the date is after the current date.
+
+When the form has a start and end date or a repeat period, we send three emails, but according to the length of the period. For example, if the date is less than three days, we send only one email the first. If it is between 4-6 days, we send two emails, the first and the last. If the period is more than six days, we send three emails, one at the start, one in the middle and the day before the end of the period. 
+
+**What is a period?**
+
+It is a moment when a form is open for submission, containing a start date and an end date. There are two types of periods. A simple one includes only a start and end date. The second one also has a start and end date but repeats according to an interval. 
+
