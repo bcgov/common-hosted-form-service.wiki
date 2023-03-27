@@ -36,7 +36,7 @@ We have three types of form schedules that trigger reminder emails:
 1. form with a Start and End Date
 1. form with a Repeat Section
 
-When the form has no end date, we send only one email the first, but if the date is after the current date.
+When the form has no end date, we send only one the first email, but if the date is after the current date.
 
 When the form has a start and end date or a repeat period, we send three emails, but according to the length of the period. For example, if the date is less than three days, we send only one email the first. If it is between 4-6 days, we send two emails, the first and the last. If the period is more than six days, we send three emails, one at the start, one in the middle and the day before the end of the period. 
 
