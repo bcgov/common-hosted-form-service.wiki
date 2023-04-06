@@ -5,7 +5,7 @@
 * [Data storage](#Data-storage)
 
 ## Privacy
-It's your responsibility is to comply with privacy laws governing the collection, use and disclosure of personally identifiable information. 
+It's your responsibility to comply with privacy laws governing the collection, use and disclosure of personally identifiable information. 
 
 Access to the CHEFS form designer tool does not grant you permission to collect, use or disclose any personal information. Before publishing or distributing your form, you must discuss the intention of the form with your [Ministry Privacy Officer](https://www2.gov.bc.ca/gov/content?id=A749F080FC794D82A2CBD96BABA2ABEC) and complete assessments as required.
 
