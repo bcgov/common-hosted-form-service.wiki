@@ -43,7 +43,7 @@ This section explains what each of the states does, which states it can transiti
 
 The implicit `Draft` "status" is the state in which a user or a set of users are actively working on their form submission PRIOR to submitting it to staff. While there are four official states, this implicit 5th state is a user-facing only "status". Upon initial draft save, the creator of that draft will be granted `submission_create`, `submission_read`, `submission_update` and `submission_delete` permissions.
 
-While a submission is in the draft state, anyone who has `submission_read` and `submission_update` permisions will be able to read and edit the draft at will, as well as be able to invite other users to collaborate on the draft. These new collaborators will also be granted `submission_read` and `submission_update` permissions. Note that at this time, staff do not have `submission_read` permissions to this specific draft, and therefore will not be aware of this draft's existence.
+While a submission is in the draft state, anyone who has `submission_read` and `submission_update` permissions will be able to read and edit the draft at will, as well as be able to invite other users to collaborate on the draft. These new collaborators will also be granted `submission_read` and `submission_update` permissions. Note that at this time, staff do not have `submission_read` permissions to this specific draft, and therefore will not be aware of this draft's existence.
 
 Once a draft transitions to `Submitted` state, all users associated to this specific submission will lose `submission_update` and `submission_delete` permissions should they have them, as the submission is no longer an editable draft after submission.
 
