@@ -35,6 +35,7 @@
   - [Allow multiple submission upload](Allow-multiple-submission-upload)
   - [Schedule and Reminder notification](Schedule-and-Reminder-notification)
   - [Copy an existing submission](Copy-an-existing-submission)
+  - [Allow multiple draft upload](Allow-multiple-draft-upload)
 - [Accessing and managing data](Accessing-and-managing-data)
   - [Populating a form design with External Data](Populating-a-form-design-with-External-Data)
   - [Generating API keys](Generating-API-Keys)
