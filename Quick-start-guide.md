@@ -45,7 +45,7 @@ When you drag a text field onto the form you will see this dialog screen.
 
 ![Text Field](images/text_field.png)
 
-**Note**: The form builder has specific components for **Email’**, **Phone** or **Number** form fields. They look like the standard ‘text’ field, but the validation rules and appearance are slightly different and will help ensure the data you collect is in the right format.
+**Note**: The form builder has specific components for **Email**, **Phone** or **Number** form fields. They look like the standard ‘text’ field, but the validation rules and appearance are slightly different and will help ensure the data you collect is in the right format.
 
 ![Custom Text Fields for Phone, Email and more](images/note.png)
 
