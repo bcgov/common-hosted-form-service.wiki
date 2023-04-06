@@ -7,9 +7,9 @@
 
 You can print any CHEFS form straight from your browser. You can go to the "File" menu in most browsers and click print or press ctrl + P (Windows) cmd + P (Mac). However, it might depend on your browser.
 
-If you are reviewing submission and want to print the results without the notes and status, use the "Print" icon in the upper right.
+If you are reviewing a submission and want to print the results without the notes and status, use the "Print" icon in the upper right.
 
-Then in the "Download Options" window, click on "BROWER PRINT."
+Then in the "Download Options" window, click on "BROWSER PRINT."
 
 ![Submission Print](images/print_browser.png) 
 
