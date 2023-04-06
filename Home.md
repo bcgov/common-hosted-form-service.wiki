@@ -31,17 +31,17 @@ To start creating forms, you can [watch a series of short videos](https://www.yo
 CHEFS is a free service that is available to all B.C. government employees and contractors.
 
 ## Privacy and data storage
-It's your responsibility is to comply with privacy laws governing the collection, use and disclosure of personally identifiable information.
+It's your responsibility to comply with privacy laws governing the collection, use and disclosure of personally identifiable information.
 
 [Learn more about CHEFS privacy and data collection](Privacy-and-data-collection)
 
 ## Product development
 Review our [product roadmap](product-roadmap) to see what features are upcoming for CHEFS.
 
-If you or your team is interested in contributing to the project. You can fork our code base and contribute new features. For more details, please see the [CHEFS ReadMe](https://github.com/bcgov/common-hosted-form-service/blob/master/README.md) to host your own.
+If you or your team is interested in contributing to the project, you can fork our code base and contribute new features. For more details, please see the [CHEFS ReadMe](https://github.com/bcgov/common-hosted-form-service/blob/master/README.md) to host your own.
 
 ## Feature requests
-Do you have a feature request for CHEFS? Post your ideas, leave a comment or vote on our [Fider board](https://chefs-fider.apps.silver.devops.gov.bc.ca/). Your participation will help us decided on what to build next.
+Do you have a feature request for CHEFS? Post your ideas, leave a comment or vote on our [Fider board](https://chefs-fider.apps.silver.devops.gov.bc.ca/). Your participation will help us decide on what to build next.
 
 ## Contact us
 You also can reach out to the CHEFS team directly at [submit.digital@gov.bc.ca](mailto:submit.digital@gov.bc.ca).
