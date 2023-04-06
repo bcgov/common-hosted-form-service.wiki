@@ -22,3 +22,5 @@
   - [Allow multiple submission upload](Allow-multiple-submission-upload) - Allow multiple submission upload
   - [Copy an existing submission](Copy-an-existing-submission) - Copy an existing submission
   - [Schedule and Reminder notification](Schedule-and-Reminder-notification) - Schedule and Reminder notification
+  - [Allow multiple draft upload](Allow-multiple-draft-upload) - Allow multiple draft upload
+
