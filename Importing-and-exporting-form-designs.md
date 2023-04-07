@@ -1,4 +1,4 @@
-Learn how to import at template into the form designer.
+Learn how to import a template into the form designer.
 
 On this page:
 * [Import a form design](#import-a-form-design)
@@ -9,7 +9,7 @@ At the top of the form designer there are tools to help save and manage the form
 ![](images/import_export_tools.png)
 
 ## Import a form design
-To import an example, form or one of your own exported forms:
+To import an example form, or one of your own exported forms:
 
 1. Hit the 'Import' button
 2. Find the JSON file on your computer
