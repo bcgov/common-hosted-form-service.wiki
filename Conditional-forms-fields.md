@@ -46,5 +46,5 @@ The checkbox component will return a `true` or `false`. There is no need to comp
 > Try a working example<br>
 > [View example](https://submit.digital.gov.bc.ca/app/form/submit?f=9bc36ebf-c6c3-4f5a-9a8d-ea9e8acb0ded)
 
-> Download this example file and [import](Import-Export) it into your design<br>
+> Download this example file and [import](Importing-and-exporting-form-designs) it into your design<br>
 > [example_conditional_logic_schema.json](examples/example_conditional_logic_schema.json)
