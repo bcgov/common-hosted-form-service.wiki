@@ -14,7 +14,7 @@ This example uses sample colour JSON data stored in an initial select list. A us
 
 Enter JSON data on the Data tab for the first select list. 
 * Data > Data Source Type: Raw JSON
-* Data > Item Type: `<span>{{ item.type }}</span>`<br>Use the appropritate JSON key. The example below uses `type`.<br>![](images/dynamic_json.png)
+* Data > Item Type: `<span>{{ item.type }}</span>`<br>Use the appropriate JSON key. The example below uses `type`.<br>![](images/dynamic_json.png)
 * API > Property Name: `colourType`
 * If done correctly, the preview window will show the JSON data in the select list drop-down.
 
@@ -37,7 +37,7 @@ Use JavaScript to format data, for example the rgba array can be joined with com
 * Data > Calculated Value: `value = data.colourChoice.code.rgba.join() || "undefined";`
 
 ### Conditional logic
-Show and hide form fields with [conditional logic](Conditional-Forms).
+Show and hide form fields with [conditional logic](Conditional-forms-fields).
 
 ## Examples
 > Try a working example<br>
