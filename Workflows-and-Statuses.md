@@ -47,7 +47,7 @@ As a CHEFS administrator, you can send a submission to one of your team members 
 
 ![](images/status-assigned.png)
 
-To find your team member, start typing their name into the "Assign to" box that appears. If they do not appear in the list you will have to add them to your [administration team](bcgov/common-hosted-form-service/wiki/Managing-admin-teams).
+To find your team member, start typing their name into the "Assign to" box that appears. If they do not appear in the list you will have to add them to your [administration team](Managing-admin-teams).
 
 You also can send a message to the assignee by clicking on the "Attach Comment to Email" box and adding a message in the text field that appears.
 
