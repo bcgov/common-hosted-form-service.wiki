@@ -13,6 +13,7 @@
   - [Printing from a browser](Printing-from-a-browser)
   - [Calculated values](Calculated-Values)
   - [Calculating values with Dates](Calculating-Values-with-Dates)
+  - [Day versus Date/Time](Day-versus-Date-Time)
   - [CDOGS template upload](CDOGS-Template-Upload)
   - [Conditional forms fields](Conditional-forms-fields)
   - [Custom default value](Custom-Default-Value)
