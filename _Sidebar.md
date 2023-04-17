@@ -33,7 +33,6 @@
   - [Advanced Progress Bar](Advanced-Progress-Bar)
   - [View my submissions](View-my-submissions)
   - [BC Address Component](BC-Address-Component)
-  - [Allow multiple submission upload](Allow-multiple-submission-upload)
   - [Schedule and Reminder notification](Schedule-and-Reminder-notification)
   - [Copy an existing submission](Copy-an-existing-submission)
   - [Allow multiple draft upload](Allow-multiple-draft-upload)
