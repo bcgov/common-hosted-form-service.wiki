@@ -1,13 +1,18 @@
-![image](https://user-images.githubusercontent.com/87393930/233500001-d4a44298-b7ce-4282-80b4-4cab26999e34.png)
+# On this page:
 
-# **On this page:**
 * [File Upload](#File-Upload)    
 * [Business Name Search](#Business-Name-Search)
 * [BC Address](#BC-Address)
 
 
+![image](https://user-images.githubusercontent.com/87393930/233500001-d4a44298-b7ce-4282-80b4-4cab26999e34.png)
+
+
+
 
 ## File Upload
+
+
 The CHEFS form builder has a 'File Upload' component. This allows someone to attach files or documents when submitting the form.
 
 In this section:
@@ -30,4 +35,14 @@ In this section:
 
 Files uploaded via a CHEFS form are saved to a designated space in **Object storage**. The Object Storage Service is for Ministry and Greater Public Sector clients to store data as objects using standard protocols including S3, NFS, and HTTP. It provides a scalable, secure, fully managed object storage platform with high availability and enterprise features.
 ## Business Name Search
+The "Business Name Search" auto-complete feature is a useful component that allows you to quickly find organizations by their name, business number, or BC Registries ID. The auto-complete feature helps save time and effort by eliminating the need to type out the full name or number of the organization you are searching for. Instead, you can select the suggested match from the drop-down list and find the organization you are looking for in seconds.
+![Business name search](https://user-images.githubusercontent.com/87393930/233700840-e2321100-4238-4166-a2c6-1015b9e37107.png)
+
 ## BC Address
+The BC Address auto-complete component is a preconfigured feature designed to help you quickly find BC addresses. As you enter your query, the tool generates a drop-down list of suggested matches, allowing you to easily select an option and save time and effort that would have been spent typing out the complete address.
+
+This is a preconfigured component. Please note that users can only change the 'Params' details as indicated in the following image. Please visit this link for more information: [Geocoder Developer Toolkit](https://bcgov.github.io/ols-devkit/examples/address_autocomplete.html)
+
+![image](https://user-images.githubusercontent.com/87393930/233701194-23fa8000-0724-41af-bdc6-c810ef2f84ab.png)
+
+![image](https://user-images.githubusercontent.com/87393930/233701390-9216fb67-b90c-4120-aa10-ed0a4354f0fe.png)
