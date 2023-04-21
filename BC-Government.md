@@ -40,6 +40,7 @@ Files uploaded via a CHEFS form are saved to a designated space in **Object stor
 **[Back to top](#top)**
 
 The "Business Name Search" auto-complete feature is a useful component that allows you to quickly find organizations by their name, business number, or BC Registries ID. The auto-complete feature helps save time and effort by eliminating the need to type out the full name or number of the organization you are searching for. Instead, you can select the suggested match from the drop-down list and find the organization you are looking for in seconds.
+
 ![Business name search](https://user-images.githubusercontent.com/87393930/233700840-e2321100-4238-4166-a2c6-1015b9e37107.png)
 
 ## BC Address 
