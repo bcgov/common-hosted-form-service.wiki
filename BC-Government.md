@@ -17,9 +17,6 @@
 
 
 With the CHEFS form builder, you have access to the 'File Upload' component, which enables you to attach files or documents to the form while submitting it. The maximum file size that can be uploaded using this component is 25MB, and all the files submitted through the form are securely stored in a designated Object storage space.
-In this section:
-* [Configuration options](#Configuration-options)
-* [File Storage](#File-storage)
 
 ![File Upload Component](images/file-upload-1.png)
 
