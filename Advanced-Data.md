@@ -60,7 +60,7 @@ If you require a high volume of columns in your Data Grid, we suggest that you o
 > You can also download an example file and [import](Importing-and-exporting-form-designs) it into your design to test out columns in the Data Grid<br>
 > Example: [advanced-data-grid.json](examples/advanced-data-grid.json)
 
-## Examples
+### Examples
 > Try a working example:<br>
 > [View simple example](https://submit.digital.gov.bc.ca/app/form/submit?f=c07fb298-afce-41c5-8f53-8bb838546347)<br>
 > [View advanced example](https://submit.digital.gov.bc.ca/app/form/submit?f=285efa0d-e3d7-457c-9d34-67a9719cac1c)
@@ -70,7 +70,7 @@ If you require a high volume of columns in your Data Grid, we suggest that you o
 > Advanced: [advanced-data-grid.json](examples/advanced-data-grid.json)
 
 
-## Edit Grid
+### Edit Grid
 **[Back to top](#top)**
 
 The Edit Grid replicates a table-like structure when it comes to the capture and display of form data. Users can add multiple components inside the Edit Grid. Additionally, any number of grids can be added within a form, which is especially useful when needing the ability to add or duplicate multiple fieldsets. There is also flexibility in how the Edit Grid data rows are saved and displayed to the end user.
