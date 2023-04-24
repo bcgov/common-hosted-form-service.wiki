@@ -14,6 +14,8 @@
 ## Hidden
 **[Back to top](#top)**
 
+
+
 The Hidden component is more of an open-ended tool to be used within the form or application.  While there is no front-end widget or display for hidden components, the component will be visible within the form builder. The Hidden component can handle behind-the-scenes calculations or logic needed to facilitate more advanced workflows on your form or application.
 
 ## Container
