@@ -34,11 +34,6 @@ Data Grids allow users to add a grouping of components on a line item grid. User
 You can create multiple rows of data to create a set of Data points.
 Use the Data Grid Component in the Form Builder to start creating new rows.
 
-In this section:
-* [Data grids](#data-grids)
-* [Tips](#tips)
-* [Examples](#examples)
-
 Drag and drop a `Data Grid` Component into the designer.
 
 ![](images/data-grid-drag.png)
