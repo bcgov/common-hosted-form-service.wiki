@@ -53,7 +53,7 @@ Once you have populated all of the columns that you want for this Data Grid, you
 
 ![](images/data-grid-add.png)
 
-## Tips
+### Tips
 
 If you require a high volume of columns in your Data Grid, we suggest that you organize your Components within your Data Grid by inserting additional Columns to organize all of the Data.
 
@@ -70,7 +70,7 @@ If you require a high volume of columns in your Data Grid, we suggest that you o
 > Advanced: [advanced-data-grid.json](examples/advanced-data-grid.json)
 
 
-### Edit Grid
+## Edit Grid
 **[Back to top](#top)**
 
 The Edit Grid replicates a table-like structure when it comes to the capture and display of form data. Users can add multiple components inside the Edit Grid. Additionally, any number of grids can be added within a form, which is especially useful when needing the ability to add or duplicate multiple fieldsets. There is also flexibility in how the Edit Grid data rows are saved and displayed to the end user.
