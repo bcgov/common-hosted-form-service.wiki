@@ -39,6 +39,7 @@ Drag and drop a `Data Grid` Component into the designer.
 ![](images/data-grid-drag.png)
 
 Add other components into the Data Grid's columns to populate the rows of the Data Grid.
+
 ![](images/data-grid-columns.png)
 
 Once you have populated all of the columns that you want for this Data Grid, you can save your form to test it out. You will simply be able to click the `+ Add Another` when filling out the form.
