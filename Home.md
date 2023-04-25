@@ -28,7 +28,7 @@ To start creating forms, you can [watch a series of short videos](https://www.yo
 * If you want to host your own version of CHEFS, please follow our [CHEFS ReadMe](https://github.com/bcgov/common-hosted-form-service/blob/master/README.md)
 
 ## Cost
-CHEFS is a free service that is available to all B.C. government employees and contractors.
+CHEFS is a free service available to all B.C. government employees and contractors.
 
 ## Privacy and data storage
 It's your responsibility to comply with privacy laws governing the collection, use and disclosure of personally identifiable information.
