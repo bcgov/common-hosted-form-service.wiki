@@ -1,3 +1,6 @@
+[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Capabilities](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Capabilities) > [Data Management](https://github.com/bcgov/common-hosted-form-service/wiki/Data-Management) >  [**Sending to an external systems**](https://github.com/bcgov/common-hosted-form-service/wiki/Offline-mode)
+***
+
 CHEFS forms can be used to save data into the CHEFS backend by default, but can also be modified to POST the data to an external (open) API if desired.
 
 >Note: this functionality can only be used for open (unsecured) API endpoints. Never put secure credentials in a form control, as a user would be able to inspect their browser and access those credentials
