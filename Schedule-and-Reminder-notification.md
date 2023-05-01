@@ -30,6 +30,7 @@ Upon closing a form, the Form designer can set a custom message for the end user
 ![image](https://user-images.githubusercontent.com/87393930/228071730-1f26536f-cc92-476f-8b1f-892f9d8224f7.png)
 
 ## Reminder Notifications
+**[Back to top](#top)**
 
 Reminder notifications is a service of chefs that allows the system to send reminder emails to the submitter of a specific form during the open submission period. Generally, it sends three emails, one on the first day of opening, the second in the middle, and the last one day before the end of the period.
 
