@@ -39,3 +39,5 @@
 
 
 <a href="http://google.com" target="_blank">Example Link</a>
+
+<a href="http://google.com" onclick="window.open(this.href,'_blank');return false;">Example Link</a>
