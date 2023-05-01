@@ -108,7 +108,6 @@ While a submission is in the draft state, anyone who has `submission_read` and `
 Once a draft transitions to `Submitted` state, all users associated to this specific submission will lose `submission_update` and `submission_delete` permissions should they have them, as the submission is no longer an editable draft after submission.
 
 ### Submitted
-**[Back to top](#top)**
 
 The `Submitted` status indicates that a submission has been submitted to staff for review. While a submission is in submitted state, only staff users are able to manipulate the submission, by virtue of staff being a member of the form's team. Staff users are implicitly granted `submission_read` and `submission_update` permissions for all submissions for the form they are associated with.
 
