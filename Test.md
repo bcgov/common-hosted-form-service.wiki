@@ -23,6 +23,6 @@
 
 
 
-<a href="https://chat.developer.gov.bc.ca/channel/common-components" target="_blank">
+<a href="https://chat.developer.gov.bc.ca/channel/common-components"target="_blank">
   <img src="https://user-images.githubusercontent.com/87393930/234963947-1e93153f-4ce2-4ffc-b2b4-15e18a6db2e4.png" alt="Image description">
 </a> 
