@@ -1,9 +1,6 @@
 [Home](https://github.com/bcgov/common-hosted-form-service/wiki)> [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components)  > [Form Builder Components](https://github.com/bcgov/common-hosted-form-service/wiki/Form-Builder-Components) > **[Advanced Data](https://github.com/bcgov/common-hosted-form-service/wiki/Advanced-Data)**
 ***
 
-
-# On this page:
-
 * [Hidden](#Hidden)    
 * [Container](#Container)
 * [Data Map](#Data-Map)
