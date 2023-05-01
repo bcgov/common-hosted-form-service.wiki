@@ -54,6 +54,7 @@ Below is a rough outline of the features that we are targeting for CHEFS.
 Bug Fixes
 
 * [x] The column selection filter in the submissions page now properly saves and loads previously selected columns
+* [x] Error when retrieving forms if the request did not include a createdAt property that was an array of dates
 
 ## v1.4.0 - New Sidebar, Features and Bug Fixes
 **[Back to top](#top)**
