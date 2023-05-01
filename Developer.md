@@ -1,4 +1,4 @@
-[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [**Developer**](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components)
+[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [**Developer**](https://github.com/bcgov/common-hosted-form-service/wiki/Developer)
 ***
 
 * [Local CHEFS Instance Setup](Local-CHEFS-Instance-Setup)
