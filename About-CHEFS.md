@@ -16,6 +16,7 @@
 * [Contact us](#Contact-us)
 
 ## What is CHEFS?
+**[Back to top](#top)**
 
 The Common Hosted Form Service (CHEFS) is Web-based application for creating Web forms and managing the data you collect.
 
@@ -37,6 +38,7 @@ The Common Hosted Form Service (CHEFS) is Web-based application for creating Web
 - Downloading your submissions using a PDF template
 
 ## Features
+**[Back to top](#top)**
 
 A user-friendly, hosted service for teams to create and publish their own web forms. Some of CHEFS features include:
 * Drag and drop form fields into custom layouts
@@ -47,6 +49,8 @@ A user-friendly, hosted service for teams to create and publish their own web fo
 [Learn more about the CHEFS features](Overview)
 
 ## Getting started and support
+**[Back to top](#top)**
+
 To start creating forms, you can [watch a series of short videos](https://www.youtube.com/playlist?list=PL9CV_8JBQHirsQAShw45PZeU1CkU88Q53) on how to build your first form, or follow our [Quick start guide](Quick-Start-Guide). For more advanced questions CHEFS, please review our:
 
 * [Creating forms](Creating-forms) - learn about some of the different features in CHEFS
@@ -54,20 +58,30 @@ To start creating forms, you can [watch a series of short videos](https://www.yo
 * If you want to host your own version of CHEFS, please follow our [CHEFS ReadMe](https://github.com/bcgov/common-hosted-form-service/blob/master/README.md)
 
 ## Cost
+**[Back to top](#top)**
+
 CHEFS is a free service available to all B.C. government employees and contractors.
 
 ## Privacy and data storage
+**[Back to top](#top)**
+
 It's your responsibility to comply with privacy laws governing the collection, use and disclosure of personally identifiable information.
 
 [Learn more about CHEFS privacy and data collection](Privacy-and-data-collection)
 
 ## Product development
+**[Back to top](#top)**
+
 Review our [product roadmap](product-roadmap) to see what features are upcoming for CHEFS.
 
 If you or your team is interested in contributing to the project, you can fork our code base and contribute new features. For more details, please see the [CHEFS ReadMe](https://github.com/bcgov/common-hosted-form-service/blob/master/README.md) to host your own.
 
 ## Feature requests
+**[Back to top](#top)**
+
 Do you have a feature request for CHEFS? Post your ideas, leave a comment or vote on our [Fider board](https://chefs-fider.apps.silver.devops.gov.bc.ca/). Your participation will help us decide on what to build next.
 
 ## Contact us
+**[Back to top](#top)**
+
 You also can reach out to the CHEFS team directly at [submit.digital@gov.bc.ca](mailto:submit.digital@gov.bc.ca).
