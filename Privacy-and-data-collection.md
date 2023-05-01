@@ -1,4 +1,5 @@
-**On this page:**
+[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Capabilities](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Capabilities) > [Data Management](https://github.com/bcgov/common-hosted-form-service/wiki/Data-Management) >  [**Privacy and data collection**](https://github.com/bcgov/common-hosted-form-service/wiki/Populating-a-form-design-with-External-Data)
+***
 
 * [Privacy](#Privacy)
 * [Surveys and privacy](#Surveys-and-privacy)
