@@ -1,4 +1,4 @@
-[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components)>**[Examples of CHEFS forms and features](https://github.com/bcgov/common-hosted-form-service/wiki/Form-Builder-Components)** 
+[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components)>**[Examples of CHEFS forms and features](https://github.com/bcgov/common-hosted-form-service/wiki/Examples-of-CHEFS-forms-and-features)** 
 ***
 
 ## CHEFS forms in action
