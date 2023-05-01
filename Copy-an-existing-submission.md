@@ -1,4 +1,5 @@
-
+[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Capabilities](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Capabilities) >**[**CHEFS functionalities**](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-functionalities)** 
+***
 This feature allows submitters to create new submissions from previous ones. By creating new submissions from existing ones, the user can copy all the previous values for the fields enabled with “Allow value propagation”. All the form fields enabled with this option can be copied over to new submission.
 
 This is how a Form designer can Enable this feature from Form Functionality.
