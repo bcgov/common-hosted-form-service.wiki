@@ -20,7 +20,7 @@
 
 The Common Hosted Form Service (CHEFS) is Web-based application for creating Web forms and managing the data you collect.
 
-#### Features include:
+**Features include:**
 
 - A user-friendly **Form Designer** interface
 - **Form Versioning**
