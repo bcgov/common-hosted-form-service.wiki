@@ -48,6 +48,13 @@ Below is a rough outline of the features that we are targeting for CHEFS.
 * [ ] Multi authentication methods (ie both Business BceId and IDIR??) 
 * [ ] Pre-populate forms with idir or bceid information??
 
+## v1.5.0
+##[Back to top](#top)**
+
+Bug Fixes
+
+* [x] The column selection filter in the submissions page now properly saves and loads previously selected columns
+
 ## v1.4.0 - New Sidebar, Features and Bug Fixes
 **[Back to top](#top)**
 
