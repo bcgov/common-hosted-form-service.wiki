@@ -63,3 +63,5 @@ makeRequest(url)
 ```
 
 Add your own url for your API request and process the response within the .then() block.
+
+**[Back to top](#top)**
