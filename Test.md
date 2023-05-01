@@ -26,4 +26,4 @@
 <a href="https://github.com/bcgov/common-hosted-form-service/wiki" target="_blank"><img src="https://user-images.githubusercontent.com/87393930/234981371-a620769c-7134-48b8-a86d-0e95c8013e5f.png" alt="Image"></a>
 
 
-
+<a href="https://github.com/bcgov/common-hosted-form-service/wiki/" target="_blank" rel="noopener">Link</a>
