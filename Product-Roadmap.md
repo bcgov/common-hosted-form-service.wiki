@@ -1,3 +1,9 @@
+[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [**Product Roadmap**](https://github.com/bcgov/common-hosted-form-service/wiki/Product-roadmap)
+***
+
+
+
+
 Below is a rough outline of the features that we are targeting for CHEFS.
 
 [Post your ideas, leave a comment or vote on what CHEFS features we should build next ](https://chefs-fider.apps.silver.devops.gov.bc.ca/)
@@ -23,6 +29,7 @@ Below is a rough outline of the features that we are targeting for CHEFS.
 
 
 ## vx.x - Future plans....
+**[Back to top](#top)**
 
 * [ ] Integrate with COMS for file uploads and to allow access to attachments via the API
 * [ ] Collaborate with CITZ team to transfer ownership to them as a government wide solution
@@ -41,6 +48,7 @@ Below is a rough outline of the features that we are targeting for CHEFS.
 * [ ] Pre-populate forms with idir or bceid information??
 
 ## v1.4.0 - New Sidebar, Features and Bug Fixes
+**[Back to top](#top)**
 
 * [x] Improved documentation and tutorials
 * [x] Form Administrators are notified on status updates on forms AND can add an optional comment to submitter
@@ -75,6 +83,7 @@ Documentation
 
 
 ## v1.3.0 - Return to User
+**[Back to top](#top)**
 
 * [x] Update default print header to always show BCGov logo
 * [x] Return submission to submitter for edits
@@ -82,6 +91,7 @@ Documentation
 * [x] Expose JWT Token data to Formio components
 
 ## v1.2.0 - Integrations
+**[Back to top](#top)**
 
 * [x] Access form data from external web application
 * [x] Generate pdf/xls/doc of submission and reports
@@ -89,6 +99,7 @@ Documentation
 
 
 ## v1.1.0 - Drafts, Invitations, and Edit support
+**[Back to top](#top)**
 
 User Improvements
 
@@ -109,6 +120,7 @@ Other Improvements
 * [x] Convert application to JSON logging
 
 ## v1.0.0 - MVP: Publishing, Uploads and Status Management
+**[Back to top](#top)**
 
 * [x] Publish and unpublish a form
 * [x] Attach a document [Authenticated (IDIR) only]
@@ -118,6 +130,7 @@ Other Improvements
 * [x] OpenAPI and documentation
 
 ## v0.2.0 - Beta - Form Editing and Management
+**[Back to top](#top)**
 
 * [x] Edit form and save new version
 * [x] Manage form team members and access
@@ -127,6 +140,7 @@ Other Improvements
 * [x] Public (anonymous) form submissions
 
 ## v0.1.0 - Alpha - Functional Submissions
+**[Back to top](#top)**
 
 * [x] View submission page styled without the app navigation header
 * [x] Styling fixes for accessibility
@@ -139,6 +153,7 @@ Other Improvements
 * [x] Disclaimer and Statement of Responsibility for Users
 
 ## v0.0.1 - Alpha - Initial Proof of Concept
+**[Back to top](#top)**
 
 * [x] View list of forms you have some access on  
 * [x] Create a new form  
