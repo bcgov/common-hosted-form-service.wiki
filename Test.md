@@ -32,4 +32,10 @@
 
 <a href=  "http://google.com/" target="_blank">Hello, google!</a>
 
-[go](http://google.com) {target="_blank"rel=noopener")
+`<a href="https://www.example.com" target="_blank"><img src="image.jpg" alt="Image"></a>
+`
+
+[Example Link](https://www.example.com){:target="_blank"}
+
+
+<a href="http://google.com" target="_blank">Example Link</a>
