@@ -1,4 +1,4 @@
-[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Capabilities](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Capabilities) > [Data Management](https://github.com/bcgov/common-hosted-form-service/wiki/Data-Management) >  [**Importing data into CHEFS**](https://github.com/bcgov/common-hosted-form-service/wiki/Generating-API-keys)
+[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Capabilities](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Capabilities) > [Data Management](https://github.com/bcgov/common-hosted-form-service/wiki/Data-Management) >  [**Importing data into CHEFS**](https://github.com/bcgov/common-hosted-form-service/wiki/Importing-data-into-CHEFS)
 ***
 
 There is no bulk upload feature in CHEFS. If you want to add submissions into CHEFS that you collected through other means, you can use the API. 
