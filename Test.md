@@ -27,3 +27,7 @@
 
 
 <a href="https://github.com/bcgov/common-hosted-form-service/wiki/" target="_blank" rel="noopener">Link</a>
+
+[my-link]: http://google.com
+
+<a href=  "http://google.com/" target="_blank">Hello, google!</a>
