@@ -1,3 +1,7 @@
+[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Capabilities](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Capabilities) >[CHEFS functionalities](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-functionalities) > [**Allow multiple draft upload**](https://github.com/bcgov/common-hosted-form-service/wiki/Allow-multiple-draft-upload)
+***
+
+
 In the event that someone has deleted a submission for a form version, you can restore the submission if you are a form owner.
 
 For example, if a user deletes a form submission:
