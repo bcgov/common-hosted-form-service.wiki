@@ -6,7 +6,10 @@
   [![Group 1731](https://user-images.githubusercontent.com/87393930/234980474-16c92a7c-2735-46e6-8ef3-2eb2de55ae23.png) ](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Capabilities)
 
  [![Group 1731](https://user-images.githubusercontent.com/87393930/234980631-5f27e0b8-0108-40fe-aae7-9214c2558f87.png) ](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components) 
-[![Group 1731](https://user-images.githubusercontent.com/87393930/234985005-9b80716e-04e9-4206-a54a-618aae807b92.png) ](https://github.com/bcgov/common-hosted-form-service/wiki/Developer)[![Group 1731](https://user-images.githubusercontent.com/87393930/234982954-3c7ccedf-2390-429a-b2e3-142d7050a3fb.png) ](https://chefs-fider.apps.silver.devops.gov.bc.ca/)
+[![Group 1731](https://user-images.githubusercontent.com/87393930/234985005-9b80716e-04e9-4206-a54a-618aae807b92.png) ](https://github.com/bcgov/common-hosted-form-service/wiki/Developer)[![Group 1731](https://user-images.githubusercontent.com/87393930/234982954-3c7ccedf-2390-429a-b2e3-142d7050a3fb.png) ](https://chefs-fider.apps.silver.devops.gov.bc.ca/){:target="_blank"}
+
+
+
 
  ## CONTACT US
 [![Group 1731](https://user-images.githubusercontent.com/87393930/234981371-a620769c-7134-48b8-a86d-0e95c8013e5f.png) ](https://teams.microsoft.com/l/channel/19%3a34b9d4b4deb54eebaa9be8bc1ccf02f7%40thread.tacv2/CHEFS?groupId=bef8086f-20c7-43a4-bd07-29ce764e818c&tenantId=6fdb5200-3d0d-4a8a-b036-d3685e359adc)
