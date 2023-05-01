@@ -49,7 +49,7 @@ Below is a rough outline of the features that we are targeting for CHEFS.
 * [ ] Pre-populate forms with idir or bceid information??
 
 ## v1.5.0
-##[Back to top](#top)**
+**[Back to top](#top)**
 
 Bug Fixes
 
