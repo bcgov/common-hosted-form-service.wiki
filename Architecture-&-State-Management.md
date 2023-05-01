@@ -1,8 +1,20 @@
 **On this page:**
 
+
+**Architecture**
 - [Infrastructure](#infrastructure)
 - [Database Structure](#database-structure)
 - [Code Design](#code-design)
+
+**Submission State Management**
+- [State Diagram](#state-diagram)
+- [Permissions](#permissions)
+- [Statuses](#statuses)
+  - [Draft](#draft)
+  - [Submitted](#submitted)
+  - [Assigned](#assigned)
+  - [Revising](#revising)
+  - [Completed](#completed)
 
 ## Infrastructure
 
