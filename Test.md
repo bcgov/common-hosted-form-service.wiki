@@ -32,4 +32,4 @@
 
 <a href=  "http://google.com/" target="_blank">Hello, google!</a>
 
-[go](http://google.com) {target="_blank" rel=noopener")
+[go](http://google.com) {target="_blank"rel=noopener")
