@@ -4,6 +4,7 @@
 
 * [Form Builder Components](https://github.com/bcgov/common-hosted-form-service/wiki/Form-Builder-Components)
 * [Custom Components](https://github.com/bcgov/common-hosted-form-service/wiki/Custom-components)
+* [Examples of CHEFS forms and features](https://github.com/bcgov/common-hosted-form-service/wiki/Examples-of-CHEFS-forms-and-features)
 
 
 
