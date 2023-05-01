@@ -1,2 +1,2 @@
-[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Capabilities](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Capabilities) >**[**CHEFS Notifications**](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-functionalities)** 
+[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Capabilities](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Capabilities) >**[**CHEFS Notifications**](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Notifications)** 
 ***
