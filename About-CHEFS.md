@@ -6,7 +6,6 @@
 
 **On this page:**
 
-* [What is CHEFS](#What-is-CHEFS)
 * [Features](#Features)
 * [Getting started and support](#Getting-started-and-support)
 * [Cost](#Cost)
@@ -15,10 +14,14 @@
 * [Feature requests](#Feature-requests)
 * [Contact us](#Contact-us)
 
-## What is CHEFS?
+## Features
 **[Back to top](#top)**
 
-The Common Hosted Form Service (CHEFS) is Web-based application for creating Web forms and managing the data you collect.
+A user-friendly, hosted service for teams to create and publish their own web forms. Some of CHEFS features include:
+* Drag and drop form fields into custom layouts
+* Manage multiple form versions
+* Export and re-use your form designs
+* Manage your team’s permissions to view and export form submission data
 
 **Features include:**
 
@@ -36,17 +39,6 @@ The Common Hosted Form Service (CHEFS) is Web-based application for creating Web
 - Form submission **Export** (CSV and JSON formats)
 - Secure API for accessing your data from other systems
 - Downloading your submissions using a PDF template
-
-## Features
-**[Back to top](#top)**
-
-A user-friendly, hosted service for teams to create and publish their own web forms. Some of CHEFS features include:
-* Drag and drop form fields into custom layouts
-* Manage multiple form versions
-* Export and re-use your form designs
-* Manage your team’s permissions to view and export form submission data
-
-[Learn more about the CHEFS features](Overview)
 
 ## Getting started and support
 **[Back to top](#top)**
