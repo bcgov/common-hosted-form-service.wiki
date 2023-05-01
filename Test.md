@@ -22,7 +22,7 @@
 
 
 
-[![Group 1731](https://user-images.githubusercontent.com/87393930/234963640-9a452f61-2eda-4e7d-9950-bffae465da31.png) ](https://chat.developer.gov.bc.ca/channel/common-components)
-<a href="mailto:submit.digital@gov.bc.ca?subject=Subject%20Line&body=Body%20Text" target="_blank">
+
+<a href="https://chat.developer.gov.bc.ca/channel/common-components" target="_blank">
   <img src="https://user-images.githubusercontent.com/87393930/234963947-1e93153f-4ce2-4ffc-b2b4-15e18a6db2e4.png" alt="Image description">
 </a> 
