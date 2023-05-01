@@ -1,4 +1,21 @@
+
+![image](https://user-images.githubusercontent.com/87393930/235489124-f67f2c0f-c4a8-4e95-96b9-dc3bfcc3c6d2.png)
+
+**Dear CHEFS users,**
+
+**We would like to inform you that our Wiki will undergo a major redesign from Monday, May 1, to Friday, May 5. During this time, we will be updating pages, links, and content, which may result in temporary outages or unavailability of the Wiki.**
+
+**We apologize for any inconvenience this may cause and appreciate your patience during this time. If you have any questions or concerns, please contact us at [submit.digital@gov.bc.ca](mailto:submit.digital@gov.bc.ca).**
+
+**Thank you for your support.**
+
+***
+
+
+
 [Common Hosted Form Service (CHEFS)](https://submit.digital.gov.bc.ca/app/) is a web-based application for creating web forms and managing collected data
+
+
 
 **On this page:**
 
@@ -45,3 +62,4 @@ Do you have a feature request for CHEFS? Post your ideas, leave a comment or vot
 
 ## Contact us
 You also can reach out to the CHEFS team directly at [submit.digital@gov.bc.ca](mailto:submit.digital@gov.bc.ca).
+***
