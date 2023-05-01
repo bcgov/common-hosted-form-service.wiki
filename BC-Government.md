@@ -1,9 +1,6 @@
 [Home](https://github.com/bcgov/common-hosted-form-service/wiki)> [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components)  > [Form Builder Components](https://github.com/bcgov/common-hosted-form-service/wiki/Form-Builder-Components) > **[BC Government](https://github.com/bcgov/common-hosted-form-service/wiki/BC-Government)**
 ***
 
-
-# On this page:
-
 * [File Upload](#File-Upload)    
 * [Business Name Search](#Business-Name-Search)
 * [BC Address](#BC-Address)
