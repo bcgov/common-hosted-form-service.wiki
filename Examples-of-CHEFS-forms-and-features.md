@@ -1,3 +1,6 @@
+[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components)>**[Examples of CHEFS forms and features](https://github.com/bcgov/common-hosted-form-service/wiki/Form-Builder-Components)** 
+***
+
 ## CHEFS forms in action
 
 <p>CHEFS has a lot of different features to help you collect data. Below are some examples of what others in the CHEFS community are doing with their forms. </p>
