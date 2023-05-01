@@ -51,10 +51,19 @@ Below is a rough outline of the features that we are targeting for CHEFS.
 ## v1.5.0
 **[Back to top](#top)**
 
+* [x] Updated role permissions
+* [x] Navigation bar links updated based on identity provider (IDIR/BCeID Basic/BCeID Business)
+
+New Features
+* [x] Users can now add BCeID Basic and BCeID Business as team members on their form
+* [x] Users can now add BCeID Basic and BCeID Business as team members on their drafts
+
 Bug Fixes
 
 * [x] The column selection filter in the submissions page now properly saves and loads previously selected columns
 * [x] Error when retrieving forms if the request did not include a createdAt property that was an array of dates
+* [x] Fixed a bug preventing saving a draft or submitting a form due to a missing property related to form scheduling
+* [x] API section for form settings was missing due to an incorrect conditional check
 
 ## v1.4.0 - New Sidebar, Features and Bug Fixes
 **[Back to top](#top)**
