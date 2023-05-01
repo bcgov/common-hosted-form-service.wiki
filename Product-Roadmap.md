@@ -1,7 +1,7 @@
 [Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [**Product Roadmap**](https://github.com/bcgov/common-hosted-form-service/wiki/Product-roadmap)
 ***
 
-![Group 1771](https://user-images.githubusercontent.com/87393930/235527653-1b07e2e1-f4d9-41d1-9ef4-509d56a8cf5d.png)
+![undraw_delivery_re_f50b](https://user-images.githubusercontent.com/87393930/235527779-8ebdf663-cf44-4588-aae4-614fad75ee12.png)
 
 
 
