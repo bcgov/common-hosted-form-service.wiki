@@ -1,9 +1,12 @@
-[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > **[**About CHEFS**](https://github.com/bcgov/common-hosted-form-service/wiki/Form-Builder-Components)** 
+[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > **[**About CHEFS**](https://github.com/bcgov/common-hosted-form-service/wiki/About-CHEFS)** 
+***
+
 
 [Common Hosted Form Service (CHEFS)](https://submit.digital.gov.bc.ca/app/) is a web-based application for creating web forms and managing collected data
 
 **On this page:**
 
+* [What is CHEFS](#What-is-CHEFS)
 * [Features](#Features)
 * [Getting started and support](#Getting-started-and-support)
 * [Cost](#Cost)
@@ -11,6 +14,27 @@
 * [Product development](#Product-development)
 * [Feature requests](#Feature-requests)
 * [Contact us](#Contact-us)
+
+## What is CHEFS?
+
+The Common Hosted Form Service (CHEFS) is Web-based application for creating Web forms and managing the data you collect.
+
+#### Features include:
+
+- A user-friendly **Form Designer** interface
+- **Form Versioning**
+- Custom form components (for example a BC business name look-up)
+- Extensive choice of configurable form fields
+- Custom, **Responsive form layouts**
+- Form design **import/export**
+- Settings for:
+  - **Authentication** and access to your published form.
+  - Form administration **Team Management**
+  - Role-based access to features
+  - Email **Notifications**
+- Form submission **Export** (CSV and JSON formats)
+- Secure API for accessing your data from other systems
+- Downloading your submissions using a PDF template
 
 ## Features
 
