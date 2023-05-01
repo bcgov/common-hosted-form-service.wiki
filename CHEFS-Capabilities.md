@@ -5,6 +5,6 @@
 * [Architecture & State Management](https://github.com/bcgov/common-hosted-form-service/wiki/Architecture-&-State-Management)
 * [CHEFS functionalities](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-functionalities)
 * [Form Management](https://github.com/bcgov/common-hosted-form-service/wiki/Form-Managemet)
-
+* [Data Management](https://github.com/bcgov/common-hosted-form-service/wiki/Data-Management)
 
 
