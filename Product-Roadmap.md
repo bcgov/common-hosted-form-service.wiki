@@ -55,8 +55,11 @@ Below is a rough outline of the features that we are targeting for CHEFS.
 * [x] Navigation bar links updated based on identity provider (IDIR/BCeID Basic/BCeID Business)
 
 New Features
-* [x] Users can now add BCeID Basic and BCeID Business as team members on their form
+* [x] Users can now add BCeID Basic and BCeID Business as team members on their form 
 * [x] Users can now add BCeID Basic and BCeID Business as team members on their drafts
+* [x] Ability to create a new submission from an existing one using a property in the form designers basic fields
+* [x] Sends a notification email reminder when a form is about to open for submission
+* [x] Form schedule in form settings allows a form to open and close on a repeatable date range
 
 Bug Fixes
 
