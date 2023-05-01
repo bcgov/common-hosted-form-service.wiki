@@ -26,12 +26,10 @@ The Common Hosted Form Service (CHEFS) is designed to be a cloud-native containe
 **Figure 1 - The general infrastructure and network topology of CHEFS**
 
 ### High Availability
-**[Back to top](#top)**
 
 The CHEFS API and database are all designed to be highly available within the OpenShift environment. The Database achieves this by leveraging [Patroni](https://patroni.readthedocs.io/en/latest/). On the OCP4 platform, depending on  load, there can be between 2 to 16 running replicas. These replicas allow the service to handle a large variety of request volumes and scale resources to meet demand.
 
 ### Network Connectivity
-**[Back to top](#top)**
 
 In general, all network traffic follows the standard OpenShift Route to Service pattern. When a client connects to the CHEFS API, they will be going through OpenShift's router and load balancer. The router and load balancer forward that connection to one of the CHEFS API pod replicas. Figure 1 shows the general network traffic direction using the outlined fat arrows. The direction of those arrows represents which component is initializing the TCP/IP connection.
 
@@ -50,14 +48,12 @@ The key is how CHEFS stores form content: form and submission data are treated a
 While CHEFS itself is a compact microservice with a focused approach to handling and managing forms, not all design choices are self-evident just from inspecting the codebase. The following section will cover some of our major coding decisions. 
 
 ### Pooling
-**[Back to top](#top)**
 
 We introduced network pooling for Patroni connections because as our traffic volume increased, creating and destroying network connections for each transaction was time-consuming and costly. While low volumes of traffic can operate without any apparent delay to the user, we started encountering issues scaling up and improving total transaction flow within CHEFS.
 
 By reusing connections whenever possible, we were able to avoid the TCP/IP 3-way handshake that must be done on every new connection and instead leverage existing connections to pipeline traffic and improve general efficiency. While this doesn't seem significant, when we switched to pooling in our testing, we observed up to an almost 3x performance increase in total transaction volume flow.
 
 ### Horizontal Autoscaling
-**[Back to top](#top)**
 
 To make sure our application could scale horizontally, we had to ensure that all processes in the application were self-contained and atomic. Since we do not have any guarantees of which pod instance would be handling what task at any specific moment. We can only ensure that every unit of work is defined and atomic to prevent situations where there is deadlock or double executions.
 
@@ -119,14 +115,12 @@ The `Submitted` status indicates that a submission has been submitted to staff f
 Any staff member may transition a submission in `Submitted` state to either `Assigned`, `Revising` or `Completed` statuses.
 
 ### Assigned
-**[Back to top](#top)**
 
 The `Assigned` status indicates that a submission has been assigned to a specific staff member for further review. While a submission is in assigned state, only staff users are able to manipulate the submission, by virtue of staff being a member of the form's team. Staff users are implicitly granted `submission_read` and `submission_update` permissions for all submissions for the form they are associated with.
 
 Entering the assigned status will dispatch an email notification to the new assignee. Any staff member may transition a submission in `Assigned` state to either another `Assigned`, `Revising` or `Completed` statuses.
 
 ### Revising
-**[Back to top](#top)**
 
 The `Revising` status indicates that a submission has been returned to the user. While a submission is in Revising state, staff users will continue to be able to read the submission; however they will not be able to update the submission form contents. This is because this state is explicitly requesting the user(s) to revise their submission.
 
@@ -135,7 +129,6 @@ When a submission enters Revising status, all form users who have `submission_re
 Any staff member may transition a submission in `Revising` state to either another `Assigned` or `Completed` statuses. While Revising is intended to be a staff control-loss state, these transitions are permitted in the event a staff member performed a transition incorrectly and needs to undo the action.
 
 ### Completed
-**[Back to top](#top)**
 
 The `Completed` status indicates that a submission has been fully processed. While a submission is in assigned state, only staff users are able to manipulate the submission, by virtue of staff being a member of the form's team. Staff users are implicitly granted `submission_read` and `submission_update` permissions for all submissions for the form they are associated with.
 
