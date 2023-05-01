@@ -31,3 +31,5 @@
 [my-link]: http://google.com
 
 <a href=  "http://google.com/" target="_blank">Hello, google!</a>
+
+<a href="http://google.com" target="_blank">external link</a>
