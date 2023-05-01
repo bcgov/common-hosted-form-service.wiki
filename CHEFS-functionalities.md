@@ -5,7 +5,7 @@
 * [Printing from a browser](https://github.com/bcgov/common-hosted-form-service/wiki/Printing-from-a-browser)
 * [Printing from a browser](https://github.com/bcgov/common-hosted-form-service/wiki/Printing-from-a-browser)
 * [Printing from a browser](https://github.com/bcgov/common-hosted-form-service/wiki/Printing-from-a-browser)
-* [Printing from a browser](https://github.com/bcgov/common-hosted-form-service/wiki/Printing-from-a-browser)
+* [Importing and exporting form designs](https://github.com/bcgov/common-hosted-form-service/wiki/Importing-and-exporting-form-designs)
 * [Schedule and Reminder notification](https://github.com/bcgov/common-hosted-form-service/wiki/Schedule-and-Reminder-notification)
 * [Download a submission with custom format (CDOGS)](https://github.com/bcgov/common-hosted-form-service/wiki/Download-a-submission-with-custom-format-(CDOGS))
 * [Printing from a browser](https://github.com/bcgov/common-hosted-form-service/wiki/Printing-from-a-browser)
