@@ -2,12 +2,9 @@
 
 - [Home](Home)
 - [About CHEFS](About-CHEFS)
-- [Roadmap](Product-Roadmap)
-- [Capabilities](CHEFS-Capabilities)
-  - [Architecture & State Management](Architecture-&-State-Management) 
- 
-    <details>
-    <summary>CHEFS functionalities</summary>
+- [Roadmap](Product-Roadmap) 
+- <details>
+    <summary>Capabilities</summary>
 
     * [Copy an existing submission](Copy-an-existing-submission)
     * [Allow multiple draft upload](Allow-multiple-draft-upload)
