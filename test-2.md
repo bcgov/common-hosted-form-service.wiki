@@ -7,7 +7,7 @@
 [Roadmap](Product-Roadmap)
 
 <details>
-  <summary>Capabilities</summary>
+  <summary>Capabilities</summary><br>
 
   * [Architecture & State Management](Architecture-&-State-Management) 
   * [CHEFS functionalities](CHEFS-functionalities) 
@@ -17,7 +17,7 @@
 </details>
 
 <details>
-  <summary>CHEFS Components</summary>
+  <summary>CHEFS Components</summary><br>
 
   * [Form Builder Components](Form-Builder-Components)
   * [Custom Components](Custom-Components)
