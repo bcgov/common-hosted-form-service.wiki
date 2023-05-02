@@ -1,4 +1,4 @@
-[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components) > [Custom Components](https://github.com/bcgov/common-hosted-form-service/wiki/Custom-components) > [**Custom Default Value**](https://github.com/bcgov/common-hosted-form-service/wiki/Calculating-Values-with-Dates)
+[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components) > [Custom Components](https://github.com/bcgov/common-hosted-form-service/wiki/Custom-components) > [**Custom Default Value**](https://github.com/bcgov/common-hosted-form-service/wiki/Custom-Default-Value)
 ***
 
 You can give your form fields a custom default value, including details about the currently logged in user. 
