@@ -33,20 +33,19 @@ Below is a rough outline of the features that we are targeting for CHEFS.
 **[Back to top](#top)**
 
 * [ ] Integrate with COMS for file uploads and to allow access to attachments via the API
-* [ ] Collaborate with CITZ team to transfer ownership to them as a government wide solution
-* [ ] Show notes in exported submissions via API
-* [ ] Improve the Submissions View
+* [ ] Show notes in exported submissions via API (would need to be configurable, so the form owners could allow that or not)
+* [ ] Improve the Submissions View (option to view forms in print or form view, so people can print forms with tabs in one print request)
 * [ ] Add time to date range parameter for exporting submissions
 * [ ] Reviewers can download multiple submissions at once and attach a template permanently
-* [ ] Include fields in email notifications
-* [ ] Custom spatial form component
+* [ ] Include fields in email notifications (customizable email templates)
+* [ ] Custom spatial form component (click the map and the form records the lat/long)
 * [ ] Filter list of submissions with the API
-* [ ] Analytics/BI
+* [ ] Customization submission summary dashboard (counts, totals, or averages on charts)
 * [ ] View submission versions
 * [ ] Auto-save a form during build
 * [ ] Virus scan file uploads; possibly then allow public forms to allow file uploads
 * [ ] Multi authentication methods (ie both Business BceId and IDIR??) 
-* [ ] Pre-populate forms with idir or bceid information??
+
 
 ## v1.5.0
 **[Back to top](#top)**
