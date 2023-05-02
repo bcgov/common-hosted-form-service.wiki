@@ -531,3 +531,5 @@ function validateFacilityInformationTabComponents() {
 > const componentList = ["facilityInformationPanel", "bedOccupancyPanel","staffingLevelPanel",
 > "operatingLevelPanel"];
 > ```
+
+**[Back to top](#top)**
