@@ -1,3 +1,6 @@
+[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [Developer](https://github.com/bcgov/common-hosted-form-service/wiki/Developer) > [**Pathfinder SSO client**](https://github.com/bcgov/common-hosted-form-service/wiki/Local-CHEFS-Instance-Setup)
+***
+
 CHEFS requires single sign on authentication which is done through the Pathfinder SSO. You require an IDIR account to register. You must first head to this link https://bcgov.github.io/sso-requests and request SSO integration. However, if you’re joining a team then you’ll need to request an invitation from another team member.
 
 ![Request SSO Integration](https://user-images.githubusercontent.com/101672465/199063213-78eac0f8-201e-4633-a781-dc12dea008a0.png)
