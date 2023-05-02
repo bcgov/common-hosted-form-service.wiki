@@ -1,3 +1,6 @@
+[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Capabilities](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Capabilities) > [Form Management](https://github.com/bcgov/common-hosted-form-service/wiki/Form-Managemet) [**Form permissions**](https://github.com/bcgov/common-hosted-form-service/wiki/Form-Managemet)
+***
+
 ## Accessing forms
 You can set your CHEFS forms to be open for anyone, or you can require a user to log in before they can send you their information. 
 
