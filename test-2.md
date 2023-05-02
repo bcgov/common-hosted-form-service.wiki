@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [About CHEFS](About-CHEFS)
+- [Roadmap](Product-Roadmap)
 
 
 
