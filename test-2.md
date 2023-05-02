@@ -24,8 +24,3 @@
   * [Examples of CHEFS forms and features](Examples-of-CHEFS-forms-and-features)
 </details>
 
-  * [Architecture & State Management](Architecture-&-State-Management) 
-  * [CHEFS functionalities](CHEFS-functionalities) 
-  * [Form Management](Form-Managemet) 
-  * [Data Management](Data-Management) 
-  * [CHEFS Notifications](CHEFS-Notifications) 
