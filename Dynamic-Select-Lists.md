@@ -1,4 +1,4 @@
-[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components) > [Custom Components](https://github.com/bcgov/common-hosted-form-service/wiki/Custom-components) > [**Dynamic Select Lists**](https://github.com/bcgov/common-hosted-form-service/wiki/Navigation-Buttons)
+[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components) > [Custom Components](https://github.com/bcgov/common-hosted-form-service/wiki/Custom-components) > [**Dynamic Select Lists**](https://github.com/bcgov/common-hosted-form-service/wiki/Dynamic-Select-Lists)
 ***
 
 Change content of select list drop-downs with some advanced settings. For instance, the make and model of a car, or in this case information selecting primary or secondary colours.
