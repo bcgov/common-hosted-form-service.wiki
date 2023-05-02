@@ -1,3 +1,6 @@
+[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [Developer](https://github.com/bcgov/common-hosted-form-service/wiki/Developer) > [**Local CHEFS Instance Setup**](https://github.com/bcgov/common-hosted-form-service/wiki/Developer)
+***
+
 This document will help developers looking to install CHEFS on their local machines for testing and development. Following this documentation will set up an isolated sandbox CHEFS instance for investigation and research prior to preparing pull requests or code commits. 
 
 
