@@ -2,7 +2,7 @@
 mindmap
   root((Form Design and Submission))
     Login
-    ::icon(fa fa-book)
+    ::icon(fas fa-book)
         Access Management Services
             Keycloak
             Siteminder
@@ -12,19 +12,19 @@ mindmap
         Authorization
         Delegation
     Document Generation
-    ::icon(fa fa-book)
+    ::icon(fas fa-book)
       Template Management
       Common Object Management Service
         Object Storage
         Minio
         AWS S3
     Payment Services
-    ::icon(fa fa-book)
+    ::icon(fas fa-book)
         Send Payment
         Receive Payment
         Reconciliation
     Notify
-    ::icon(fa fa-book)    
+    ::icon(fas fa-book)    
       Azure Exchange SMTP
       NotifyBC
       Common Hosted Email Service
@@ -32,14 +32,14 @@ mindmap
       AWS Simple Messaging
       Subscription
     Workflow
-    ::icon(fa fa-book)     
+    ::icon(fas fa-book)     
         Camunda
     Rules Engine
     Event Streaming /</br> Message Queue
         Kafka
         Redis
     Visualization
-    ::icon(fa fa-book) 
+    ::icon(fas fa-book) 
         Business Intelligence
             Metabase
             Redash
