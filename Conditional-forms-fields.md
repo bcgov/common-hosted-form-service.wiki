@@ -32,6 +32,7 @@ When you choose "other" from the select list, the "Other" form field will appear
 Conditional logic **does not work** in the form designer view, you must save the form and view it.
 
 ## Advanced Fields
+**[Back to top](#top)**
 
 ### JavaScript
 You can place JavaScript on the Conditional tab in advanced form components to show or hide elements. Here is an example of logic to show or hide a component from choices made in 2 other form fields.
@@ -45,6 +46,7 @@ The "data" variable is the form data object which includes all of the form field
 The checkbox component will return a `true` or `false`. There is no need to compare it to a value.
 
 ## Examples
+**[Back to top](#top)**
 
 > Try a working example<br>
 > [View example](https://submit.digital.gov.bc.ca/app/form/submit?f=9bc36ebf-c6c3-4f5a-9a8d-ea9e8acb0ded)
