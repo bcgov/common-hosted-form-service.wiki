@@ -17,7 +17,7 @@
 </details>
 
 <details>
-  <summary>Capabilities</summary>
+  <summary>CHEFS Components</summary>
 
   * [Form Builder Components](Form-Builder-Components)
   * [Custom Components](Custom-Components)
