@@ -4,6 +4,6 @@
 
 - [Architecture & State Management](Architecture-and-State-Management) 
 - [CHEFS functionalities](CHEFS-functionalities) 
-- [Form Management](Form-Management) 
+- [Form Management](Form-Managemet) 
 - [Data Management](Data-Management) 
 - [CHEFS Notifications](CHEFS-Notifications) 
