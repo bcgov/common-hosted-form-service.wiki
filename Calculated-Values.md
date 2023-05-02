@@ -1,3 +1,6 @@
+[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components) > [Custom Components](https://github.com/bcgov/common-hosted-form-service/wiki/Custom-components) > [**Calculated Values**](https://github.com/bcgov/common-hosted-form-service/wiki/Progress-Bar)
+***
+
 “Calculated values” allows you to create fields that get filled in for you based on what the user inputs elsewhere.
 
 Use the advanced field of the control you wish to populate with a calculated value.
