@@ -1,3 +1,6 @@
+
+![image](https://user-images.githubusercontent.com/87393930/235734330-c791f4b4-b9fb-49c3-ab0c-31187a52ae2f.png)
+
 You can add team members who has an IDIR account to administer your form or review submissions. You cannot add users with a BCeID. 
 
 **On this page:**
