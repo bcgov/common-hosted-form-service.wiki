@@ -29,6 +29,7 @@ For the text field that you want the calculated number of days between two dates
 _Note for developers_: It appears that the data type for the Date/Time field that returns with data.dateTime is a string. So it first has to be converted back to a date before you can simple subtract the two dates and take advantage of javaScript's automatic converting from date to number.  
 
 ## Autopopulate a Date/Time field with the value 1 Year Later than another Date/Time field
+**[Back to top](#top)**
 
 Here is the code you will need:
 ```  
