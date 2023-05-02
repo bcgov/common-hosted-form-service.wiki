@@ -6,6 +6,7 @@
     - [State management](State-Management)
   - [Privacy and data collection](Privacy-and-data-collection)
   - [Product roadmap](Product-roadmap)
+  - [CHEFS Mindmap](CHEFS-mindmap)
 - [Creating forms](Creating-forms)
   - [Quick start guide](Quick-Start-Guide)
   - [Using the Menu Bar](Side-Menu-Buttons)
