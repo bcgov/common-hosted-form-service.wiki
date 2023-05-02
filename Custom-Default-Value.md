@@ -11,6 +11,7 @@ On this page:
 * [Examples](#Examples)
 
 ## Getting the Current User's Email
+**[Back to top](#top)**
 
 To setup a form field which will default to the currently logged in user's email address, start by dragging over a new `Advanced Fields > @ Email` form field
 
@@ -33,6 +34,7 @@ To make sure all custom defaults are loaded properly you can open your form prev
 ![](images/custom_default_form_preview.png)
 
 ## Tips
+**[Back to top](#top)**
 
 For further insight into what is available from the variables in the table - an easy way is by entering
 
@@ -41,6 +43,7 @@ value = JSON.stringify(token);
 ```
 
 ## Examples
+**[Back to top](#top)**
 
 Example user field:
 ```json
