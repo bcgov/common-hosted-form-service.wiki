@@ -11,3 +11,6 @@ CHEFS requires single sign on authentication which is done through the Pathfinde
 ![Submit](https://user-images.githubusercontent.com/101672465/199063263-222e9af8-c6ec-4513-b409-f160aedbe201.png)
 
 Once your SSO integration request is approved, you’ll have the ability to download a JSON file containing your client id and secret labeled as ***resource*** and ***secret***.
+
+
+**[Back to top](#top)**
