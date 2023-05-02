@@ -7,39 +7,14 @@
 
 **On this page:**
 
-* [Features](#Features)
 * [Getting started and support](#Getting-started-and-support)
 * [Cost](#Cost)
 * [Privacy and data storage](#Privacy-and-data-storage)
 * [Product development](#Product-development)
+* [Features](#Features)
 * [Feature requests](#Feature-requests)
 * [Contact us](#Contact-us)
 
-## Features
-**[Back to top](#top)**
-
-A user-friendly, hosted service for teams to create and publish their own web forms. Some of CHEFS features include:
-* Drag and drop form fields into custom layouts
-* Manage multiple form versions
-* Export and re-use your form designs
-* Manage your team’s permissions to view and export form submission data
-
-**Features include:**
-
-- A user-friendly **Form Designer** interface
-- **Form Versioning**
-- Custom form components (for example a BC business name look-up)
-- Extensive choice of configurable form fields
-- Custom, **Responsive form layouts**
-- Form design **import/export**
-- Settings for:
-  - **Authentication** and access to your published form.
-  - Form administration **Team Management**
-  - Role-based access to features
-  - Email **Notifications**
-- Form submission **Export** (CSV and JSON formats)
-- Secure API for accessing your data from other systems
-- Downloading your submissions using a PDF template
 
 ## Getting started and support
 **[Back to top](#top)**
@@ -68,6 +43,32 @@ It's your responsibility to comply with privacy laws governing the collection, u
 Review our [product roadmap](product-roadmap) to see what features are upcoming for CHEFS.
 
 If you or your team is interested in contributing to the project, you can fork our code base and contribute new features. For more details, please see the [CHEFS ReadMe](https://github.com/bcgov/common-hosted-form-service/blob/master/README.md) to host your own.
+
+## Features
+**[Back to top](#top)**
+
+A user-friendly, hosted service for teams to create and publish their own web forms. Some of CHEFS features include:
+* Drag and drop form fields into custom layouts
+* Manage multiple form versions
+* Export and re-use your form designs
+* Manage your team’s permissions to view and export form submission data
+
+**Features include:**
+
+- A user-friendly **Form Designer** interface
+- **Form Versioning**
+- Custom form components (for example a BC business name look-up)
+- Extensive choice of configurable form fields
+- Custom, **Responsive form layouts**
+- Form design **import/export**
+- Settings for:
+  - **Authentication** and access to your published form.
+  - Form administration **Team Management**
+  - Role-based access to features
+  - Email **Notifications**
+- Form submission **Export** (CSV and JSON formats)
+- Secure API for accessing your data from other systems
+- Downloading your submissions using a PDF template
 
 ## Feature requests
 **[Back to top](#top)**
