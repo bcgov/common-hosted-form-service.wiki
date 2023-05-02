@@ -1,4 +1,4 @@
-[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components) > [Custom Components](https://github.com/bcgov/common-hosted-form-service/wiki/Custom-components) > [Calculating Values with Dates](https://github.com/bcgov/common-hosted-form-service/wiki/Custom-components)
+[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components) > [Custom Components](https://github.com/bcgov/common-hosted-form-service/wiki/Custom-components) > [**Calculating Values with Dates**](https://github.com/bcgov/common-hosted-form-service/wiki/Calculating-Values-with-Dates)
 ***
 
 [Calculate values with dates examples](https://submit.digital.gov.bc.ca/app/form/submit?f=d25b7478-9985-408c-87a5-8bb009304115)  
