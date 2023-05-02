@@ -24,12 +24,3 @@
   * [Developer Additional Resources](Developer-Additional-Resources)
 
 
-
-<details>
-  <summary>CHEFS Components</summary><br>
-
-  * [Form Builder Components](Form-Builder-Components)
-  * [Custom Components](Custom-Components)
-  * [Examples of CHEFS forms and features](Examples-of-CHEFS-forms-and-features)
-</details>
-
