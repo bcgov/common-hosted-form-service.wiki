@@ -9,13 +9,11 @@
 <details>
   <summary>Capabilities</summary>
 
-  * [Copy an existing submission](Copy-an-existing-submission)
-  * [Allow multiple draft upload](Allow-multiple-draft-upload)
-  * [Importing and exporting form designs](Importing-and-exporting-form-designs)
-  * [Schedule and Reminder notification](Schedule-and-Reminder-notification)
-  * [Download a submission with custom format (CDOGS)](Download-a-submission-with-custom-format-(CDOGS))
-  * [Printing from a browser](Printing-from-a-browser)
-  * [Restoring a deleted submission](Restoring-a-deleted-submission)
+  * [Architecture & State Management](Architecture-&-State-Management) 
+  * [CHEFS functionalities](CHEFS-functionalities) 
+  * [Form Management](Form-Managemet) 
+  * [Data Management](Data-Management) 
+  * [CHEFS Notifications](CHEFS-Notifications) 
 </details>
 
 <details>
@@ -29,3 +27,9 @@
   * [Printing from a browser](Printing-from-a-browser)
   * [Restoring a deleted submission](Restoring-a-deleted-submission)
 </details>
+
+  * [Architecture & State Management](Architecture-&-State-Management) 
+  * [CHEFS functionalities](CHEFS-functionalities) 
+  * [Form Management](Form-Managemet) 
+  * [Data Management](Data-Management) 
+  * [CHEFS Notifications](CHEFS-Notifications) 
