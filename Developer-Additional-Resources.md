@@ -1,3 +1,6 @@
+[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [Developer](https://github.com/bcgov/common-hosted-form-service/wiki/Developer) > [**Developer Additional Resources**](https://github.com/bcgov/common-hosted-form-service/wiki/Pathfinder-SSO-client)
+***
+
 # Common Services API Access
 
 This service requires an IDIR account. You can open this link https://api.gov.bc.ca/devportal/api-directory to request an account after logging in as a developer with your IDIR. This will provide you with an API client id and secret to the CHES and CDOGS service.
