@@ -2,9 +2,9 @@
 ***
 ![](https://user-images.githubusercontent.com/87393930/235496663-8eb8eb33-1ba8-47a6-80cd-f72a0cb452e1.png)
 
-* [Form Builder Components](https://github.com/bcgov/common-hosted-form-service/wiki/Form-Builder-Components)
-* [Custom Components](https://github.com/bcgov/common-hosted-form-service/wiki/Custom-components)
-* [Examples of CHEFS forms and features](https://github.com/bcgov/common-hosted-form-service/wiki/Examples-of-CHEFS-forms-and-features)
+* [Form Builder Components](Form-Builder-Components)
+* [Custom Components](Custom-Components)
+* [Examples of CHEFS forms and features](Examples-of-CHEFS-forms-and-features)
 
 
 
