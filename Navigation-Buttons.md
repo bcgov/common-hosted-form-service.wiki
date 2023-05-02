@@ -1,3 +1,6 @@
+[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components) > [Custom Components](https://github.com/bcgov/common-hosted-form-service/wiki/Custom-components) > [**Navigation Buttons**](https://github.com/bcgov/common-hosted-form-service/wiki/Styles)
+***
+
 Navigation ability can be added to your forms using the ‘Tabs’ component and programming ‘Button’ components to switch those tabs.
 
 ![nav1](https://user-images.githubusercontent.com/91633223/203415099-cc0d93df-4a37-4261-90e8-4b6b25d2626e.png)
