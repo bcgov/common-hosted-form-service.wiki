@@ -1,3 +1,6 @@
+[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components) > [Custom Components](https://github.com/bcgov/common-hosted-form-service/wiki/Custom-components) > [**Tooltip**](https://github.com/bcgov/common-hosted-form-service/wiki/Calculated-Values)
+***
+
 By default, most of the form.io components such as the ‘Number’ and ‘Text’ fields have a tooltip capability which displays information when a user hovers their cursor over it. 
 
 ![tooltip1](https://user-images.githubusercontent.com/91633223/203413787-0e8c468d-5c31-411d-abe9-96ed1631aa65.png)
