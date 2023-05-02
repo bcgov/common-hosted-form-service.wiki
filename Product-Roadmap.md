@@ -59,6 +59,7 @@ New Features
 * [x] Ability to create a new submission from an existing one using a property in the form designers basic fields
 * [x] Sends a notification email reminder when a form is about to open for submission
 * [x] Form schedule in form settings allows a form to open and close on a repeatable date range
+* [x] Email with download link is sent out for submissions exports with high volume or large submission size
 
 Bug Fixes
 
