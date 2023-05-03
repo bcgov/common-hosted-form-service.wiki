@@ -4,13 +4,23 @@
 Create visually pleasing designs with built-in formatting styles using our version of [Bootstrap](https://getbootstrap.com/docs/4.5/components/).
 
 **On this page:**
+* [Live Examples](#Live-examples)
 * [Components](#Components)
 * [Utilities](#Utilities)
 * [Columns](#Columns)
 * [Icons](#Icons)
 * [Button icons](#Button-icons)
 * [Input icons or text](#Input-icons-or-text)
-* [Examples](#examples)
+
+
+## Live Examples
+**[Back to top](#top)**
+
+> Try a working example<br>
+> [View example](https://submit.digital.gov.bc.ca/app/form/submit?f=6ff5ba7d-ed8b-433e-a063-162f56627586)
+
+> Download this example file and [import](Importing-and-exporting-form-designs) it into your design<br>
+> [example_styles_schema.json](examples/example_styles_schema.json)
 
 ## Components
 [Bootstrap Components](https://getbootstrap.com/docs/4.5/components/) can be added using the `Layout > HTML Element` in Advanced Fields. Copy and paste components from the examples on the Bootstrap site. There are also a few samples implemented here in the working example.
@@ -51,11 +61,4 @@ Example, enter “fa fa-plus” in one of the button icon fields.
 You can add an input icon in front of a field by adding an HTML tag into the “Prefix” field. <I class=”fa fa-phone”></i>.
 ![](images/bs_prefix_suffix.png)
 
-## Examples
-**[Back to top](#top)**
 
-> Try a working example<br>
-> [View example](https://submit.digital.gov.bc.ca/app/form/submit?f=6ff5ba7d-ed8b-433e-a063-162f56627586)
-
-> Download this example file and [import](Importing-and-exporting-form-designs) it into your design<br>
-> [example_styles_schema.json](examples/example_styles_schema.json)
