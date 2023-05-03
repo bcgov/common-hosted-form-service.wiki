@@ -11,8 +11,6 @@
 Change content of select list drop-downs with some advanced settings. For instance, the make and model of a car, or in this case information selecting primary or secondary colours.
 ***
 
-![](images/dynamic_example.png)
-
 ## Advance select list configurations (Tutorial)
 **[Back to top](#top)**
 
