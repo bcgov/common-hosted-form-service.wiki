@@ -7,8 +7,8 @@ This can be done by using simple fields or advanced JavaScript logic.
 On this page
 * [Examples](#examples)
 * [Simple fields](#Simple-fields)
-* [Simple fields](#Simple-fields)
-* [Conditional forms fields](#Conditional-forms-fields)
+* [Advanced fields](#Advanced-fields)
+* [Conditional forms fields (Tutorial)](#Conditional-forms-fields-(Tutorial))
 
 
 ## Examples
