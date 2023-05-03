@@ -21,6 +21,8 @@ You can give your form fields a custom default value, including details about th
 Custom Default Values are only available on Advanced Fields.
 ***
 
+## Custom Default Value (Tutorial)
+
 On this page:
 * [Getting the Current User's Email](#Getting-the-Current-User's-Email)
 * [Tips](#Tips)
