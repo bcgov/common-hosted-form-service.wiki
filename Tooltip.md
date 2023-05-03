@@ -1,6 +1,6 @@
 [Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components) > [Custom Components](https://github.com/bcgov/common-hosted-form-service/wiki/Custom-components) > [**Tooltip**](https://github.com/bcgov/common-hosted-form-service/wiki/Tooltip)
 ***
-## Live Examples
+##  Examples
 > Try a working example<br>
 > [View example](-)
 
