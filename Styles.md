@@ -1,19 +1,5 @@
 [Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components) > [Custom Components](https://github.com/bcgov/common-hosted-form-service/wiki/Custom-components) > [**Styles**](https://github.com/bcgov/common-hosted-form-service/wiki/Styles)
 ***
-
-Create visually pleasing designs with built-in formatting styles using our version of [Bootstrap](https://getbootstrap.com/docs/4.5/components/).
-
-**On this page:**
-* [Working Examples](#Live-examples)
-* [Styles(Tutorial)](#Styles(Tutorial))
-   * [Components](#Components)
-   * [Utilities](#Utilities)
-   * [Columns](#Columns)
-   * [Icons](#Icons)
-     * [Button icons](#Button-icons)
-     * [Input icons or text](#Input-icons-or-text)
-
-
 ## Working Examples
 **[Back to top](#top)**
 
@@ -22,6 +8,19 @@ Create visually pleasing designs with built-in formatting styles using our versi
 
 > Download this example file and [import](Importing-and-exporting-form-designs) it into your design<br>
 > [example_styles_schema.json](examples/example_styles_schema.json)
+***
+
+Create visually pleasing designs with built-in formatting styles using our version of [Bootstrap](https://getbootstrap.com/docs/4.5/components/).
+
+**On this page:**
+
+* [Styles(Tutorial)](#Styles(Tutorial))
+   * [Components](#Components)
+   * [Utilities](#Utilities)
+   * [Columns](#Columns)
+   * [Icons](#Icons)
+     * [Button icons](#Button-icons)
+     * [Input icons or text](#Input-icons-or-text)
 
 ## Styles(Tutorial)
 
