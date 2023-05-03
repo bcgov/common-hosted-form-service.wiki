@@ -1,7 +1,7 @@
 [Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components) > [Custom Components](https://github.com/bcgov/common-hosted-form-service/wiki/Custom-components) > [**Navigation Buttons**](https://github.com/bcgov/common-hosted-form-service/wiki/Navigation-Buttons)
 ***
 
-## Examples
+## Live Examples
 > Try a working example<br>
 > [View example](-)
 
