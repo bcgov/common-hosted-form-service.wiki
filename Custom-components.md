@@ -5,7 +5,7 @@
 - [Advanced Progress Bar](Advanced-Progress-Bar) 
 - [Progress Bar](Progress-Bar) 
 - [Calculated values](Calculated-values) 
-- [Tooltip](Tooltip) 
+- [Tooltip for Text Images Component](Tooltip-for-Text-Images-Component) 
 - [Styles](Styles) 
 - [Navigation Buttons](Navigation-Buttons) 
 - [Dynamic Select Lists](Dynamic-Select-Lists) 
