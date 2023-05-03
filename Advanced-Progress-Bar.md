@@ -1,6 +1,15 @@
 [Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components) > [Custom Components](https://github.com/bcgov/common-hosted-form-service/wiki/Custom-components) > [**Advanced Progress Bar**](https://github.com/bcgov/common-hosted-form-service/wiki/Advanced-Progress-Bar)
 ***
 
+## Examples
+> Try a working example<br>
+> [View example](-)
+
+> Download this example file and [import](Importing-and-exporting-form-designs) it into your design<br>
+> [-](-)
+
+## Advanced Progress Bar (Tutorial)
+
 A custom progress bar can be added to the form to enhance the user experience and indicate the remaining steps within the form. More features have been added to advance the functionalities of the progress bar.
 
 **Features added**
