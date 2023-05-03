@@ -1,16 +1,10 @@
 [Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components) > [Custom Components](https://github.com/bcgov/common-hosted-form-service/wiki/Custom-components) > [**Calculated Values**](https://github.com/bcgov/common-hosted-form-service/wiki/Calculated-Values)
 ***
 
-“Calculated values” allows you to create fields that get filled in for you based on what the user inputs elsewhere.
-
+## Examples 
+Calculated values allows you to create fields that get filled in for you based on what the user inputs elsewhere.
 Use the advanced field of the control you wish to populate with a calculated value.
 
-**On the page:**
-* [Examples](#examples)
-* [Data](#data)
-* [Calculated Values](#Calculated-values) 
-
-## Examples
 **[Back to top](#top)**
 
 > Try a working example<br>
@@ -18,6 +12,11 @@ Use the advanced field of the control you wish to populate with a calculated val
 
 > Download this example file and [import](Importing-and-exporting-form-designs) it into your design<br>
 > [example_calculated_values_schema.json](examples/example__calculated_values_schema.json)
+***
+
+**On the page:**
+* [Data](#data)
+* [Calculated Values](#Calculated-values) 
 
 ## Data
 **[Back to top](#top)**
