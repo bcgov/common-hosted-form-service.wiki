@@ -1,5 +1,20 @@
 [Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components) > [Custom Components](https://github.com/bcgov/common-hosted-form-service/wiki/Custom-components) > [**Custom Default Value**](https://github.com/bcgov/common-hosted-form-service/wiki/Custom-Default-Value)
 ***
+## Examples
+**[Back to top](#top)**
+
+Example user field:
+```json
+{
+  "username": "naomiaro",
+  "firstName": "Naomi",
+  "lastName": "Aro",
+  "fullName": "Naomi Aro",
+  "email": "naomi.aro@gov.bc.ca",
+  "idp": "idir",
+  "public": false
+}
+```
 
 You can give your form fields a custom default value, including details about the currently logged in user. 
 
@@ -42,18 +57,4 @@ For further insight into what is available from the variables in the table - an 
 value = JSON.stringify(token);
 ```
 
-## Examples
-**[Back to top](#top)**
 
-Example user field:
-```json
-{
-  "username": "naomiaro",
-  "firstName": "Naomi",
-  "lastName": "Aro",
-  "fullName": "Naomi Aro",
-  "email": "naomi.aro@gov.bc.ca",
-  "idp": "idir",
-  "public": false
-}
-```
