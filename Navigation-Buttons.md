@@ -1,6 +1,16 @@
 [Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components) > [Custom Components](https://github.com/bcgov/common-hosted-form-service/wiki/Custom-components) > [**Navigation Buttons**](https://github.com/bcgov/common-hosted-form-service/wiki/Navigation-Buttons)
 ***
 
+## Examples
+> Try a working example<br>
+> [View example](https://submit.digital.gov.bc.ca/app/form/submit?f=4ee726e0-f7a7-49a1-8454-7325d2593a7d)
+
+> Download this example file and [import](Importing-and-exporting-form-designs) it into your design<br>
+> [example__dynamic_select_lists_schema.json](examples/example__dynamic_select_lists_schema.json)
+
+
+## Navigation buttons (Tutorial)
+
 Navigation ability can be added to your forms using the ‘Tabs’ component and programming ‘Button’ components to switch those tabs.
 
 ![nav1](https://user-images.githubusercontent.com/91633223/203415099-cc0d93df-4a37-4261-90e8-4b6b25d2626e.png)
