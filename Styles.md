@@ -9,6 +9,8 @@
 > [example_styles_schema.json](examples/example_styles_schema.json)
 ***
 
+## Styles (Tutorial)
+
 Create visually pleasing designs with built-in formatting styles using our version of [Bootstrap](https://getbootstrap.com/docs/4.5/components/).
 
 **On this page:**
