@@ -1,5 +1,11 @@
 [Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components) > [Custom Components](https://github.com/bcgov/common-hosted-form-service/wiki/Custom-components) > [**Calculating Values with Dates**](https://github.com/bcgov/common-hosted-form-service/wiki/Calculating-Values-with-Dates)
 ***
+## Examples
+> Try a working example<br>
+> [View example](-)
+
+> Download this example file and [import](Importing-and-exporting-form-designs) it into your design<br>
+> [-](-)
 
 [Calculate values with dates examples](https://submit.digital.gov.bc.ca/app/form/submit?f=d25b7478-9985-408c-87a5-8bb009304115)  
 
