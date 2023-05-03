@@ -8,7 +8,7 @@
 > [-](-)
 
 [Calculate values with dates examples](https://submit.digital.gov.bc.ca/app/form/submit?f=d25b7478-9985-408c-87a5-8bb009304115)  
-
+---
 ## Number of days between two dates.  
 
 Here is the code you will need:
