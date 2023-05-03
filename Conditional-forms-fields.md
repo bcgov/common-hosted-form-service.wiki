@@ -1,7 +1,6 @@
 [Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components) > [Custom Components](https://github.com/bcgov/common-hosted-form-service/wiki/Custom-components) > [**Conditional forms fields**](https://github.com/bcgov/common-hosted-form-service/wiki/Conditional-forms-fields)
 ***
 ## Examples
-**[Back to top](#top)**
 
 > Try a working example<br>
 > [View example](https://submit.digital.gov.bc.ca/app/form/submit?f=9bc36ebf-c6c3-4f5a-9a8d-ea9e8acb0ded)
