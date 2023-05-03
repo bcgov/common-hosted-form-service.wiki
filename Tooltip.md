@@ -1,5 +1,14 @@
 [Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components) > [Custom Components](https://github.com/bcgov/common-hosted-form-service/wiki/Custom-components) > [**Tooltip**](https://github.com/bcgov/common-hosted-form-service/wiki/Tooltip)
 ***
+## Live Examples
+> Try a working example<br>
+> [View example](-)
+
+> Download this example file and [import](Importing-and-exporting-form-designs) it into your design<br>
+> [-](-)
+
+
+## Tooltip (Tutorial)
 
 By default, most of the form.io components such as the ‘Number’ and ‘Text’ fields have a tooltip capability which displays information when a user hovers their cursor over it. 
 
