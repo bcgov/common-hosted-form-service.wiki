@@ -5,12 +5,13 @@ Create visually pleasing designs with built-in formatting styles using our versi
 
 **On this page:**
 * [Working Examples](#Live-examples)
-* [Components](#Components)
-* [Utilities](#Utilities)
-* [Columns](#Columns)
-* [Icons](#Icons)
-* [Button icons](#Button-icons)
-* [Input icons or text](#Input-icons-or-text)
+* [Styles(Tutorial)](#Styles(Tutorial))
+   * [Components](#Components)
+   * [Utilities](#Utilities)
+   * [Columns](#Columns)
+   * [Icons](#Icons)
+     * [Button icons](#Button-icons)
+     * [Input icons or text](#Input-icons-or-text)
 
 
 ## Working Examples
@@ -22,7 +23,7 @@ Create visually pleasing designs with built-in formatting styles using our versi
 > Download this example file and [import](Importing-and-exporting-form-designs) it into your design<br>
 > [example_styles_schema.json](examples/example_styles_schema.json)
 
-## Styles (Tutorial)
+## Styles(Tutorial)
 
 ### Components
 [Bootstrap Components](https://getbootstrap.com/docs/4.5/components/) can be added using the `Layout > HTML Element` in Advanced Fields. Copy and paste components from the examples on the Bootstrap site. There are also a few samples implemented here in the working example.
