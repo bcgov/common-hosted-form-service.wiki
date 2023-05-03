@@ -24,6 +24,7 @@ On this page
 ## Conditional forms fields (Tutorial)
 
 ## Simple Fields
+**[Back to top](#top)**
 
 ### Select List
 Drag and drop a `Select List` component into the designer and add some values on the `Data` tab. Ensure one has the value "other".
@@ -59,11 +60,5 @@ The "data" variable is the form data object which includes all of the form field
 
 The checkbox component will return a `true` or `false`. There is no need to compare it to a value.
 
-## Examples
 **[Back to top](#top)**
 
-> Try a working example<br>
-> [View example](https://submit.digital.gov.bc.ca/app/form/submit?f=9bc36ebf-c6c3-4f5a-9a8d-ea9e8acb0ded)
-
-> Download this example file and [import](Importing-and-exporting-form-designs) it into your design<br>
-> [example_conditional_logic_schema.json](examples/example_conditional_logic_schema.json)
