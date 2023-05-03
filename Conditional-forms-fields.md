@@ -1,16 +1,5 @@
 [Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components) > [Custom Components](https://github.com/bcgov/common-hosted-form-service/wiki/Custom-components) > [**Conditional forms fields**](https://github.com/bcgov/common-hosted-form-service/wiki/Conditional-forms-fields)
 ***
-
-You can show or hide components based on choices a user makes while filling out a form.
-This can be done by using simple fields or advanced JavaScript logic.
-
-On this page
-* [Examples](#examples)
-* [Simple fields](#Simple-fields)
-* [Advanced fields](#Advanced-fields)
-
-
-
 ## Examples
 **[Back to top](#top)**
 
@@ -19,6 +8,17 @@ On this page
 
 > Download this example file and [import](Importing-and-exporting-form-designs) it into your design<br>
 > [example_conditional_logic_schema.json](examples/example_conditional_logic_schema.json)
+
+***
+
+You can show or hide components based on choices a user makes while filling out a form.
+This can be done by using simple fields or advanced JavaScript logic.
+
+On this page
+* [Simple fields](#Simple-fields)
+* [Advanced fields](#Advanced-fields)
+
+
 
 ## Simple Fields
 **[Back to top](#top)**
