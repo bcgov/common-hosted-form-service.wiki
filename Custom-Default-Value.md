@@ -1,10 +1,5 @@
 [Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components) > [Custom Components](https://github.com/bcgov/common-hosted-form-service/wiki/Custom-components) > [**Custom Default Value**](https://github.com/bcgov/common-hosted-form-service/wiki/Custom-Default-Value)
 ***
-On this page:
-* [Examples](#Examples)
-* [Getting the Current User's Email](#Getting-the-Current-User's-Email)
-* [Tips](#Tips)
-
 ## Examples
 **[Back to top](#top)**
 
@@ -24,7 +19,11 @@ Example user field:
 You can give your form fields a custom default value, including details about the currently logged in user. 
 
 Custom Default Values are only available on Advanced Fields.
+***
 
+On this page:
+* [Getting the Current User's Email](#Getting-the-Current-User's-Email)
+* [Tips](#Tips)
 
 ## Getting the Current User's Email
 **[Back to top](#top)**
