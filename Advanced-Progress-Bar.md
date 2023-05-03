@@ -7,7 +7,7 @@
 
 > Download this example file and [import](Importing-and-exporting-form-designs) it into your design<br>
 > [-](-)
-
+---
 ## Advanced Progress Bar (Tutorial)
 
 A custom progress bar can be added to the form to enhance the user experience and indicate the remaining steps within the form. More features have been added to advance the functionalities of the progress bar.
@@ -17,8 +17,6 @@ A custom progress bar can be added to the form to enhance the user experience an
 - ability to perform validity checks on all the components ( e.g. input component) in each tab component
 - ability to indicate error colour in case the validity checks fail
 - each progress bar step has a title that corresponds with the title of each tab of the tab component
-
----
 
 ### Type A: Progress Bar with Tab Component
 
