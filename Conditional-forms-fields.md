@@ -6,9 +6,10 @@ This can be done by using simple fields or advanced JavaScript logic.
 
 On this page
 * [Examples](#examples)
-* [Simple fields](#Simple-fields)
-* [Advanced fields](#Advanced-fields)
 * [Conditional forms fields (Tutorial)](#Conditional-forms-fields-(Tutorial))
+  * [Simple fields](#Simple-fields)
+  * [Advanced fields](#Advanced-fields)
+
 
 
 ## Examples
