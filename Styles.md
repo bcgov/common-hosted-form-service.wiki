@@ -1,7 +1,6 @@
 [Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components) > [Custom Components](https://github.com/bcgov/common-hosted-form-service/wiki/Custom-components) > [**Styles**](https://github.com/bcgov/common-hosted-form-service/wiki/Styles)
 ***
 ## Working Examples
-**[Back to top](#top)**
 
 > Try a working example<br>
 > [View example](https://submit.digital.gov.bc.ca/app/form/submit?f=6ff5ba7d-ed8b-433e-a063-162f56627586)
