@@ -6,11 +6,21 @@
 Use the advanced field of the control you wish to populate with a calculated value.
 
 **On the page:**
+* [Examples](#examples)
 * [Data](#data)
 * [Calculated Values](#Calculated-values) 
-* [Examples](#examples)
+
+## Examples
+**[Back to top](#top)**
+
+> Try a working example<br>
+> [View example](https://submit.digital.gov.bc.ca/app/form/submit?f=858a4aba-7e7b-4019-80c1-78a414ee5129)
+
+> Download this example file and [import](Importing-and-exporting-form-designs) it into your design<br>
+> [example_calculated_values_schema.json](examples/example__calculated_values_schema.json)
 
 ## Data
+**[Back to top](#top)**
 
 To designate which data values for a selection should be used for calculated values in other fields, use the Data tab.
 
