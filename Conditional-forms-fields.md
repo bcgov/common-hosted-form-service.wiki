@@ -6,9 +6,8 @@ This can be done by using simple fields or advanced JavaScript logic.
 
 On this page
 * [Examples](#examples)
-* [Conditional forms fields (Tutorial)](#Conditional-forms-fields-(Tutorial))
-  * [Simple fields](#Simple-fields)
-  * [Advanced fields](#Advanced-fields)
+* [Simple fields](#Simple-fields)
+* [Advanced fields](#Advanced-fields)
 
 
 
@@ -20,8 +19,6 @@ On this page
 
 > Download this example file and [import](Importing-and-exporting-form-designs) it into your design<br>
 > [example_conditional_logic_schema.json](examples/example_conditional_logic_schema.json)
-
-## Conditional forms fields (Tutorial)
 
 ## Simple Fields
 **[Back to top](#top)**
