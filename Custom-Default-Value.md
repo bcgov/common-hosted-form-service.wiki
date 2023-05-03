@@ -2,7 +2,7 @@
 ***
 On this page:
 * [Examples](#Examples)
-* [Getting the Current User's Email](#Getting-the-current-user's-Email)
+* [Getting the Current User's Email](#Getting-the-Current-User's-Email)
 * [Tips](#Tips)
 
 ## Examples
