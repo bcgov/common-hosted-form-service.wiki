@@ -3,6 +3,8 @@
 
 On this page:
 - [Accessing forms](#Accessing-forms)
+  - [To set form access](#To-set-form-access)
+  - [To use Log in Required with BCeID](#To-use-Log-in-Required-with-BCeID)
 - [Managing admin teams](#Managing-admin-teams)
 - [Sharing a submission](#Sharing-a-submission)
 
@@ -10,6 +12,7 @@ On this page:
 You can set your CHEFS forms to be open for anyone, or you can require a user to log in before they can send you their information. 
 
 ## To set form access
+**[Back to top](#top)**
 
 You can choose from three levels of access for your form – **Public**, **Log-in Required**, and **Specific Team Members** (Figure 1).
 
