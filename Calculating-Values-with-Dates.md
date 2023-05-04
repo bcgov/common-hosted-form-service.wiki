@@ -2,7 +2,7 @@
 ***
 ## Examples
 > Try a working example<br>
-> [View example](https://submit.digital.gov.bc.ca/app/form/submit?f=d25b7478-9985-408c-87a5-8bb009304115)
+> [View example](https://submit.digital.gov.bc.ca/app/form/submit?f=506ccffb-b0c5-49b3-8f8f-8e5f9809e1a5)
 
 > Download this example file and [import](Importing-and-exporting-form-designs) it into your design<br>
 > [-](-)
