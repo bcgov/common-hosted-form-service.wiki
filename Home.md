@@ -1,5 +1,5 @@
 
-![Group 1754](https://user-images.githubusercontent.com/87393930/234978702-c87971c7-f510-41ec-b2c7-b99f0595d009.png)
+![Group 1777](https://user-images.githubusercontent.com/87393930/236341845-9ed2b1fe-f621-44db-b117-47c6b5185caf.png)
 
  [![Group 1731](https://user-images.githubusercontent.com/87393930/234980269-b11a6483-8685-4765-b223-a06389595a16.png) ](https://github.com/bcgov/common-hosted-form-service/wiki/About-CHEFS) 
 [![Group 1731](https://user-images.githubusercontent.com/87393930/234980342-5c60c782-2ae5-4900-a490-7fa83d829b8f.png) ](https://github.com/bcgov/common-hosted-form-service/wiki/Product-roadmap)
