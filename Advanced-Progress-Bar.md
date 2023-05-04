@@ -6,7 +6,7 @@
 > [View Example: Progress Bar with Validation](https://submit.digital.gov.bc.ca/app/form/submit?f=4e702761-c6af-4b10-91d0-0950b964cf4d)
 
 > Download this example file and [import](Importing-and-exporting-form-designs) it into your design<br>
-> [example_conditional_logic_schema.json](examples/example_conditional_logic_schema.json)
+> [example_progress_bar_with_validation_schema.json](examples/example_progress_bar_with_validation_schema.json)
 
 ---
 ## Advanced Progress Bar (Tutorial)
