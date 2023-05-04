@@ -22,3 +22,5 @@
   * [Local CHEFS Instance Setup](Local-CHEFS-Instance-Setup)
   * [Pathfinder SSO client](Pathfinder-SSO-client)
   * [Developer Additional Resources](Developer-Additional-Resources)
+
+![Rectangle 2223](https://user-images.githubusercontent.com/87393930/236332186-be4fbc4f-7fb4-4ca7-829f-d959db37ead9.png)
