@@ -1,65 +1,22 @@
 
-![image](https://user-images.githubusercontent.com/87393930/235489124-f67f2c0f-c4a8-4e95-96b9-dc3bfcc3c6d2.png)
+![Group 1754](https://user-images.githubusercontent.com/87393930/234978702-c87971c7-f510-41ec-b2c7-b99f0595d009.png)
 
-**Dear CHEFS users,**
+ [![Group 1731](https://user-images.githubusercontent.com/87393930/234980269-b11a6483-8685-4765-b223-a06389595a16.png) ](https://github.com/bcgov/common-hosted-form-service/wiki/About-CHEFS) 
+[![Group 1731](https://user-images.githubusercontent.com/87393930/234980342-5c60c782-2ae5-4900-a490-7fa83d829b8f.png) ](https://github.com/bcgov/common-hosted-form-service/wiki/Product-roadmap)
+  [![Group 1731](https://user-images.githubusercontent.com/87393930/234980474-16c92a7c-2735-46e6-8ef3-2eb2de55ae23.png) ](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Capabilities)
 
-**We would like to inform you that our Wiki will undergo a major redesign from Monday, May 1, to Friday, May 5. During this time, we will be updating pages, links, and content, which may result in temporary outages or unavailability of the Wiki.**
-
-**We apologize for any inconvenience this may cause and appreciate your patience during this time. If you have any questions or concerns, please contact us at [submit.digital@gov.bc.ca](mailto:submit.digital@gov.bc.ca).**
-
-**Thank you for your support.**
-
-***
+ [![Group 1731](https://user-images.githubusercontent.com/87393930/234980631-5f27e0b8-0108-40fe-aae7-9214c2558f87.png) ](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components) 
+[![Group 1731](https://user-images.githubusercontent.com/87393930/234985005-9b80716e-04e9-4206-a54a-618aae807b92.png) ](https://github.com/bcgov/common-hosted-form-service/wiki/Developer)[![Group 1731](https://user-images.githubusercontent.com/87393930/235529131-9f6f7ece-e62e-4453-b783-64837d6c8970.png) ](https://chefs-fider.apps.silver.devops.gov.bc.ca//)
 
 
+ ## Contact Us
+[![Group 1731](https://user-images.githubusercontent.com/87393930/235528747-6ae2733a-d681-4061-9592-10a7bb5f90ec.png) ](https://teams.microsoft.com/l/channel/19%3a34b9d4b4deb54eebaa9be8bc1ccf02f7%40thread.tacv2/CHEFS?groupId=bef8086f-20c7-43a4-bd07-29ce764e818c&tenantId=6fdb5200-3d0d-4a8a-b036-d3685e359adc)
+[![Group 1731](https://user-images.githubusercontent.com/87393930/235528876-f8722a47-3c46-4615-98bf-3ae5f5d9506b.png) ](https://chat.developer.gov.bc.ca/channel/common-components)
+<a href="mailto:submit.digital@gov.bc.ca?subject=Subject%20Line&body=Body%20Text" target="_blank">
+  <img src="https://user-images.githubusercontent.com/87393930/234963947-1e93153f-4ce2-4ffc-b2b4-15e18a6db2e4.png" alt="Image description">
+</a> 
 
-[Common Hosted Form Service (CHEFS)](https://submit.digital.gov.bc.ca/app/) is a web-based application for creating web forms and managing collected data
 
 
 
-**On this page:**
 
-* [Features](#Features)
-* [Getting started and support](#Getting-started-and-support)
-* [Cost](#Cost)
-* [Privacy and data storage](#Privacy-and-data-storage)
-* [Product development](#Product-development)
-* [Feature requests](#Feature-requests)
-* [Contact us](#Contact-us)
-
-## Features
-
-A user-friendly, hosted service for teams to create and publish their own web forms. Some of CHEFS features include:
-* Drag and drop form fields into custom layouts
-* Manage multiple form versions
-* Export and re-use your form designs
-* Manage your team’s permissions to view and export form submission data
-
-[Learn more about the CHEFS features](Overview)
-
-## Getting started and support
-To start creating forms, you can [watch a series of short videos](https://www.youtube.com/playlist?list=PL9CV_8JBQHirsQAShw45PZeU1CkU88Q53) on how to build your first form, or follow our [Quick start guide](Quick-Start-Guide). For more advanced questions CHEFS, please review our:
-
-* [Creating forms](Creating-forms) - learn about some of the different features in CHEFS
-* [Training Video](https://www.youtube.com/watch?v=Wf432lBjcTA) - Watch an hour-long tutorial on how to use CHEFS. Note: We have updated CHEFS since May 2021. Follow our [Product road map](Product-roadmap) to stay up-to-date on all feature updates.
-* If you want to host your own version of CHEFS, please follow our [CHEFS ReadMe](https://github.com/bcgov/common-hosted-form-service/blob/master/README.md)
-
-## Cost
-CHEFS is a free service available to all B.C. government employees and contractors.
-
-## Privacy and data storage
-It's your responsibility to comply with privacy laws governing the collection, use and disclosure of personally identifiable information.
-
-[Learn more about CHEFS privacy and data collection](Privacy-and-data-collection)
-
-## Product development
-Review our [product roadmap](product-roadmap) to see what features are upcoming for CHEFS.
-
-If you or your team is interested in contributing to the project, you can fork our code base and contribute new features. For more details, please see the [CHEFS ReadMe](https://github.com/bcgov/common-hosted-form-service/blob/master/README.md) to host your own.
-
-## Feature requests
-Do you have a feature request for CHEFS? Post your ideas, leave a comment or vote on our [Fider board](https://chefs-fider.apps.silver.devops.gov.bc.ca/). Your participation will help us decide on what to build next.
-
-## Contact us
-You also can reach out to the CHEFS team directly at [submit.digital@gov.bc.ca](mailto:submit.digital@gov.bc.ca).
-***
