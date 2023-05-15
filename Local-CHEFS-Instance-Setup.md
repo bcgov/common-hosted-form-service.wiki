@@ -18,7 +18,7 @@ Ensure that [Docker](https://www.docker.com/get-started/) is installed on your l
 
 Start by cloning the [CHEFS source code](https://github.com/bcgov/common-hosted-form-service) onto your local machine and download `build_package.zip` linked below.
 
-[build_package.zip](https://github.com/bcgov/common-hosted-form-service/files/9973552/build_package.zip)
+[build_package.zip](https://github.com/bcgov/common-hosted-form-service/files/11479953/build_package.zip)
 
 Unzip the file and move the `local.json` file such that the CHEFS directory structure follows `/common-hosted-form-service/app/config/local.json` .The `chefs_build` directory contains the directory structure and docker file for building CHEFS.
 
