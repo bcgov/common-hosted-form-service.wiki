@@ -1,10 +1,6 @@
 [Home](.) > [CHEFS Components](CHEFS-Components) > **[Form Accessibility](Form-Accessibility)** 
 ***
 
-what/Why it's important
+Accessibility is important because it empowers everyone to access and use CHEFS forms. It ensures equal access and inclusion, enabling individuals to navigate and interact with forms on an equal footing. By making forms accessible, such as providing clear instructions and appropriate labels, we empower people to fully engage and participate. Accessibility not only benefits all users but also improves their experience and ensures compliance with accessibility standards. It fosters an inclusive environment where everyone can confidently and independently interact with CHEFS forms.
 
-standards to follow
-
-how it's done by formio
-
-always room for improvement
+Forms created with CHEFS are made up of form components that already include accessibility features. These form components use ARIA attributes to ensure that labels, tooltips, and descriptions are accessible. While CHEFS simplifies the process of building accessible forms, developers still need to be mindful of accessibility principles to create truly inclusive experiences. By leveraging the built-in accessibility features of CHEFS form components, developers can expedite the development process while maintaining a focus on other accessibility considerations.
