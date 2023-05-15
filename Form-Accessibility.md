@@ -9,4 +9,4 @@ As an example, the Vox screen reader for the Chrome browser will read this compo
 
 ![image](https://github.com/bcgov/common-hosted-form-service/assets/35532993/c8b8c810-fef2-4880-b57e-33b161f7a8bc)
 
-as _"This is the label. This is the tooltip. This is the description. Edit text"_.
+as _"This is the label. This is the tooltip. This is the description. Edit text"_. Note that the user does not need to hover, etc, to “pop up” the tooltip to have it read out.
