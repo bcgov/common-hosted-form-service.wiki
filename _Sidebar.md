@@ -18,6 +18,8 @@
   * [Custom Components](Custom-Components)
   * [Examples of CHEFS forms and features](Examples-of-CHEFS-forms-and-features)
   * [Form Accessibility](Form-Accessibility)
+  * [Multi language (Internalizational) Support] (Form-multilanguage)
+
 
 * [Developer](Developer) 
   * [Local CHEFS Instance Setup](Local-CHEFS-Instance-Setup)
