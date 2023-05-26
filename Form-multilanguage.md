@@ -32,7 +32,9 @@ CHEFS is developed to support multiple languages. The list of languages currentl
 
    繁體中文 (Traditional Chinese)
 
+
 ![Screenshot 2023-05-26 143012](https://github.com/bcgov/common-hosted-form-service/assets/14250649/aa253e4c-30a7-4894-b869-dddea26ee0e1)
+
 
 The example below shows the CHEFS homepage in the English language, and after the language switch to the French language, it shows looks like in the French Language.
 
