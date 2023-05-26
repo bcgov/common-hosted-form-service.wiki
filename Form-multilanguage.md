@@ -55,4 +55,6 @@ Step 1:
 V) Note: you can add more language(s) by copying and past  i18.addResources("fr", "translation", {"Last Name": "Nom de famille", "First Name": 
        "Prénom"}); into different lines, and change this "fr" to the shortcode of the languages you want in your translation
 
+****Download Template:****
+
 
