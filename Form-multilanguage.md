@@ -52,26 +52,34 @@ The example below shows the CHEFS homepage in the English language, and after th
 
 Designing multi-language forms is a different process from translation in CHEFS and Form.io. Please follow the steps below on how to design one
 
-Step 1: 
-   I Drag the Hidden component into the Form Builder
+Steps: 
+   1. Drag the Hidden component into the Form Builder
+   2. In the logic tab of the component, click on the "Add Logic" button  
+   3. For the Logic Name field let's type "translations", and in the Trigger > type field, select "javascript"  
+   4. copy and paste the code below into the Text Area of the javascript   
+```
+   const { root} = instance;
+   const i18 = root.i18next;
+   i18.addResources("en", "translation", {"Last Name": "Last Name", "First Name": "First Name" });
+   i18.addResources("fr", "translation", {"Last Name": "Nom de famille", "First Name": "Prénom" });
+```
+5. Add more language(s) by copying and pasting a new line to the end of the file,   
+6. Change "fr" to the [shortcode](https://support.microsoft.com/en-us/topic/country-region-and-language-codes-add36afe-804a-44f1-ae68-cfb9c9b72f8b) of the languages you want in your translation  
+7. put in the comma separated list of translations ("English phrase" : "translated phrase",)  
 
-   II In the logic tab of the component, click on the "Add Logic" button
+If you had lots of phrases to translate you can format your translation file like this
+``` 
+   const { root} = instance;
+   const i18 = root.i18next;
+   // repeat this section for each language
+   i18.addResources("en", "translation", {
+      "First phrase": "First translated phrase", // repeat one of these lines for each translated phrase
+      "Second phrase": "Second translated phrase",  
+      "Third phrase": "Third translated phrase" // last translation line has no comma
+   });
+   // end repeat section for each language
+```  
 
-   III Enter the name of your logic into the Logic Name field, and in the Trigger > type field, select javascript
-
-   IV copy and paste the code below into the Text Area of the javascript
-
-      `const { root} = instance;
-       const i18 = root.i18next;
-       i18.addResources("en", "translation", {"Last Name": "Last Name",
-        "First Name": "First Name"
-       });
-       i18.addResources("fr", "translation", {"Last Name": "Nom de famille",
-        "First Name": "Prénom"
-       });`
-
-V) Note: you can add more language(s) by copying and past  i18.addResources("fr", "translation", {"Last Name": "Nom de famille", "First Name": 
-       "Prénom"}); into different lines, and change this "fr" to the shortcode of the languages you want in your translation
 
 ****Download Template:****
 
