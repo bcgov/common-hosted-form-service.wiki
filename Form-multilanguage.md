@@ -8,21 +8,21 @@
    4. it expands reach.
 
 The list of languages currently supported by CHEFS is below:
-   - Arabic  
-   - English  
-   - Español (Spanish)  
-   - فارسی (Farsi)  
-   - Français (French)  
-   - हिंदी (Hindi)  
-   - 日本語 (Japanese)  
-   - 한국어 (Korean)  
-   - ਪੰਜਾਬੀ (Punjabi)  
-   - Русский (Russian)  
-   - Tagalog (Filipino)  
-   - Українська (Ukrainian)  
-   - Tiếng Việt (Vietnamese)  
-   - 简体中文 (Simplified Chinese)
-   - 繁體中文 (Traditional Chinese)  
+   - Arabic : keyword: 'ar'
+   - English : keyword: 'en' 
+   - Español (Spanish) : keyword: 'es'
+   - فارسی (Farsi) : keyword: 'fa' 
+   - Français (French) : keyword: 'fr'
+   - हिंदी (Hindi) : keyword: 'hi'
+   - 日本語 (Japanese) : keyword: 'ja'
+   - 한국어 (Korean) : keyword: 'ko'
+   - ਪੰਜਾਬੀ (Punjabi) : keyword: 'pa'
+   - Русский (Russian) : keyword: 'ru'
+   - Tagalog (Filipino) : keyword: 'tl'
+   - Українська (Ukrainian) : keyword: 'uk' 
+   - Tiếng Việt (Vietnamese) : keyword: 'vi'  
+   - 简体中文 (Simplified Chinese) : keyword: 'zh'
+   - 繁體中文 (Traditional Chinese) : keyword: 'zhTW'
 
 The example below shows the CHEFS homepage in the English language, and after the language switch to the French language, it shows looks like in the French Language.
 
