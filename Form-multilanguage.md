@@ -34,9 +34,10 @@ The example below shows the CHEFS homepage in the English language, and after th
 Designing multi-language forms is a different process from translation in CHEFS and Form.io. Please follow the steps below on how to design one
 
 Steps: 
-   1. Drag the Hidden component into the Form Builder
+   1. Drag the component called "Hidden" onto your Form (this is found on the "Advanced Data" section)
    2. In the logic tab of the component, click on the "Add Logic" button  
-   3. For the Logic Name field let's type "translations", and in the Trigger > type field, select "javascript"  
+   3. For the Logic Name field let's type "translations"
+   4. For the Trigger type, select "javascript"  
    4. copy and paste the code below into the Text Area of the javascript   
 ```
    const { root} = instance;
