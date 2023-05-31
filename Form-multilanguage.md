@@ -9,14 +9,17 @@
 
 The list of languages currently supported by CHEFS is below:
    - Arabic : keyword: 'ar'
+   - German : keyword: 'de'
    - English : keyword: 'en' 
    - Español (Spanish) : keyword: 'es'
    - فارسی (Farsi) : keyword: 'fa' 
    - Français (French) : keyword: 'fr'
    - हिंदी (Hindi) : keyword: 'hi'
+   - Italian : keyword: 'it'
    - 日本語 (Japanese) : keyword: 'ja'
    - 한국어 (Korean) : keyword: 'ko'
    - ਪੰਜਾਬੀ (Punjabi) : keyword: 'pa'
+   - Portuguese: keyword: 'pt'
    - Русский (Russian) : keyword: 'ru'
    - Tagalog (Filipino) : keyword: 'tl'
    - Українська (Ukrainian) : keyword: 'uk' 
