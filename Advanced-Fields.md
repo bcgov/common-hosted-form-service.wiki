@@ -1,6 +1,9 @@
 [Home](https://github.com/bcgov/common-hosted-form-service/wiki)> [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components)  > [Form Builder Components](https://github.com/bcgov/common-hosted-form-service/wiki/Form-Builder-Components) > **[Advanced Fields](https://github.com/bcgov/common-hosted-form-service/wiki/Advanced-Fields)**
 ***
+Certainly! Here's a markdown table with two columns:
+
+| ![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/f66e916a-a618-41cc-b81d-9929e71a1a7c) | Advanced Fields in form builders are an extension of Basic Fields, specifically designed to cater to more complex requirements. They offer additional features, functionality, or customization options beyond what the Basic Components provide |
+|----------|----------|
 
 
-![image](https://user-images.githubusercontent.com/87393930/233499875-31c75300-2208-487e-a094-d734d71af088.png)
-![image](https://user-images.githubusercontent.com/87393930/236028029-f108b1b5-bb95-40d6-9e6d-548ee89fc9e3.png)
+
