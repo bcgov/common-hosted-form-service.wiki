@@ -28,5 +28,3 @@ This component allows you to group other components, such as Text Field, Text Ar
 ### Panel
 
 
-
-
