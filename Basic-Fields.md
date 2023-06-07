@@ -4,25 +4,38 @@
 | ![image](https://user-images.githubusercontent.com/87393930/233499716-8587992d-9cd3-4e8f-b842-29827ef10a96.png) | The basic fields in the Form Builder are commonly used in traditional web forms. You'll likely be familiar with these components if you've used a Form Builder before.  |
 |----------|----------|
 
+**Page content:**
 
-### Text Field
+* [Text Field](#Text-Field)
+* [A Multi-Line Text](#A-Multi-Line-Text)
+* [Select List](#Select-List)
+* [Checkbox](#Checkbox)
+* [Checkbox Group](#Checkbox-Group)
+* [Radio Group](#Radio-Group)
+* [Number](#Number)
+* [Phone Number](#Phone-Number)
+* [Email](#Email)
+* [Date/Time](#Date/Time)
+* [Day](#Day)
 
-### A Multi-Line Text 
+## Text Field
 
-### Select List
+## A Multi-Line Text 
 
-### Checkbox
+## Select List
 
-### Checkbox Group
+## Checkbox
 
-### Radio Group
+## Checkbox Group
 
-### Number
+## Radio Group
 
-### Phone Number
+## Number
 
-### Email
+## Phone Number
 
-### Date/Time
+## Email
 
-### Day
+## Date/Time
+
+## Day
