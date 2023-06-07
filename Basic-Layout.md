@@ -11,14 +11,14 @@
 * [Tabs](#Tabs) 
 * [Panel](#Panel)    
 
-### Text/Images
+## Text/Images
 
 Text/Images is a versatile input field where you can enter short and general text. It offers options to define rules and validations for the input, allowing you to control and format the information according to specific requirements. Additionally, this field provides the capability to import images into your form.
 
 ![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/1d3f5a2d-b060-42cb-b52c-858bb0648065)
 
 
-### Columns
+## Columns
 **[Back to top](#top)**
 
 This component allows you to group other components, such as Text Field, Text Area, Checkbox, and more, into columns that can be customized. You can use Columns when you want to show multiple components in a single line or to save space vertically on your form.
@@ -26,9 +26,9 @@ This component allows you to group other components, such as Text Field, Text Ar
 ![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/2917250e-6fee-42c2-9ad4-95ff46a66672)
 
 
-### Tabs
+## Tabs
 **[Back to top](#top)**
-### Panel
+## Panel
 **[Back to top](#top)**
 
 
