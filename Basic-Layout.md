@@ -5,7 +5,9 @@
 |----------|----------|
 
 * [Text/Images](###Text/Images)
-* [Columns](#Columns)       
+* [Columns](#Columns)
+* [Tabs](#Tabs) 
+* [Panel](#Panel)        
 
 ### Text/Images
 
