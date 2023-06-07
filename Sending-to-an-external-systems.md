@@ -9,7 +9,7 @@ CHEFS forms can be used to save data into the CHEFS backend by default, but can 
 * [Modify button behaviour](#modify-button-behaviour)
 * [Set POST options](#Set-POST-options)
 * [Post](#Post)
-* [Examples](#Examples)
+
 
 ## Modify button behaviour
 Build your form as required and edit the button at the bottom.
