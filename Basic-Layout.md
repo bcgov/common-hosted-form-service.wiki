@@ -19,6 +19,7 @@ Text/Images is a versatile input field where you can enter short and general tex
 
 
 ### Columns
+**[Back to top](#top)**
 
 This component allows you to group other components, such as Text Field, Text Area, Checkbox, and more, into columns that can be customized. You can use Columns when you want to show multiple components in a single line or to save space vertically on your form.
 
@@ -26,6 +27,8 @@ This component allows you to group other components, such as Text Field, Text Ar
 
 
 ### Tabs
+**[Back to top](#top)**
 ### Panel
+**[Back to top](#top)**
 
 
