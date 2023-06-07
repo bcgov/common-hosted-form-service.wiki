@@ -47,9 +47,4 @@ After the POST occurs, the interface will show `Success` to the user.
 
 ![success message](images/external_submit_success.png)
 
-## Examples
-**[Back to top](#top)**
-
-> Download this example file and [import](Import-Export) it into your design<br>
-> [example_external_systems_schema.json](examples/example_external_systems_schema.json)
 
