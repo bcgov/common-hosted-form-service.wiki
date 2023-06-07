@@ -4,24 +4,44 @@
 | ![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/f66e916a-a618-41cc-b81d-9929e71a1a7c) | Advanced Fields in form builders are an extension of Basic Fields, specifically designed to cater to more complex requirements. They offer additional features, functionality, or customization options beyond what the Basic Components provide |
 |----------|----------|
 
-### Text Field
-### Email
-### Text Area
-### Url
-### Number
-### Phone Number
-### Tags
-### Address
-### Password
-### Date/Time
-### Checkbox
-### Day
-### Time
-### Select Boxes
-### Select
-### Currency
-### Radio
-### Button
-### Survey
-### Signature
+## Text Field
+**[Back to top](#top)**
+## Email
+**[Back to top](#top)**
+## Text Area
+**[Back to top](#top)**
+## Url
+**[Back to top](#top)**
+## Number
+**[Back to top](#top)**
+## Phone Number
+**[Back to top](#top)**
+## Tags
+**[Back to top](#top)**
+## Address
+**[Back to top](#top)**
+## Password
+**[Back to top](#top)**
+## Date/Time
+**[Back to top](#top)**
+## Checkbox
+**[Back to top](#top)**
+## Day
+**[Back to top](#top)**
+## Time
+**[Back to top](#top)**
+## Select Boxes
+**[Back to top](#top)**
+## Select
+**[Back to top](#top)**
+## Currency
+**[Back to top](#top)**
+## Radio
+**[Back to top](#top)**
+## Button
+**[Back to top](#top)**
+## Survey
+**[Back to top](#top)**
+## Signature
+**[Back to top](#top)**
 
