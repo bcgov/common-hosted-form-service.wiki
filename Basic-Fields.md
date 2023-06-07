@@ -15,7 +15,7 @@
 * [Number](#Number)
 * [Phone Number](#Phone-Number)
 * [Email](#Email)
-* [Date/Time](#Date/Time)
+* [Date/Time](#Date-Time)
 * [Day](#Day)
 
 ## Text Field
