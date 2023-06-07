@@ -7,7 +7,8 @@
 * [Text/Images](###Text/Images)
 * [Columns](#Columns)
 * [Tabs](#Tabs) 
-* [Panel](#Panel)        
+* [Panel](#Panel)    
+***    
 
 ### Text/Images
 
