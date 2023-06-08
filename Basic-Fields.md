@@ -54,11 +54,16 @@ A checkbox is a user interface element used for binary selections. Users can cli
 
 A Checkbox group field is a collection of checkboxes allowing users to select multiple options simultaneously. Users can choose from a predefined set of choices by clicking on the checkboxes.
 
-![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/a1bbe737-3bc8-4ead-9e6d-fb9be5a6a97b)
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/16a1229e-57bb-4f60-bd75-ad17f94e4378)
 
 
 ## Radio Group
 **[Back to top](#top)**
+
+A Radio group field presents a set of mutually exclusive options where users can select only one choice. It typically consists of a list of radio buttons, each representing an option. Users can select their preferred option by clicking on the corresponding radio button. Radio group fields are commonly used in forms and surveys where users need to choose a single option from a predefined set of choices.
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/671d7bbe-d4c4-48f8-8734-52651aa3190c)
+
 
 ## Number
 **[Back to top](#top)**
