@@ -28,6 +28,9 @@ This component allows you to group other components, such as Text Field, Text Ar
 
 ## Tabs
 **[Back to top](#top)**
+
+This component organizes different sets of fields into separate tabs. It works similarly to a step-by-step wizard, where users can switch between tabs using a navigation bar with tab buttons. Each tab can contain a specific group of components that can be accessed by clicking on the corresponding tab button.
+
 ## Panel
 **[Back to top](#top)**
 
