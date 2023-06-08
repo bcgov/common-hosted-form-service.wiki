@@ -13,7 +13,7 @@
 
 ## Text/Images
 
-Text/Images is a versatile input field where you can enter short and general text. It offers options to define rules and validations for the input, allowing you to control and format the information according to specific requirements. Additionally, this field provides the capability to import images into your form.
+
 
 ![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/1d3f5a2d-b060-42cb-b52c-858bb0648065)
 
