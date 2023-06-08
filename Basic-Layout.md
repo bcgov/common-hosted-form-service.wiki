@@ -13,7 +13,7 @@
 
 ## Text/Images
 
-
+A text/image component merges text editing capabilities with the option to include images and multimedia content in a form or document. It offers users a user-friendly interface for editing and formatting text while integrating visuals like images and multimedia elements.
 
 ![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/1d3f5a2d-b060-42cb-b52c-858bb0648065)
 
