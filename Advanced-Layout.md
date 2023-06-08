@@ -9,7 +9,7 @@
 * [HTML Element](#HTML-Element)
 * [Content](#Content)
 * [Columns](#Columns)
-* [FieldSset](#FieldSet)
+* [FieldSet](#FieldSet)
 * [Panel](#Panel)
 * [Table](#Table)
 * [Tabs](#Tabs)
