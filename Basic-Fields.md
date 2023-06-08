@@ -36,6 +36,11 @@ A multi-line input field, also known as a Text Area, provides users with a large
 ## Select List
 **[Back to top](#top)**
 
+A select list field, also known as a dropdown or drop-down list, is a user interface component that presents a list of predefined options for selection. It allows users to choose one option from a list of available choices.
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/81f7be81-8001-42f1-b7a6-854c84bc508f)
+
+
 ## Checkbox
 **[Back to top](#top)**
 
