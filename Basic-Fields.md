@@ -84,8 +84,22 @@ The Phone Number field includes an input mask that requires users to enter the d
 ## Email
 **[Back to top](#top)**
 
+The Email component is a string field that carries special input validation ensuring the entered data is in a valid email format. A valid email address consists of an email prefix and an email domain, both in acceptable formats.
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/a51235e4-cbfc-4efc-90b4-b1caaa44a5f9)
+
+
 ## Date Time
 **[Back to top](#top)**
 
+The Date/Time component is a powerful and flexible component that offers many options for validation, date ranges, and calculations
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/bb7e6be4-6ce6-4160-803f-8100369b0b83)
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/2ecc641c-3b41-40c2-bba3-429d9677ea00)
+
 ## Day
 **[Back to top](#top)**
+
+The Day component is used to enter values for the Day, Month, and Year using a number or select type of field.
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/eefc36a8-5ebe-4827-b085-27aca6d1ed29)
