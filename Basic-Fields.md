@@ -52,6 +52,11 @@ A checkbox is a user interface element used for binary selections. Users can cli
 ## Checkbox Group
 **[Back to top](#top)**
 
+A Checkbox group field is a collection of checkboxes allowing users to select multiple options simultaneously. Users can choose from a predefined set of choices by clicking on the checkboxes.
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/a1bbe737-3bc8-4ead-9e6d-fb9be5a6a97b)
+
+
 ## Radio Group
 **[Back to top](#top)**
 
