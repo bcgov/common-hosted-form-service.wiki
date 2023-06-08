@@ -34,4 +34,5 @@ This component organizes different sets of fields into separate tabs. It works s
 ## Panel
 **[Back to top](#top)**
 
+A Panel is a useful tool for grouping fields together with a title and visual style. It helps you organize your components and create a more visually appealing user interface.
 
