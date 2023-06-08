@@ -68,6 +68,11 @@ A Radio group field presents a set of mutually exclusive options where users can
 ## Number
 **[Back to top](#top)**
 
+Use a Number field whenever a field should be limited to a number value type. There are options to set thousands separators,  decimal places, and decimal requirements.
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/3ab2360b-24c3-47fa-a617-ca31fce69708)
+
+
 ## Phone Number
 **[Back to top](#top)**
 
