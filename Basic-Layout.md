@@ -36,8 +36,7 @@ This component organizes different sets of fields into separate tabs. It works s
 
 ## Panel
 **[Back to top](#top)**
-![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/d44bdf08-a825-4ac3-8722-a6e971fee24b)
-
 
 A Panel is a useful tool for grouping fields together with a title and visual style. It helps you organize your components and create a more visually appealing user interface.
 
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/d44bdf08-a825-4ac3-8722-a6e971fee24b)
