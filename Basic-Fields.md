@@ -76,6 +76,11 @@ Use a Number field whenever a field should be limited to a number value type. Th
 ## Phone Number
 **[Back to top](#top)**
 
+The Phone Number field includes an input mask that requires users to enter the data in a specific phone number format. This ensures that the entered information adheres to the standard phone number format.
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/770ca3d6-99f3-4767-8607-7361c18900fa)
+
+
 ## Email
 **[Back to top](#top)**
 
