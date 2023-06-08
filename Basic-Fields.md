@@ -44,6 +44,11 @@ A select list field, also known as a dropdown or drop-down list, is a user inter
 ## Checkbox
 **[Back to top](#top)**
 
+A checkbox is a user interface element used for binary selections. Users can click on the checkbox to toggle between a checked and unchecked state. It is commonly used to represent options or preferences that users can select or deselect with a simple click.
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/e1f7de5a-c8de-4dc6-8e91-109c5bd9e517)
+
+
 ## Checkbox Group
 **[Back to top](#top)**
 
