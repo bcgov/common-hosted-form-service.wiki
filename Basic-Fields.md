@@ -28,6 +28,11 @@
 ## A Multi-Line Text 
 **[Back to top](#top)**
 
+A multi-line input field, also known as a Text Area, provides users with a larger space to input and edit text compared to a regular single-line Text Field. It allows users to enter multiple lines of text, making it suitable for longer messages, descriptions, or comments.
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/fd51449d-841e-49e4-8e29-0d8bcc37a8b3)
+
+
 ## Select List
 **[Back to top](#top)**
 
