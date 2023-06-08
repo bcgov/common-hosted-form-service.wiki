@@ -31,8 +31,13 @@ This component allows you to group other components, such as Text Field, Text Ar
 
 This component organizes different sets of fields into separate tabs. It works similarly to a step-by-step wizard, where users can switch between tabs using a navigation bar with tab buttons. Each tab can contain a specific group of components that can be accessed by clicking on the corresponding tab button.
 
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/1a284da7-e8e8-43cb-b8c1-ddb75f678720)
+
+
 ## Panel
 **[Back to top](#top)**
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/d44bdf08-a825-4ac3-8722-a6e971fee24b)
+
 
 A Panel is a useful tool for grouping fields together with a title and visual style. It helps you organize your components and create a more visually appealing user interface.
 
