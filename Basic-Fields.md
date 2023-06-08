@@ -21,6 +21,10 @@
 ## Text Field
 **[Back to top](#top)**
 
+ A Text Field can be used for short and general text input. There are options to define input masks and validations, allowing users to develop information into desired formats.
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/f9179d5e-1d21-43e7-940f-9bd03d1fccfe)
+
 ## A Multi-Line Text 
 **[Back to top](#top)**
 
