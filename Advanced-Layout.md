@@ -40,6 +40,9 @@ The advanced column component groups various components, such as Text Fields, Te
 
 ## FieldSet
 **[Back to top](#top)**
+
+A Field Set can be used to create a title for an area of the form or grouping of components. This is useful to put inside Layout components or in between lots of related components. The Field Set is for display only and will not be saved to the API.
+
 ## Panel
 **[Back to top](#top)**
 ## Table
