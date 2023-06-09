@@ -9,7 +9,7 @@
 * [HTML Element](#HTML-Element)
 * [Content](#Content)
 * [Columns](#Columns)
-* [FieldSet](#FieldSet)
+* [Field Set](#Field-Set)
 * [Panel](#Panel)
 * [Table](#Table)
 * [Tabs](#Tabs)
@@ -38,7 +38,7 @@ A Content component may be added to a form to provide non-field information such
 
 The advanced column component groups various components, such as Text Fields, Text Areas, Checkboxes, etc., into customizable columns. It is used to display multiple components in a single line or save vertical space on a form. This component also provides additional logic and functionality for enhanced capabilities.
 
-## FieldSet
+## Field Set
 **[Back to top](#top)**
 
 A Field Set can be used to create a title for an area of the form or grouping of components. This is useful to put inside Layout components or in between lots of related components. The Field Set is for display only and will not be saved to the API.
