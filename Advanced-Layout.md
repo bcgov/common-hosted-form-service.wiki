@@ -17,6 +17,13 @@
 
 ## HTML Element
 **[Back to top](#top)**
+
+An HTML Element component may be added to a form to display a single HTML Element. This is useful if you wish to quickly insert and configure some HTML in your form. All unsafe HTML is stripped before rendering to prevent cross-site scripting exploits. 
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/39bb8182-66d9-435c-aadc-cf5fdd14ae65)
+
+
+
 ## Content 
 **[Back to top](#top)**
 ## Columns 
