@@ -43,7 +43,7 @@ The advanced column component groups various components, such as Text Fields, Te
 
 A Field Set can be used to create a title for an area of the form or grouping of components. This is useful to put inside Layout components or in between lots of related components. The Field Set is for display only and will not be saved to the API.
 
-![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/a57b134a-a98f-4830-955f-82386a30a469)
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/689c98fa-f4e9-4ee7-a424-39809b9e530f)
 
 
 ## Panel
