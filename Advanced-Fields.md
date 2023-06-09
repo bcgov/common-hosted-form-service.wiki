@@ -52,6 +52,6 @@ Text/Images is a versatile input field where you can enter short and general tex
 - [Basic Layout](Basic-Layout) 
 - [Basic Fields](Basic-Fields) 
 - [Advanced Layout](Advanced-Layout) 
-- **Advanced Fields **
+- **Advanced Fields**
 - [Advanced Data](Advanced-Data)
 - [BC Government](BC-Government)
