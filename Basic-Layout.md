@@ -41,5 +41,5 @@ A Panel is a useful tool for grouping fields together with a title and visual st
 
 ![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/d44bdf08-a825-4ac3-8722-a6e971fee24b)
 
-[Previous](previous-page.md) | [Next](next-page.md)
+[Previous](#Basic-Fields) | [Next](next-page.md)
 
