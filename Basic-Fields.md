@@ -104,3 +104,9 @@ The Day component is used to enter values for the Day, Month, and Year using a n
 
 ![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/eefc36a8-5ebe-4827-b085-27aca6d1ed29)
 
+- [Basic Layout](Basic-Layout) 
+- [Basic Fields](Basic-Fields) 
+- [Advanced Layout](Advanced-Layout) 
+- [Advanced Fields](Advanced-Fields) 
+- [Advanced Data](Advanced-Data)
+- [BC Government](BC-Government)
