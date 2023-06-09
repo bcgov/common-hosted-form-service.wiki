@@ -27,7 +27,7 @@ An HTML Element component may be added to a form to display a single HTML Elemen
 ## Content 
 **[Back to top](#top)**
 
-A Content component may be added to a form to provide non-field information such as contextual language, headers, or media. For example, if you need instructions at the top of a form that are for display only, use the Content component. The Content component value is not submitted back to the server. When compared to a text or image component, a content component offers additional logic and layout capabilities.
+A Content component may be added to a form to provide non-field information such as contextual language, headers, or media. For example, if you need instructions at the top of a form that are for display only, use the Content component. The Content component value is not submitted back to the server. When compared to a text/image component, a content component offers additional logic and layout capabilities.
 
 ![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/b421b2fc-3ff7-4425-b9dc-8afd4fe5132e)
 
