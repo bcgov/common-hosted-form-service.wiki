@@ -35,6 +35,9 @@ A Content component may be added to a form to provide non-field information such
 
 ## Columns 
 **[Back to top](#top)**
+
+The advanced column component groups various components, such as Text Fields, Text Areas, Checkboxes, etc., into customizable columns. It is used to display multiple components in a single line or save vertical space on a form. This component also provides additional logic and functionality for enhanced capabilities.
+
 ## FieldSet
 **[Back to top](#top)**
 ## Panel
