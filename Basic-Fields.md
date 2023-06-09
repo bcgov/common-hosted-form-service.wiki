@@ -103,3 +103,4 @@ The Date/Time component is a powerful and flexible component that offers many op
 The Day component is used to enter values for the Day, Month, and Year using a number or select type of field.
 
 ![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/eefc36a8-5ebe-4827-b085-27aca6d1ed29)
+
