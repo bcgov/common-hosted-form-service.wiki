@@ -86,6 +86,7 @@ This component groups different sets of fields together into separate tabs. Simi
 **[Back to top](#top)**
 
 A Well is a visual element used to distinguish or emphasize a particular section of a form. It is a container that adds visual prominence and sets apart the enclosed content from the surrounding elements. By utilizing a Well, you can effectively draw attention to a specific section, making it more noticeable and easily distinguishable within the overall form layout.
+
 The Well typically features a distinct background colour or shading, such as a light or dark background, to create a visual contrast with the rest of the form. 
 
 ![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/79508064-f0c2-486a-880d-b20eac267853)
