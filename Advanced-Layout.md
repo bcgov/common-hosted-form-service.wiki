@@ -85,6 +85,10 @@ This component groups different sets of fields together into separate tabs. Simi
 ## Well
 **[Back to top](#top)**
 
+A Well is a visual element used to distinguish or emphasize a particular section of a form. It is a container that adds visual prominence and sets apart the enclosed content from the surrounding elements. By utilizing a Well, you can effectively draw attention to a specific section, making it more noticeable and easily distinguishable within the overall form layout.
+
+
+
 ***
 - [Basic Layout](Basic-Layout) 
 - [Basic Fields](Basic-Fields) 
