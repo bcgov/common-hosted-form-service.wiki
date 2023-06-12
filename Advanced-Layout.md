@@ -76,7 +76,9 @@ A Table is a grid-like layout with columns and rows that accommodates different 
 
 ## Tabs
 **[Back to top](#top)**
+
 This component groups different sets of fields together into separate tabs. Similar to a Wizard flow, users can switch between tabs using a navigation bar with tab buttons, each of which opens a set group of components
+
 ![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/932d1ed0-11d0-4c23-af5f-3facec12ad11)
 
 
