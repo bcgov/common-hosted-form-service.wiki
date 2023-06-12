@@ -68,6 +68,12 @@ _Modal Edit:_ By applying the modal edit feature, you can configure Panels to en
 
 ## Table
 **[Back to top](#top)**
+
+A Table is a grid-like layout with columns and rows that accommodates different components in its cells. It offers a structured and organized approach to present information or data concisely. Additionally, Tables support advanced features such as stripes, borders, hover effects, condensed layout, hidden cells, hiding labels, and modal editing. These features enhance the functionality and aesthetics of the Table, allowing for a more versatile and engaging user experience.
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/16fbb59b-2bb9-42cc-9442-499104d2706c)
+
+
 ## Tabs
 **[Back to top](#top)**
 ## Well
