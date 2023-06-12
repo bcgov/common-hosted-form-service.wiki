@@ -76,6 +76,8 @@ A Table is a grid-like layout with columns and rows that accommodates different 
 
 ## Tabs
 **[Back to top](#top)**
+This component groups different sets of fields together into separate tabs. Similar to a Wizard flow, users can switch between tabs using a navigation bar with tab buttons, each of which opens a set group of components
+
 ## Well
 **[Back to top](#top)**
 
