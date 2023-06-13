@@ -45,6 +45,24 @@ The Email component is a string field that carries special input validation ensu
 
 ## Text Area
 **[Back to top](#top)**
+
+The Text Area input field is an enhanced version of a multi-line input field with (Basic layout). It enables users to enter multiple lines of text, making it ideal for longer messages, descriptions, or comments.
+
+In addition to the basic functionality, the Text Area offers several advanced features:
+
+* Hidden: It can be hidden from view.
+* Hide Label: The label associated with the Text Area can be hidden.
+* Show Word Counter: It displays a counter indicating the number of words entered.
+* Show Character Counter: A counter indicates the number of characters entered.
+* Initial Focus: It can be set to receive focus when the page loads automatically.
+* Allow Spellcheck: It enables spellcheck for the entered text.
+* Disabled: It can be disabled, preventing any user interaction.
+* Table View: It can be displayed in a table format.
+* Modal Edit: It can be edited within a modal window.
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/66d997ac-5863-4816-b5e7-c629b68ee421)
+
+
 ## Url
 **[Back to top](#top)**
 ## Number
