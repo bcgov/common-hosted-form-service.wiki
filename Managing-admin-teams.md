@@ -9,6 +9,8 @@ To manage your form and its submissions, you have the option to add team members
 
 ![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/5b1d2fee-9408-441a-a40d-15d2db0c03ae)
 
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/056cc47d-07da-477c-b7a5-1828d9f9df16)
+
 
 ## Roles
 There are 5 roles available. A form must have always at least 1 owner. A team manager (and owner) can edit team member roles.
