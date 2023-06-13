@@ -70,6 +70,12 @@ Similar to the Email field, the URL component is a string field that carries spe
 
 ## Number
 **[Back to top](#top)**
+
+Use a Number field whenever a field should be limited to a number value type. There are options to set thousands separators,  decimal places, and decimal requirements.
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/95098716-eb56-4a7c-871b-4cb30209c07a)
+
+
 ## Phone Number
 **[Back to top](#top)**
 ## Tags
