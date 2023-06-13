@@ -7,6 +7,25 @@
 **Page content:**
 
 * [Text Field](#Text-Field)
+* [Email](#Email)
+* [Text Area](#Text Area)
+* [Url](#Url)
+* [Number](#Number)
+* [Phone Number](#Phone Number)
+* [Tags](#Tags)
+* [Address](#Address)
+* [Password](#Password)
+* [Date/Time](#Date/Time)
+* [Day](#Day)
+* [Time](#Time)
+* [Select Boxes](#Select-Boxes)
+* [Select](#Select)
+* [Currency](#Currency)
+* [Radio](#Radio)
+* [Button](#Button)
+* [Survey](#Survey)
+* [Signature](#Signature)
+
 
 ## Text Field
 **[Back to top](#top)**
