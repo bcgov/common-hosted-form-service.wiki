@@ -44,8 +44,8 @@ New Features
 * [x] Users can now add BCeID Basic and BCeID Business as team members on their form 
 * [x] Users can now add BCeID Basic and BCeID Business as team members on their drafts
 * [x] Ability to create a new submission from an existing one using a property in the form designers basic fields
-* [x] Sends a notification email reminder when a form is about to open for submission [Link Text](https://github.com/bcgov/common-hosted-form-service/wiki/Schedule-and-Reminder-notification)
-* [x] Form schedule in form settings allows a form to open and close on a repeatable date range [Link Text](https://github.com/bcgov/common-hosted-form-service/wiki/Schedule-and-Reminder-notification)
+* [x] Sends a notification email reminder when a form is about to open for submission [Link](https://github.com/bcgov/common-hosted-form-service/wiki/Schedule-and-Reminder-notification)
+* [x] Form schedule in form settings allows a form to open and close on a repeatable date range [Link](https://github.com/bcgov/common-hosted-form-service/wiki/Schedule-and-Reminder-notification)
 * [x] Email with download link is sent out for submissions exports with high volume or large submission size
 
 Bug Fixes
