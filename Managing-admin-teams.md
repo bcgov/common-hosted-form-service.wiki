@@ -2,21 +2,14 @@
 ***
 ![image](https://user-images.githubusercontent.com/87393930/235734330-c791f4b4-b9fb-49c3-ab0c-31187a52ae2f.png)
 
-You can add team members who has an IDIR account to administer your form or review submissions. You can also add Basic BCeID users with form submitter roles and BCeID Business with the submitter, submission reviewer and team manager role. 
-
-**On this page:**
-* [Adding a new team member](#adding-a-new-team-member)
-* [Roles](#roles)
-
-Go to the Team Management page to configure role-based access for your team.
+To manage your form and its submissions, you have the option to add team members with an IDIR account. Additionally, you can add Basic BCeID users with the role of form submitter, and BCeID Business users with roles including submitter, submission reviewer, and team manager.
 
 ## Adding new team member
-Click the `Add a team member` icon, then search for the user by their IDIR or name. Note that team members must have logged in to CHEFS at least once before they can be added to your team.
+1. Go to the Team Management page to configure role-based access for your team.
+2. Click the `Add a team member` icon, then search for the user by their IDIR or name. Note that team members must have logged in to CHEFS at least once before they can be added to your team.
 
-![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/2dfcd692-a86f-4f8c-9b94-e45c8117465b)
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/5b1d2fee-9408-441a-a40d-15d2db0c03ae)
 
-
-![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/ce083af8-ec5c-4b2f-9b6d-7d8b7e56476d)
 
 ## Roles
 There are 5 roles available. A form must have always at least 1 owner. A team manager (and owner) can edit team member roles.
