@@ -40,6 +40,9 @@ The Text/Images input field is a versatile option for entering short and general
 
 The Email component is a string field that carries special input validation ensuring the entered data is in a valid email format. A valid email address consists of an email prefix and an email domain, both in acceptable formats.
 
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/1c385c1f-a783-43b7-895c-6cb0c33d45e4)
+
+
 ## Text Area
 **[Back to top](#top)**
 ## Url
