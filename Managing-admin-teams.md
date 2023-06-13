@@ -11,13 +11,12 @@ You can add team members who has an IDIR account to administer your form or revi
 Go to the Team Management page to configure role-based access for your team.
 
 ## Adding new team member
-![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/ac9ace91-cb52-4079-baf6-ba51bb4a4855)
 Click the `Add a team member` icon, then search for the user by their IDIR or name. Note that team members must have logged in to CHEFS at least once before they can be added to your team.
 
-![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/ce083af8-ec5c-4b2f-9b6d-7d8b7e56476d)
-![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/15b4f274-61d7-45c9-baf1-5cbddb849682)
-![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/b6ef71d7-a183-47bd-992f-efdc79ccb6a5)
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/2dfcd692-a86f-4f8c-9b94-e45c8117465b)
 
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/ce083af8-ec5c-4b2f-9b6d-7d8b7e56476d)
 
 ## Roles
 There are 5 roles available. A form must have always at least 1 owner. A team manager (and owner) can edit team member roles.
