@@ -8,10 +8,10 @@
 
 * [Text Field](#Text-Field)
 * [Email](#Email)
-* [Text Area](#Text Area)
+* [Text Area](#Text-Area)
 * [Url](#Url)
 * [Number](#Number)
-* [Phone Number](#Phone Number)
+* [Phone Number](#Phone-Number)
 * [Tags](#Tags)
 * [Address](#Address)
 * [Password](#Password)
