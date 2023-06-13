@@ -5,34 +5,15 @@
 
 
 
-Below is a rough outline of the features that we are targeting for CHEFS.
-
-[Post your ideas, leave a comment or vote on what CHEFS features we should build next ](https://chefs-fider.apps.silver.devops.gov.bc.ca/)
+Below is a rough outline of the features that we are targeting for CHEFS. [Post your ideas, leave a comment or vote on what CHEFS features we should build next ](https://chefs-fider.apps.silver.devops.gov.bc.ca/)
 
 
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## vx.x - Future plans....
 
 <details>
-  <summary>Click to expand/collapse</summary>
+  <summary><strong>VX.X - FUTURE PLANS....(expand)</summary>
   
   * [ ] Integrate with COMS for file uploads and to allow access to attachments via the API
 * [ ] Show notes in exported submissions via API (would need to be configurable, so the form owners could allow that or not)
@@ -49,6 +30,7 @@ Below is a rough outline of the features that we are targeting for CHEFS.
 * [ ] Multi authentication methods (ie both Business BceId and IDIR??) 
 </details>
 
+***
 
 
 
@@ -61,10 +43,9 @@ Below is a rough outline of the features that we are targeting for CHEFS.
 New Features
 * [x] Users can now add BCeID Basic and BCeID Business as team members on their form 
 * [x] Users can now add BCeID Basic and BCeID Business as team members on their drafts
-* [x] Ability to create a new submission from an existing one using a property in the form designers basic fields
-* [x] Sends a notification email reminder when a form is about to open for submission
-* [x] Form schedule in form settings allows a form to open and close on a repeatable date range
-* [x] Email with download link is sent out for submissions exports with high volume or large submission size
+* [x] Ability to create a new submission from an existing one using a property in the form designers basic fields - **[Link](https://github.com/bcgov/common-hosted-form-service/wiki/Copy-an-existing-submission)** 
+* [x] Sends a notification email reminder when a form is about to open for submission - **[Link](https://github.com/bcgov/common-hosted-form-service/wiki/Schedule-and-Reminder-notification)** 
+* [x] Form schedule in form settings allows a form to open and close on a repeatable date range - **[Link](https://github.com/bcgov/common-hosted-form-service/wiki/Schedule-and-Reminder-notification)** 
 
 Bug Fixes
 
@@ -73,19 +54,16 @@ Bug Fixes
 * [x] Fixed a bug preventing saving a draft or submitting a form due to a missing property related to form scheduling
 * [x] API section for form settings was missing due to an incorrect conditional check
 
-
-
-
-  
-  Content goes here.
 </details>
 
 
+***
 
-## v1.4.0 - New Sidebar, Features and Bug Fixes
-**[Back to top](#top)**
 
-* [x] Improved documentation and tutorials
+<details>
+  <summary><strong>v1.4.0 - New Sidebar, Features and Bug Fixes></summary>
+  
+ * [x] Improved documentation and tutorials
 * [x] Form Administrators are notified on status updates on forms AND can add an optional comment to submitter
 * [x] Submitters are notified on status updates including completion
 * [x] Authentication with Business BCeID
@@ -116,27 +94,35 @@ Documentation
 * [x] Updates the disclaimer for public-facing forms
 * [x] Updates the PR checklist for contributions
 
+</details>
 
-## v1.3.0 - Return to User
-**[Back to top](#top)**
 
-* [x] Update default print header to always show BCGov logo
+
+<details>
+  <summary><strong>v1.3.0 - Return to User</strong></summary>
+  
+  * [x] Update default print header to always show BCGov logo
 * [x] Return submission to submitter for edits
 * [x] Update dependencies and infrastructure to Node 16 LTS
 * [x] Expose JWT Token data to Formio components
+</details>
 
-## v1.2.0 - Integrations
-**[Back to top](#top)**
 
-* [x] Access form data from external web application
+
+
+<details>
+  <summary><strong>v1.2.0 - Integrations</strong></summary>
+  
+  * [x] Access form data from external web application
 * [x] Generate pdf/xls/doc of submission and reports
 * [x] Authentication with BCeID
+</details>
 
 
-## v1.1.0 - Drafts, Invitations, and Edit support
-**[Back to top](#top)**
-
-User Improvements
+<details>
+  <summary><strong>v1.1.0 - Drafts, Invitations, and Edit support></summary>
+  
+  User Improvements
 
 * [x] Create and edit draft submissions
 * [x] Invite colleagues to draft submissions
@@ -153,31 +139,39 @@ Other Improvements
 
 * [x] Update to formiojs 4.13
 * [x] Convert application to JSON logging
+</details>
 
-## v1.0.0 - MVP: Publishing, Uploads and Status Management
-**[Back to top](#top)**
 
-* [x] Publish and unpublish a form
+
+<details>
+  <summary><strong>MVP - Publishing, Uploads and Status Management</strong></summary>
+  
+  * [x] Publish and unpublish a form
 * [x] Attach a document [Authenticated (IDIR) only]
 * [x] Minimal state/status management for each form submission record
 * [x] Email notification for state changes
 * [x] User orientation/help materials
 * [x] OpenAPI and documentation
+</details>
 
-## v0.2.0 - Beta - Form Editing and Management
-**[Back to top](#top)**
 
-* [x] Edit form and save new version
+<details>
+  <summary><strong>Beta - Form Editing and Management</strong></summary>
+  
+  * [x] Edit form and save new version
 * [x] Manage form team members and access
 * [x] Marking forms as deleted
 * [x] Email notifications for a submission to the form reviewer
 * [x] Email notifications for a submission to the submitter
 * [x] Public (anonymous) form submissions
+</details>
 
-## v0.1.0 - Alpha - Functional Submissions
-**[Back to top](#top)**
 
-* [x] View submission page styled without the app navigation header
+
+<details>
+  <summary><strong>v0.1.0 - Alpha - Functional Submissions</strong></summary>
+  
+  * [x] View submission page styled without the app navigation header
 * [x] Styling fixes for accessibility
 * [x] Privacy Risk Assessment (draft)
 * [x] Download form schema in the form designer view  
@@ -186,11 +180,14 @@ Other Improvements
 * [x] Home page / landing page content
 * [x] Ability to refresh your browser without losing your form design progress
 * [x] Disclaimer and Statement of Responsibility for Users
+</details>
 
-## v0.0.1 - Alpha - Initial Proof of Concept
-**[Back to top](#top)**
 
-* [x] View list of forms you have some access on  
+
+<details>
+  <summary><strong>v0.0.1 - Alpha - Initial Proof of Concept</strong></summary>
+  
+ * [x] View list of forms you have some access on  
 * [x] Create a new form  
 * [x] Form builder (simple view)  
 * [x] Form builder (advanced view)  
@@ -200,3 +197,7 @@ Other Improvements
 * [x] Form visibility for all IDIR  
 * [x] Share button for a form to get the direct link, and generate a QR Code  
 * [x] Role based access control to manage a form with 5 roles (owner, team manager, editor, form reviewer, submitter)
+</details>
+
+
+
