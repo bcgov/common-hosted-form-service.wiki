@@ -37,6 +37,9 @@ The Text/Images input field is a versatile option for entering short and general
 
 ## Email
 **[Back to top](#top)**
+
+The Email component is a string field that carries special input validation ensuring the entered data is in a valid email format. A valid email address consists of an email prefix and an email domain, both in acceptable formats.
+
 ## Text Area
 **[Back to top](#top)**
 ## Url
