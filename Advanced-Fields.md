@@ -30,7 +30,10 @@
 ## Text Field
 **[Back to top](#top)**
 
-Text/Images is a versatile input field where you can enter short and general text. It offers options to define rules and validations for the input, allowing you to control and format the information according to specific requirements. 
+The Text/Images input field is a versatile option for entering short and general text. It provides rules and validations to manage and format the information based on specific requirements. It also offers additional features like multiple masks, label hiding, word/character counters, spellcheck, and disabled mode for added functionality.
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/7e77c659-6448-400c-9628-98708c53e50e)
+ 
 
 ## Email
 **[Back to top](#top)**
