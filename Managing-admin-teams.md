@@ -14,14 +14,14 @@ To manage your form and its submissions, you have the option to add team members
 
 ## Roles
 There are 5 roles available. A form must have always at least 1 owner. A team manager (and owner) can edit team member roles.
+        
 
-| Role          | Permissions                                       |
-| ------------- | ------------------------------------------------- |
-| Owner         | Can do all of the below, adjust form settings, and delete the form   |
-| Team Manager  | Can add and remove team members, and assign roles |
-| Form Designer | Can edit the form design and save new versions    |
-| Reviewer      | Can review (and export), manage (status updates, and notes), and edit form submissions            |
-| Submitter     | Can submit a team-protected form                  |
-
+| Role  | Permissions  | Identity provider |
+| -------- | -------- | -------- |
+| Owner    | Can do all of the below, adjust form settings, and delete the form   | IDIR    |
+| Team Manager    | Can add and remove team members, and assign roles    | IDIR, Business BCeID    |
+| Form Designer    | Can edit the form design and save new versions    | IDIR    |
+| Reviewer    | Can review (and export), manage (status updates, and notes), and edit form submissions   | IDIR, Business BCeID    |
+| Submitter    | Can submit a team-protected form     | IDIR, Business BCeID , Basic BCeID    |
 
 
