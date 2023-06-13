@@ -73,6 +73,15 @@ Bug Fixes
 * [x] Fixed a bug preventing saving a draft or submitting a form due to a missing property related to form scheduling
 * [x] API section for form settings was missing due to an incorrect conditional check
 
+
+
+
+  
+  Content goes here.
+</details>
+
+
+
 ## v1.4.0 - New Sidebar, Features and Bug Fixes
 **[Back to top](#top)**
 
