@@ -5,34 +5,15 @@
 
 
 
-Below is a rough outline of the features that we are targeting for CHEFS.
-
-[Post your ideas, leave a comment or vote on what CHEFS features we should build next ](https://chefs-fider.apps.silver.devops.gov.bc.ca/)
+Below is a rough outline of the features that we are targeting for CHEFS. [Post your ideas, leave a comment or vote on what CHEFS features we should build next ](https://chefs-fider.apps.silver.devops.gov.bc.ca/)
 
 
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-## vx.x - Future plans....
 
 <details>
-  <summary>Click to expand/collapse</summary>
+  <summary><strong>VX.X - FUTURE PLANS....</summary>
   
   * [ ] Integrate with COMS for file uploads and to allow access to attachments via the API
 * [ ] Show notes in exported submissions via API (would need to be configurable, so the form owners could allow that or not)
@@ -49,6 +30,7 @@ Below is a rough outline of the features that we are targeting for CHEFS.
 * [ ] Multi authentication methods (ie both Business BceId and IDIR??) 
 </details>
 
+***
 
 
 
