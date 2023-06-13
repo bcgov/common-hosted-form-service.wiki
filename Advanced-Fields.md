@@ -65,6 +65,9 @@ In addition to the basic functionality, the Text Area offers several advanced fe
 
 ## Url
 **[Back to top](#top)**
+
+Similar to the Email field, the URL component is a string field that carries special input validation ensuring the entered data is in a valid URL format. Validation will check to see if the entered input data is at least in the correct format to be a legitimate URL potentially.
+
 ## Number
 **[Back to top](#top)**
 ## Phone Number
