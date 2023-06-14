@@ -15,7 +15,8 @@
 * [Feature requests](#Feature-requests)
 * [Contact us](#Contact-us)
 
-[![Alt Text](Thumbnail_Image_URL)](https://youtu.be/obOhyYusMjM)
+[![OpenAI YouTube Video](https://img.youtube.com/vi/d1UO5BuO6iw/0.jpg)](https://www.youtube.com/watch?v=d1UO5BuO6iw)
+
 
 
 ## Getting started and support
