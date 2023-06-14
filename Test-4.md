@@ -5,51 +5,52 @@
 
 [Common Hosted Form Service (CHEFS)](https://submit.digital.gov.bc.ca/app/) is a web-based application for creating web forms and managing collected data
 
-**On this page:**
-
-* [Getting started and support](#Getting-started-and-support)
-* [Cost](#Cost)
-* [Privacy and data storage](#Privacy-and-data-storage)
-* [Product development](#Product-development)
-* [Features](#Features)
-* [Feature requests](#Feature-requests)
-* [Contact us](#Contact-us)
-
-
-
-
-## Getting started and support
-**[Back to top](#top)**
-
-To start creating forms, you can [watch a series of short videos](https://www.youtube.com/playlist?list=PL9CV_8JBQHirsQAShw45PZeU1CkU88Q53) on how to build your first form, or follow our [Quick start guide](Quick-Start-Guide). For more advanced questions CHEFS, please review our:
+<details>
+  <summary><strong>Getting started and support</strong></summary>
+  
+  To start creating forms, you can [watch a series of short videos](https://www.youtube.com/playlist?list=PL9CV_8JBQHirsQAShw45PZeU1CkU88Q53) on how to build your first form, or follow our [Quick start guide](Quick-Start-Guide). For more advanced questions CHEFS, please review our:
 
 * [Creating forms](Creating-forms) - learn about some of the different features in CHEFS
 * [Training Video](https://www.youtube.com/watch?v=Wf432lBjcTA) - Watch an hour-long tutorial on how to use CHEFS. Note: We have updated CHEFS since May 2021. Follow our [Product road map](Product-roadmap) to stay up-to-date on all feature updates.
 * If you want to host your own version of CHEFS, please follow our [CHEFS ReadMe](https://github.com/bcgov/common-hosted-form-service/blob/master/README.md)
+</details>
 
-## Cost
-**[Back to top](#top)**
 
-CHEFS is a free service available to all B.C. government employees and contractors.
 
-## Privacy and data storage
-**[Back to top](#top)**
+<details>
+  <summary><strong>Cost</strong></summary>
+
+  CHEFS is a free service available to all B.C. government employees and contractors.
+</details>
+
+
+
+
+<details>
+  <summary><strong>Privacy and data storage</strong></summary>
+
+  CHEFS is a free service available to all B.C. government employees and contractors.
 
 It's your responsibility to comply with privacy laws governing the collection, use and disclosure of personally identifiable information.
 
 [Learn more about CHEFS privacy and data collection](Privacy-and-data-collection)
+</details>
 
-## Product development
-**[Back to top](#top)**
 
-Review our [product roadmap](product-roadmap) to see what features are upcoming for CHEFS.
+
+<details>
+  <summary><strong>Product development</strong></summary>
+  
+  Review our [product roadmap](product-roadmap) to see what features are upcoming for CHEFS.
 
 If you or your team is interested in contributing to the project, you can fork our code base and contribute new features. For more details, please see the [CHEFS ReadMe](https://github.com/bcgov/common-hosted-form-service/blob/master/README.md) to host your own.
+</details>
 
-## Features
-**[Back to top](#top)**
 
-A user-friendly, hosted service for teams to create and publish their own web forms. Some of CHEFS features include:
+<details>
+  <summary><strong>Features</strong></summary>
+
+  A user-friendly, hosted service for teams to create and publish their own web forms. Some of CHEFS features include:
 * Drag and drop form fields into custom layouts
 * Manage multiple form versions
 * Export and re-use your form designs
@@ -76,8 +77,14 @@ A user-friendly, hosted service for teams to create and publish their own web fo
 **[Back to top](#top)**
 
 Do you have a feature request for CHEFS? Post your ideas, leave a comment or vote on our [Fider board](https://chefs-fider.apps.silver.devops.gov.bc.ca/). Your participation will help us decide on what to build next.
+</details>
 
-## Contact us
-**[Back to top](#top)**
 
-You also can reach out to the CHEFS team directly at [submit.digital@gov.bc.ca](mailto:submit.digital@gov.bc.ca).
+
+<details>
+  <summary><strong>Contact us</strong></summary>
+
+  You also can reach out to the CHEFS team directly at [submit.digital@gov.bc.ca](mailto:submit.digital@gov.bc.ca).
+</details>
+
+
