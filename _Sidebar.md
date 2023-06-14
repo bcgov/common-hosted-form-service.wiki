@@ -11,7 +11,7 @@
   * [CHEFS functionalities](CHEFS-functionalities) 
   * [Form Management](Form-Managemet) 
   * [Data Management](Data-Management) 
-  * [Multi language (Internalizational) Support](Form-multilanguage)
+  * [Multi language Support](Form-multilanguage)
   * [CHEFS Notifications](CHEFS-Notifications) 
 
 * [CHEFS Components](CHEFS-Components) 
