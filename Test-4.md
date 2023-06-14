@@ -20,6 +20,7 @@
 <details>
   <summary><strong>Cost</strong></summary>
 
+
   CHEFS is a free service available to all B.C. government employees and contractors.
 </details>
 
