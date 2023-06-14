@@ -93,7 +93,7 @@ If you or your team is interested in contributing to the project, you can fork o
 
 ##
 
-**Take a tour of CHEFS to see it in action.** (Youtube)
+Take a tour of CHEFS to see it in action. **(Youtube)**
 
 [![](https://github.com/bcgov/common-hosted-form-service/assets/87393930/ec61578b-4b21-41a4-bb69-743ccf3d7ad4)](https://youtu.be/obOhyYusMjM)
 
