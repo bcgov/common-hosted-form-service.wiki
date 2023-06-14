@@ -91,5 +91,11 @@ If you or your team is interested in contributing to the project, you can fork o
   You also can reach out to the CHEFS team directly at [submit.digital@gov.bc.ca](mailto:submit.digital@gov.bc.ca).
 </details>
 
-![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/ec61578b-4b21-41a4-bb69-743ccf3d7ad4)
+##
+
+**Take a tour of CHEFS to see it in action.** (Youtube)
+
+[![](https://github.com/bcgov/common-hosted-form-service/assets/87393930/ec61578b-4b21-41a4-bb69-743ccf3d7ad4)](https://youtu.be/obOhyYusMjM)
+
+
 
