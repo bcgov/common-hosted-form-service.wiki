@@ -73,11 +73,14 @@ If you or your team is interested in contributing to the project, you can fork o
 - Form submission **Export** (CSV and JSON formats)
 - Secure API for accessing your data from other systems
 - Downloading your submissions using a PDF template
+</details>
 
-## Feature requests
-**[Back to top](#top)**
 
-Do you have a feature request for CHEFS? Post your ideas, leave a comment or vote on our [Fider board](https://chefs-fider.apps.silver.devops.gov.bc.ca/). Your participation will help us decide on what to build next.
+<details>
+  <summary><strong>Feature requests</strong></summary>
+
+
+  Do you have a feature request for CHEFS? Post your ideas, leave a comment or vote on our [Fider board](https://chefs-fider.apps.silver.devops.gov.bc.ca/). Your participation will help us decide on what to build next.
 </details>
 
 
