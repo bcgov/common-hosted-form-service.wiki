@@ -1,4 +1,4 @@
-[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [Developer](https://github.com/bcgov/common-hosted-form-service/wiki/Developer) > [**Developer Additional Resources**](https://github.com/bcgov/common-hosted-form-service/wiki/Developer-Additional-Resources)
+[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [Developer](https://github.com/bcgov/common-hosted-form-service/wiki/Developer) > **Developer Additional Resources**
 ***
 
 # Common Services API Access
