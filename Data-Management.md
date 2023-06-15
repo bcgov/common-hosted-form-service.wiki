@@ -1,4 +1,4 @@
-[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Capabilities](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Capabilities) >**[**Data Management**](https://github.com/bcgov/common-hosted-form-service/wiki/Data-Management)** 
+[Home](.) > [CHEFS Capabilities](CHEFS-Capabilities) > **Data Management**
 ***
 
 Learn more about some of your options for accessing and managing data through CHEFS
