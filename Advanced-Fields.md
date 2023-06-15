@@ -78,8 +78,16 @@ Use a Number field whenever a field should be limited to a number value type. Th
 
 ## Phone Number
 **[Back to top](#top)**
+
+The Phone Number field carries an input mask to force the user to enter the field data in Phone Number format.
+
 ## Tags
 **[Back to top](#top)**
+
+The Tag component draws attention to or categorizes elements on your form. Multiple tags can be added to one Tag field.
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/2946cefd-e1e3-4081-ab2a-cd417d43be82)
+
+
 ## Address
 **[Back to top](#top)**
 ## Password
