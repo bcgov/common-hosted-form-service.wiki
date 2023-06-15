@@ -1,4 +1,4 @@
-[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components) >**[Custom Components](https://github.com/bcgov/common-hosted-form-service/wiki/Custom-components)** 
+[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components) >**Custom Components** 
 ***
 
 - [Conditional forms fields (experimental)](Conditional-forms-fields) 
