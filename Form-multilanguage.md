@@ -1,4 +1,4 @@
-[Home](.) > [CHEFS Components](CHEFS-Components) > **[Form Multilanguage](Form-Multilanguage)** 
+[Home](.) > [CHEFS Capabilities](CHEFS-Capabilities) > **[Form Multilanguage](Form-Multilanguage)** 
 ***
 
 ## Internalization  
