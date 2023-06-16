@@ -14,6 +14,7 @@
   * [Multi language Support](Form-multilanguage)
   * [Form Accessibility](Form-Accessibility)
   * [CHEFS Notifications](CHEFS-Notifications) 
+  * [Power BI Integration](Power-BI-Integration) 
 
 * [CHEFS Components](CHEFS-Components) 
   * [Form Builder Components](Form-Builder-Components)
