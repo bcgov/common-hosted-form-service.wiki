@@ -31,9 +31,6 @@ Below is a rough outline of the features that we are targeting for CHEFS.
 
 ## vx.x - Future plans....
 
-<details>
-  <summary>Click to expand/collapse</summary>
-  
   * [ ] Integrate with COMS for file uploads and to allow access to attachments via the API
 * [ ] Show notes in exported submissions via API (would need to be configurable, so the form owners could allow that or not)
 * [ ] Improve the Submissions View (option to view forms in print or form view, so people can print forms with tabs in one print request)
