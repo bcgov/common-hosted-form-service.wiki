@@ -61,9 +61,9 @@ If you had lots of phrases to translate you can format your translation file lik
    const i18 = root.i18next;
    // repeat this section for each language
    i18.addResources("en", "translation", {
-      "First phrase": "First translated phrase", // repeat one of these lines for each translated phrase
-      "Second phrase": "Second translated phrase",  
-      "Third phrase": "Third translated phrase" // last translation line has no comma
+      "First Phrase": "First translated phrase", // repeat one of these lines for each translated phrase
+      "Second Phrase": "Second translated phrase",  
+      "Third Phrase": "Third translated phrase" // last translation line has no comma
    });
    // end repeat section for each language
 ```  
@@ -125,7 +125,7 @@ i18.addResources("zhTW", "translation", {
 i18.addResources("de", "translation", {
   "First Phrase": "Erster übersetzter Satz",
   "Second Phrase": "Zweiter übersetzter Satz",
-  "Third phrase": "Dritter übersetzter Satz",
+  "Third Phrase": "Dritter übersetzter Satz",
   "Last Name": "Nachname",
   "First Name": "Vorname"
 });
