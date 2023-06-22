@@ -9,7 +9,7 @@
 - [CHEFS Notifications](CHEFS-Notifications) 
 - [Multilanguage Support](Form-Multilanguage)
 - [Form Accessibility](Form-Accessibility)
-- [Power BI Integration](Form-Accessibility)
+- [Power BI Integration](Power BI Integration)
 
 
 
