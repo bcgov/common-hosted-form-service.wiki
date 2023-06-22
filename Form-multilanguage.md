@@ -77,18 +77,18 @@ const i18 = root.i18next;
 
 // English translations
 i18.addResources("en", "translation", {
-  "First phrase": "First translated phrase",
-  "Second phrase": "Second translated phrase",
-  "Third phrase": "Third translated phrase",
+  "First Phrase": "First translated phrase",
+  "Second Phrase": "Second translated phrase",
+  "Third Phrase": "Third translated phrase",
   "Last Name": "Last Name",
   "First Name": "First Name"
 });
 
 // French translations
 i18.addResources("fr", "translation", {
-  "First phrase": "Première phrase traduite",
-  "Second phrase": "Deuxième phrase traduite",
-  "Third phrase": "Troisième phrase traduite",
+  "First Phrase": "Première phrase traduite",
+  "Second Phrase": "Deuxième phrase traduite",
+  "Third Phrase": "Troisième phrase traduite",
   "Last Name": "Nom de famille",
   "First Name": "Prénom"
 });
@@ -96,35 +96,35 @@ i18.addResources("fr", "translation", {
 
 // Arabic translations
 i18.addResources("ar", "translation", {
-  "First phrase": "العبارة المترجمة الأولى",
-  "Second phrase": "العبارة المترجمة الثانية",
-  "Third phrase": "العبارة المترجمة الثالثة",
+  "First Phrase": "العبارة المترجمة الأولى",
+  "Second Phrase": "العبارة المترجمة الثانية",
+  "Third Phrase": "العبارة المترجمة الثالثة",
   "Last Name": "الكنية",
   "First Name": "الاسم الأول"
 });
 
 // Chinese (Simplified) translations
 i18.addResources("zh", "translation", {
-  "First phrase": "翻译后的第一句",
-  "Second phrase": "翻译后的第二句",
-  "Third phrase": "翻译后的第三句",
+  "First Phrase": "翻译后的第一句",
+  "Second Phrase": "翻译后的第二句",
+  "Third Phrase": "翻译后的第三句",
   "Last Name": "姓氏",
   "First Name": "名字"
 });
 
 // Chinese (Traditional) translations
 i18.addResources("zhTW", "translation", {
-  "First phrase": "翻譯後的第一句",
-  "Second phrase": "翻譯後的第二句",
-  "Third phrase": "翻譯後的第三句",
+  "First Phrase": "翻譯後的第一句",
+  "Second Phrase": "翻譯後的第二句",
+  "Third Phrase": "翻譯後的第三句",
   "Last Name": "姓氏",
   "First Name": "名字"
 });
 
 // German translations
 i18.addResources("de", "translation", {
-  "First phrase": "Erster übersetzter Satz",
-  "Second phrase": "Zweiter übersetzter Satz",
+  "First Phrase": "Erster übersetzter Satz",
+  "Second Phrase": "Zweiter übersetzter Satz",
   "Third phrase": "Dritter übersetzter Satz",
   "Last Name": "Nachname",
   "First Name": "Vorname"
@@ -132,45 +132,45 @@ i18.addResources("de", "translation", {
 
 // Hindi translations
 i18.addResources("hi", "translation", {
-  "First phrase": "पहला अनुवादित वाक्य",
-  "Second phrase": "दूसरा अनुवादित वाक्य",
-  "Third phrase": "तीसरा अनुवादित वाक्य",
+  "First Phrase": "पहला अनुवादित वाक्य",
+  "Second Phrase": "दूसरा अनुवादित वाक्य",
+  "Third Phrase": "तीसरा अनुवादित वाक्य",
   "Last Name": "उपनाम",
   "First Name": "नाम"
 });
 
 // Italian translations
 i18.addResources("it", "translation", {
-  "First phrase": "Prima frase tradotta",
-  "Second phrase": "Seconda frase tradotta",
-  "Third phrase": "Terza frase tradotta",
+  "First Phrase": "Prima frase tradotta",
+  "Second Phrase": "Seconda frase tradotta",
+  "Third Phrase": "Terza frase tradotta",
   "Last Name": "Cognome",
   "First Name": "Nome"
 });
 
 // Japanese translations
 i18.addResources("ja", "translation", {
-  "First phrase": "最初の翻訳されたフレーズ",
-  "Second phrase": "2番目の翻訳されたフレーズ",
-  "Third phrase": "3番目の翻訳されたフレーズ",
+  "First Phrase": "最初の翻訳されたフレーズ",
+  "Second Phrase": "2番目の翻訳されたフレーズ",
+  "Third Phrase": "3番目の翻訳されたフレーズ",
   "Last Name": "姓",
   "First Name": "名"
 });
 
 // Korean translations (continued)
 i18.addResources("ko", "translation", {
-  "First phrase": "첫 번째 번역된 구절",
-  "Second phrase": "두 번째 번역된 구절",
-  "Third phrase": "세 번째 번역된 구절",
+  "First Phrase": "첫 번째 번역된 구절",
+  "Second Phrase": "두 번째 번역된 구절",
+  "Third Phrase": "세 번째 번역된 구절",
   "Last Name": "성",
   "First Name": "이름"
 });
 
 // Persian (Farsi) translations
 i18.addResources("fa", "translation", {
-  "First phrase": "اولین عبارت ترجمه شده",
-  "Second phrase": "دومین عبارت ترجمه شده",
-  "Third phrase": "سومین عبارت ترجمه شده",
+  "First Phrase": "اولین عبارت ترجمه شده",
+  "Second Phrase": "دومین عبارت ترجمه شده",
+  "Third Phrase": "سومین عبارت ترجمه شده",
   "Last Name": "نام خانوادگی",
   "First Name": "نام"
 });
@@ -178,27 +178,27 @@ i18.addResources("fa", "translation", {
 
 // Portuguese translations
 i18.addResources("pt", "translation", {
-  "First phrase": "Primeira frase traduzida",
-  "Second phrase": "Segunda frase traduzida",
-  "Third phrase": "Terceira frase traduzida",
+  "First Phrase": "Primeira frase traduzida",
+  "Second Phrase": "Segunda frase traduzida",
+  "Third Phrase": "Terceira frase traduzida",
   "Last Name": "Último Nome",
   "First Name": "Primeiro Nome"
 });
 
 // Punjabi translations
 i18.addResources("pa", "translation", {
-  "First phrase": "ਪਹਿਲਾਂ ਅਨੁਵਾਦਿਤ ਵਾਕ",
-  "Second phrase": "ਦੂਜਾ ਅਨੁਵਾਦਿਤ ਵਾਕ",
-  "Third phrase": "ਤੀਜਾ ਅਨੁਵਾਦਿਤ ਵਾਕ",
+  "First Phrase": "ਪਹਿਲਾਂ ਅਨੁਵਾਦਿਤ ਵਾਕ",
+  "Second Phrase": "ਦੂਜਾ ਅਨੁਵਾਦਿਤ ਵਾਕ",
+  "Third Phrase": "ਤੀਜਾ ਅਨੁਵਾਦਿਤ ਵਾਕ",
   "Last Name": "ਆਖਰੀ ਨਾਂ",
   "First Name": "ਪਹਿਲਾ ਨਾਂ"
 });
 
 // Russian translations
 i18.addResources("ru", "translation", {
-  "First phrase": "Первая переведенная фраза",
-  "Second phrase": "Вторая переведенная фраза",
-  "Third phrase": "Третья переведенная фраза",
+  "First Phrase": "Первая переведенная фраза",
+  "Second Phrase": "Вторая переведенная фраза",
+  "Third Phrase": "Третья переведенная фраза",
   "Last Name": "Фамилия",
   "First Name": "Имя"
 });
@@ -206,9 +206,9 @@ i18.addResources("ru", "translation", {
 
 // Spanish translations
 i18.addResources("es", "translation", {
-  "First phrase": "Primera frase traducida",
-  "Second phrase": "Segunda frase traducida",
-  "Third phrase": "Tercera frase traducida",
+  "First Phrase": "Primera frase traducida",
+  "Second Phrase": "Segunda frase traducida",
+  "Third Phrase": "Tercera frase traducida",
   "Last Name": "Apellido",
   "First Name": "Nombre"
 });
@@ -216,9 +216,9 @@ i18.addResources("es", "translation", {
 
 // Tagalog translations
 i18.addResources("tl", "translation", {
-  "First phrase": "Unang salitang isinalin",
-  "Second phrase": "Pangalawang salitang isinalin",
-  "Third phrase": "Ikatlong salitang isinalin",
+  "First Phrase": "Unang salitang isinalin",
+  "Second Phrase": "Pangalawang salitang isinalin",
+  "Third Phrase": "Ikatlong salitang isinalin",
   "Last Name": "Apelyido",
   "First Name": "Pangalan"
 });
@@ -226,18 +226,18 @@ i18.addResources("tl", "translation", {
 
 // Ukrainian translations
 i18.addResources("uk", "translation", {
-  "First phrase": "Перший перекладений фраза",
-  "Second phrase": "Другий перекладений фраза",
-  "Third phrase": "Третій перекладений фраза",
+  "First Phrase": "Перший перекладений фраза",
+  "Second Phrase": "Другий перекладений фраза",
+  "Third Phrase": "Третій перекладений фраза",
   "Last Name": "Прізвище",
   "First Name": "Ім'я"
 });
 
 // Vietnamese translations
 i18.addResources("vi", "translation", {
-  "First phrase": "Cụm từ dịch đầu tiên",
-  "Second phrase": "Cụm từ dịch thứ hai",
-  "Third phrase": "Cụm từ dịch thứ ba",
+  "First Phrase": "Cụm từ dịch đầu tiên",
+  "Second Phrase": "Cụm từ dịch thứ hai",
+  "Third Phrase": "Cụm từ dịch thứ ba",
   "Last Name": "Họ",
   "First Name": "Tên"
 });
