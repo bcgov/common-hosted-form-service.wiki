@@ -15,7 +15,7 @@
 * [Tags](#Tags)
 * [Address](#Address)
 * [Password](#Password)
-* [Date/Time](#Date/Time)
+* [Date Time](#Date-Time)
 * [Day](#Day)
 * [Time](#Time)
 * [Select Boxes](#Select-Boxes)
