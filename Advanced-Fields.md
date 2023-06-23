@@ -111,7 +111,7 @@ Form.io is integrated with several Location and Map providers for fast and easy 
 
 Custom: Provides settings to integrate your own custom map provider.
 
-**Google Maps:** Set up a Google Map API to utilize Google's location and map technology. Please see the documentation above for a full guide on integration setup with Form.io
+**Google Maps:** Set up a Google Map API to utilize Google's location and map technology.
 
 **Manual Mode View String:** Specify the template to be used when querying the view string for component values entered in manual mode. This string is used in the table view, CSV export, and email rendering. When left blank combined value of all components joined with a comma will be used.
 </details>
