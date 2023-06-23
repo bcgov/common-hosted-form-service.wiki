@@ -93,7 +93,7 @@ The Tag component draws attention to or categorizes elements on your form. Multi
 The Address component is a special component that performs an address lookup based on user input using several map and location providers as well as Custom Provider support. Address data can also be entered in free form and will save the address as well as geolocation and other metadata.
 
 <details>
-  <summary><strong>Bold Accordion Section</strong></summary>
+  <summary><strong>Unique Settings</strong></summary>
   
 **Enable Manual Mode:**
 Checking this setting adds a checkbox under the Address field. Should the user check this, the address lookup through the location provider is disabled, and the traditional address field will display for manual input (Address, City, State, Zip etc)
@@ -104,10 +104,15 @@ Checking this setting adds a checkbox under the Address field. Should the user c
 
 ## Providers
 Form.io is integrated with several Location and Map providers for fast and easy address lookup and geolocation data. 
-**Azure Maps:** Set up your own [Azure Map](https://learn.microsoft.com/en-us/azure/azure-maps/) account and provide the subscription key to enable this map provider. 
+
+**Azure Maps:** Set up your own [Azure Map](https://learn.microsoft.com/en-us/azure/azure-maps/) account and provide the subscription key to enable this map provider.
+ 
 **Open Street Map Nominatim:** [Nominatim](https://nominatim.org/release-docs/latest/) is a tool to search OSM data by name and address and to generate synthetic addresses of OSM points
+
 Custom: Provides settings to integrate your own custom map provider.
+
 **Google Maps:** Set up a Google Map API to utilize Google's location and map technology. Please see the documentation above for a full guide on integration setup with Form.io
+
 **Manual Mode View String:** Specify the template to be used when querying the view string for component values entered in manual mode. This string is used in the table view, CSV export, and email rendering. When left blank combined value of all components joined with a comma will be used.
 </details>
 
