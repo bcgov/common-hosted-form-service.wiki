@@ -128,6 +128,72 @@ The password field has the same options as a text field component. It differs fr
 ## Date Time
 **[Back to top](#top)**
 
+The Date/Time component is a powerful and flexible component that offers many options for validation, date ranges, and calculations.
+
+<details>
+  <summary><strong>Unique Settings</strong></summary>
+  
+**Display In Timezone:** 
+
+This will display the captured date time in the selected timezone.
+* Of Viewer
+* Of Submission
+* Of Location
+* UTC
+
+**Use Local Settings:** Use the Date/Time of your local machine
+
+**Allow Manual Input:** Set by default, this setting will allow you to use your keyboard to input the value. When unchecked, the user will only be able to select the Date and Time from the calendar widget.
+
+**Format:** The format the Date/Time will display in. By default, the format will be set to:
+yyyy-MM-dd hh:mm a
+
+Use formats provided by [DateParser Codes](https://github.com/angular-ui/bootstrap/tree/master/src/dateparser/docs#uibdateparsers-format-codes) for more options 
+
+## Date
+
+**Enable Date Input: **Enables selectable dates in the calendar widget and user input.
+
+**Disable Specific Dates**: Blacklist certain dates by providing a date in the following format:
+(yyyy-MM-dd) or (yyyy-MM-dd - yyyy-MM-dd)
+
+**Custom Disabled Dates:** Write Javascript to customize your disabled dates
+
+// Disable all weekends
+date.getDay() === 0 || date.getDay() === 6
+Disable Weekends/Weekdays: Disables the selected days from the calendar picker. 
+
+## Time
+
+**Enable Time Input:** Enable or Disable the time input.
+
+**Hour/Minute Increment:** Change the increment value when selecting a time from the Calendar Widget using the increment buttons. 
+12 Hour Time (AM/PM): Display time in 12-hour time with AM/PM.
+
+## Data
+
+Flatpickr options: add new/override current Flatpickr options.
+This field can be used to set the options of Flatpickr library, that is used to create the datepicker widget. A full list of the options can be found [here](https://flatpickr.js.org/options/).
+
+It can also be used to set a translation for the datepicker. To do so, the user has to provide a value to the locale variable. In the following example, translation is set to French with the shorthand name of the locale:
+
+{ "locale": "fr" }
+
+FuA fullll list of the available locales and their shorthand names can be found [here](https://github.com/flatpickr/flatpickr/tree/master/src/l10n).
+
+## Validation
+
+Default Date: Set a default Date and Time when a user renders the form. Utilize Moment.JS to set dynamic date ranges.
+For example, this code will default the date to 10 days prior to the current date.
+
+moment().subtract(10, 'days')
+
+**Use Calendar To Set Min/Max Date:** 
+Click in the setting field to open a Calendar to pick the minimum or maximum date. 
+
+**Use Moment.js** To Set Min/Max Date: Check this if you would rather use Moment.js to set your dates rather than the calendar picker
+</details>
+
 ## Checkbox
 **[Back to top](#top)**
 ## Day
