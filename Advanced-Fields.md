@@ -220,8 +220,14 @@ A check box can be used for boolean value input field. It can either be checked 
 **[Back to top](#top)**
 ## Select
 **[Back to top](#top)**
+
 ## Currency
 **[Back to top](#top)**
+
+Use the Currency component when a field should display currency amounts on the field. This component holds a numeric input mask that allows two decimal values and automatically adds commas as a user inputs a currency amount. The type of currency can also be selected which will change the prefix currency symbol.
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/49bb8d76-53d6-4438-9a33-22dbc3c3102b)
+
+
 ## Radio
 **[Back to top](#top)**
 
