@@ -133,7 +133,7 @@ The Date/Time component is a powerful and flexible component that offers many op
 <details>
   <summary><strong>Unique Settings</strong></summary>
   
-**Display In Timezone:** 
+### **Display In Timezone:** 
 
 This will display the captured date time in the selected timezone.
 * Of Viewer
@@ -150,7 +150,7 @@ yyyy-MM-dd hh:mm a
 
 Use formats provided by [DateParser Codes](https://github.com/angular-ui/bootstrap/tree/master/src/dateparser/docs#uibdateparsers-format-codes) for more options 
 
-## Date
+### Date
 
 **Enable Date Input: **Enables selectable dates in the calendar widget and user input.
 
@@ -163,14 +163,14 @@ Use formats provided by [DateParser Codes](https://github.com/angular-ui/bootstr
 date.getDay() === 0 || date.getDay() === 6
 Disable Weekends/Weekdays: Disables the selected days from the calendar picker. 
 
-## Time
+### Time
 
 **Enable Time Input:** Enable or Disable the time input.
 
 **Hour/Minute Increment:** Change the increment value when selecting a time from the Calendar Widget using the increment buttons. 
 12 Hour Time (AM/PM): Display time in 12-hour time with AM/PM.
 
-## Data
+### Data
 
 Flatpickr options: add new/override current Flatpickr options.
 This field can be used to set the options of Flatpickr library, that is used to create the datepicker widget. A full list of the options can be found [here](https://flatpickr.js.org/options/).
@@ -181,7 +181,7 @@ It can also be used to set a translation for the datepicker. To do so, the user 
 
 FuA fullll list of the available locales and their shorthand names can be found [here](https://github.com/flatpickr/flatpickr/tree/master/src/l10n).
 
-## Validation
+### Validation
 
 Default Date: Set a default Date and Time when a user renders the form. Utilize Moment.JS to set dynamic date ranges.
 For example, this code will default the date to 10 days prior to the current date.
