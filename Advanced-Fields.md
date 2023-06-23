@@ -119,8 +119,15 @@ Custom: Provides settings to integrate your own custom map provider.
 
 ## Password
 **[Back to top](#top)**
+
+The password field has the same options as a text field component. It differs from a text field in that its HTML <input> type will be password instead of text. This will cause the field to display hidden input symbols instead of the entered value.
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/ecffd80c-0b2c-4127-a395-6e978fa926cc)
+
+
 ## Date/Time
 **[Back to top](#top)**
+
 ## Checkbox
 **[Back to top](#top)**
 ## Day
