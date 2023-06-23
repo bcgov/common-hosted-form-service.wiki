@@ -197,6 +197,22 @@ Click in the setting field to open a Calendar to pick the minimum or maximum dat
 
 ## Checkbox
 **[Back to top](#top)**
+
+A check box can be used for boolean value input field. It can either be checked (true) or unchecked (false). There are options to set Shortcut and Input Type.
+
+<details>
+  <summary><strong>Unique Settings</strong></summary>
+  
+ **Shortcut:**  Add a keyboard shortcut to check/uncheck the component.
+
+**Input Type:** The input type can be changed from a single input value checkbox or a multi-valued radio component. 
+
+The Radio type option is used when [setting up dynamic Radio values](https://help.form.io/userguide/pdf#checkboxes-and-radios) for a PDF First form.
+
+</details>
+
+
+
 ## Day
 **[Back to top](#top)**
 ## Time
