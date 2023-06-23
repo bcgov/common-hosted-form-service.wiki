@@ -16,6 +16,7 @@
 * [Address](#Address)
 * [Password](#Password)
 * [Date Time](#Date-Time)
+* [Checkbox](#Checkbox)
 * [Day](#Day)
 * [Time](#Time)
 * [Select Boxes](#Select-Boxes)
