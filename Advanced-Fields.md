@@ -234,11 +234,11 @@ The Survey component works similarly to the radio. Instead of one question, user
 <details>
   <summary><strong>Unique Settings</strong></summary>
   
-**  Questions:** The questions presented to the user, displayed vertically in the left-hand column
+**Questions:** The questions presented to the user, displayed vertically in the left-hand column
 
 **Values:** Values are the answer that can be selected for each question.
 
-**Tooltip: **Add a tooltip to any of the Questions or Values to help better communicate with your users. 
+**Tooltip:** Add a tooltip to any of the Questions or Values to help better communicate with your users. 
 </details>
 
 ![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/572b5fca-ad67-4aa5-bd72-1b3391e19c34)
