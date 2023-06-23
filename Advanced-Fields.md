@@ -224,6 +224,31 @@ A check box can be used for boolean value input field. It can either be checked 
 **[Back to top](#top)**
 ## Radio
 **[Back to top](#top)**
+
+The radio component is a field that allows users to select a single option from a list of options displayed in radio-style format. Users can click a selected option to deselect it, returning the field back to its original state.
+<details>
+  <summary><strong>Unique Settings</strong></summary>
+  
+ Values - Set the options that can be picked for this component. Label is the front-end identifier and the Value is the backend identifier for the option. 
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/0747b47e-9955-4aeb-85f6-3f136c93b3e4)
+
+
+When setting the option value, use only Strings or Numeric values. 
+
+Shortcut - Add a keyboard shortcut for the designated option.
+
+Options Label Position: Determines the position of the option label relative to the option bubble
+
+Inline Layout: Displays the option values horizontally
+</details>
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/5436bff6-90f1-4241-9adc-8e04a9412787)
+
+
+
+
+
+
 ## Button
 **[Back to top](#top)**
 
