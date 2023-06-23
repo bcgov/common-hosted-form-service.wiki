@@ -228,8 +228,32 @@ A check box can be used for boolean value input field. It can either be checked 
 **[Back to top](#top)**
 ## Survey
 **[Back to top](#top)**
+
+The Survey component works similarly to the radio. Instead of one question, users are able to select a value for multiple questions which are configured within the component settings. Survey is a great component to utilize when asking multiple questions with the same context of answers or values.
+
+<details>
+  <summary><strong>Unique Settings</strong></summary>
+  
+**  Questions:** The questions presented to the user, displayed vertically in the left-hand column
+
+**Values:** Values are the answer that can be selected for each question.
+
+**Tooltip: **Add a tooltip to any of the Questions or Values to help better communicate with your users. 
+</details>
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/572b5fca-ad67-4aa5-bd72-1b3391e19c34)
+
+
 ## Signature
 **[Back to top](#top)**
+
+The Signature component allows the end-user to digitally sign a signature pad with either their finger on a touch-enabled device or with the mouse pointer.  When the form is submitted, the Signature pad will be converted into an image and stored with the form submission.
+
+
+
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/cb60bfaa-493f-4504-842e-aea21fe404c6)
+
 
 ***
 - [Basic Layout](Basic-Layout) 
