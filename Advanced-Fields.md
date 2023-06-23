@@ -207,14 +207,13 @@ A check box can be used for boolean value input field. It can either be checked 
 
 **Input Type:** The input type can be changed from a single input value checkbox or a multi-valued radio component. 
 
-The Radio type option is used when [setting up dynamic Radio values](https://help.form.io/userguide/pdf#checkboxes-and-radios) for a PDF First form.
-
 </details>
 
 
 
 ## Day
 **[Back to top](#top)**
+
 ## Time
 **[Back to top](#top)**
 ## Select Boxes
