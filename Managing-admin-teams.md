@@ -1,4 +1,4 @@
-[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Capabilities](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Capabilities) > [Form Management](https://github.com/bcgov/common-hosted-form-service/wiki/Form-Managemet) >  [**Managing admin teams**](https://github.com/bcgov/common-hosted-form-service/wiki/Managing-admin-teams)
+[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Capabilities](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Capabilities) > [Form Management](https://github.com/bcgov/common-hosted-form-service/wiki/Form-Managemet) >  **Managing admin teams**
 ***
 
 To manage your form and its submissions, you have the option to add team members with an IDIR account. Additionally, you can add Basic BCeID users with the role of form submitter, and BCeID Business users with roles including submitter, submission reviewer, and team manager.
