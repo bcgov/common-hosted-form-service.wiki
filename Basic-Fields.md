@@ -92,10 +92,7 @@ The Email component is a string field that carries special input validation ensu
 ## Date Time
 **[Back to top](#top)**
 
-The Date/Time component is a powerful and flexible component that offers many options for validation, date ranges, and calculations
-
-![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/bb7e6be4-6ce6-4160-803f-8100369b0b83)
-![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/2ecc641c-3b41-40c2-bba3-429d9677ea00)
+The Basic Date/Time component offers a few options for validation, date ranges, and calculations. If you need an extended version that supports more functionalities, please check the https://github.com/bcgov/common-hosted-form-service/wiki/Advanced-Fields#date-time
 
 ## Day
 **[Back to top](#top)**
