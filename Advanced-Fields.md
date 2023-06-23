@@ -125,7 +125,7 @@ The password field has the same options as a text field component. It differs fr
 ![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/ecffd80c-0b2c-4127-a395-6e978fa926cc)
 
 
-## Date/Time
+## Date Time
 **[Back to top](#top)**
 
 ## Checkbox
