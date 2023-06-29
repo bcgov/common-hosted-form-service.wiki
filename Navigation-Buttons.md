@@ -17,7 +17,14 @@ Navigation ability can be added to your forms using the ‘Tabs’ component and
 
 ![nav2](https://user-images.githubusercontent.com/91633223/203415103-e29d6ae4-f009-4936-bbb5-d5def4f9c4cd.png)
 
-**Step 1**: Add a ‘Tabs’ component to the form and customize the tabs based on your requirements. 
+**Step 1**: Add a ‘Tabs’ component to the form and customize the tabs based on your requirements. Go to the API tabs and change the name of your tab component to ```tabs``` 
+If you want name it something else, you can, but in steps 4 and 5 you will need to update the code to reflect what you named your tab group component.  e.g. if I name my tab group ```applicationSteps``` then the code for the next button would be 
+```
+const tab = form.getComponent('applicationSteps');
+const index = tab.currentTab;
+tab.setTab((index+1));
+window.scrollTo(0,0);
+```
 
 ![nav3](https://user-images.githubusercontent.com/91633223/203415241-980110ae-4be5-4e5d-946a-93e15d1e84d5.png)
 
@@ -48,5 +55,9 @@ window.scrollTo(0,0);
 ```
 
 Save your changes and the buttons are now programmed to switch the tabs within the form. 
+
+If the buttons aren't working yet, then you probably have a different value for the name of your tab group.
+You can either change the code to match what you have named your tab group, or you can change you tab group name to match the code 
+```tabs```
 
 **[Back to top](#top)**
