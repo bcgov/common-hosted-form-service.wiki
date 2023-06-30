@@ -13,7 +13,7 @@
   * [Data Management](Data-Management) 
   * [Multi language Support](Form-multilanguage)
   * [Form Accessibility](Form-Accessibility)
-  * [CHEFS Notifications](CHEFS-Notifications) 
+  * [CHEFS Notifications & Reminders](CHEFS Notifications-&-Reminders) 
   * [Power BI Integration](Power-BI-Integration) 
 
 * [CHEFS Components](CHEFS-Components) 
