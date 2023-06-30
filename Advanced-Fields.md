@@ -267,7 +267,7 @@ When setting the option value, use only Strings or Numeric values.
   
 </details>
 
-![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/326aa32d-fd2b-4e65-a634-535485d12baa)
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/f25060a2-04ed-429b-bf4b-672bef8ce3fb)
 
 
 
