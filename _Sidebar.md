@@ -13,7 +13,6 @@
   * [Data Management](Data-Management) 
   * [Accessibility](#Accessibility)
   * [Power BI Integration](Power-BI-Integration) 
-  * [CHEFS Notifications and Reminders](CHEFS-Notifications-and-Reminders) 
 
 * [CHEFS Components](CHEFS-Components) 
   * [Form Builder Components](Form-Builder-Components)
