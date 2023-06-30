@@ -10,7 +10,7 @@
   * [Functionalities](CHEFS-Functionalities)
   * [Integrations](Integrations)
   * [Accessibility](Accessibility) 
-  * [Form Management](Form-Managemet) 
+  * [Form Management](Form-Management) 
   * [Data Management](Data-Management) 
   * [Architecture & State Management](Architecture-&-State-Management) 
 
