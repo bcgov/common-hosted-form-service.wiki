@@ -8,7 +8,6 @@
 
 * [CHEFS Capabilities](CHEFS-Capabilities)
   * [CHEFS functionalities](CHEFS-functionalities)
-  * [Power BI Integration](Power-BI-Integration) 
   * [Accessibility](#Accessibility) 
   * [Form Management](Form-Managemet) 
   * [Data Management](Data-Management) 
