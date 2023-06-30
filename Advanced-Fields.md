@@ -274,6 +274,77 @@ When setting the option value, use only Strings or Numeric values.
 ## Select
 **[Back to top](#top)**
 
+The Select component displays a list of values in a dropdown list where users can select one of the values. This component has flexibility on where the data source originates from. There is also a large offering of settings providing different ways of filtering, querying, and loading data values.  
+
+<details>
+  <summary><strong>Unique Settings</strong></summary>
+
+**Widget Type:** Change the Select dropdown widget type:
+[Choices.js](https://choices-js.github.io/Choices/)
+[HTML 5](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/select)
+
+**Unique Options:** Display only unique dropdown options removing repeated values.
+
+**Multiple Values:** Allows the user to select more than one option. Options are saved like tags on the field when the setting is enabled.
+
+**Data Source Type:** The source to use for the Select component options: 
+
+**Value, URL, Resource, Raw JSON**, and Custom. 
+
+**Storage Type:** Select how you want the field data to be stored. Defaults to 'Autotype' if an option is not selected:
+String, Number, Boolean, Object
+
+**ID Path:** Designate the path to select the option ID
+
+**Item Template:** HTML template that determines how the Select options are displayed within the dropdown. You can use the item variable to access the current object in the array. 
+EG embed the value by using {{ item.value }} in a template.
+
+**Lazy Load Data** - When set, a request will not be fired to the URL until this control is within focus. This can improve performance if you have many Select dropdowns on your form where the APIs will only fire when the field is activated.
+
+**Request Headers:** Set any headers that should be sent along with the request to the url, useful for authentication.
+
+**Data Path:** The property within the source data, where iterable items reside. 
+For example: results.items or results[0].items
+
+**Value Property:** The property of each item in the data source to use as the select value. If not specified, the item itself will be used.
+
+**Disable Limiting Response:** When enabled, the request will not include the limit and skip options within the query string. This can help with unnecessary requests and performance. 
+
+**Search Query Name:** The name of the search query string parameter used when sending a request to filter results with. The server at the URL must handle this query parameter. If URL or Resource is selected as Data Source Type, enter the name of the search query parameter to filter requests with. 
+Example, if your URL is http://api.dogs.com/dogs, and Search Query Name is set to type, and then the user types nice in the Select field, then this component will send a request to http://api.dogs.com/dogs?type=nice and update the Select items with the results. If this option is omitted, no new requests will be made when a user enters text in the select field.
+
+**Search Delay Request:** The delay in seconds before the search request is sent, measured from the last character input in the search field.
+Default is set to 0.3
+
+**Filter Query:** Provide additional filtering within the dropdown using query parameters.
+
+**Sort Query:** Provide additional sorting within the dropdown using query parameters
+
+**Limit:** Use this to limit the number of items to request or view.
+
+**Formio Authenticate:** Check this if you would like to use Formio Authentication with the request.
+
+**Disables Storing Request Result in the Cache:** Check it if you don't want the requests and their results to be stored in the cache. By default, it is stored and if the Select tries to make the request to the same URL with the same parameters, the cached data will be returned. It allows to increase performance, but if the remote source's data is changing quite often and you always need to keep it up-to-date, uncheck this option.
+
+**Refresh Options On:** Refresh the field options based on a change from another field on the form, or any change on the form. This is helpful when dealing with dynamic values, such as the [Cascading Select Dropdowns](https://github.com/faq/tutorials-and-workflows/cascading-select-dropdowns)
+
+**Refresh Options On Blur:** Refresh the field options when a specific field or any field on the form is blurred. 
+Clear Value Option On Refresh: Clears any selected value if the field is reset by the Refresh Options On setting.
+
+**Enable Static Search:** When checked, the select dropdown will allow for searching within the static list of items provided.
+
+**Search Threshold:** Determines when the select component match algorithm gives up. A threshold of 0.0 requires a perfect match, a threshold of 1.0 would match anything. This setting is set to 0.3 by default.
+
+**Read Only Value:** Check this if you would like to only display the value when in Read Only mode.
+Choices.js options: A raw JSON object to use as options for the Select component. Refer to the [Choices.js documentation](https://github.com/Choices-js/Choices#readme) for more information.
+
+**Use Exact Search:** Disables the Search Algorithm and only allows exact searches to return an option.
+
+  
+</details>
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/e6af8fe4-5640-4325-b8a1-afae269dc02c)
+
 
 
 
