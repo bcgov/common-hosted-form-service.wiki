@@ -214,6 +214,29 @@ A check box can be used for boolean value input field. It can either be checked 
 ## Day
 **[Back to top](#top)**
 
+The Day component provides a way to input values for the day, month, and year using either a numeric or dropdown selection field.
+This component offers enhanced functionality compared to the basic version.
+
+<details>
+  <summary><strong>Unique Settings</strong></summary>
+  
+**Hide Input Labels:** Hide the labels of component inputs. Labels will be visible when using the Form Builder but hidden when the form is rendered. 
+
+Type of Input: Determines the type of input the user will use for the field.
+Numer - User inputs a number to represent the field
+Select - User will select a value relative to the field.
+
+**Hidden:** When checked, this specific field will be hidden from the set of Day components
+
+**Day First:** When checked, the day field will display first from the set of Day components
+
+**Placeholder:** Text displayed inside the field and removed when there is user input.
+
+</details>
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/1adcca57-97b1-4007-b528-b664ca2a89e5)
+
+
 ## Time
 **[Back to top](#top)**
 ## Select Boxes
