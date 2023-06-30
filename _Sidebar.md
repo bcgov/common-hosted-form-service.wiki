@@ -10,9 +10,9 @@
   * [CHEFS functionalities](CHEFS-functionalities)
   * [Power BI Integration](Power-BI-Integration) 
   * [Accessibility](#Accessibility) 
-  * [Architecture & State Management](Architecture-&-State-Management) 
   * [Form Management](Form-Managemet) 
   * [Data Management](Data-Management) 
+  * [Architecture & State Management](Architecture-&-State-Management) 
 
 
 * [CHEFS Components](CHEFS-Components) 
