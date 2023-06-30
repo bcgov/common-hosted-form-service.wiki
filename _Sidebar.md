@@ -6,19 +6,19 @@
 
 * [Roadmap](Product-Roadmap)
 
-* [CHEFS Capabilities](CHEFS-Capabilities) 
+* [CHEFS Capabilities](CHEFS-Capabilities)
+  * [CHEFS functionalities](CHEFS-functionalities)
+  * [Power BI Integration](Power-BI-Integration) 
+  * [Accessibility](#Accessibility) 
   * [Architecture & State Management](Architecture-&-State-Management) 
-  * [CHEFS functionalities](CHEFS-functionalities) 
   * [Form Management](Form-Managemet) 
   * [Data Management](Data-Management) 
-  * [Accessibility](#Accessibility)
-  * [Power BI Integration](Power-BI-Integration) 
+
 
 * [CHEFS Components](CHEFS-Components) 
   * [Form Builder Components](Form-Builder-Components)
   * [Custom Components](Custom-Components)
   * [Examples of CHEFS forms and features](Examples-of-CHEFS-forms-and-features)
-
 
 
 
