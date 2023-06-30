@@ -3,9 +3,10 @@
 
 ## Notifications:
 
-- [Notification email after submission](Notification-email-after-submission)
-
-Submission confirmation email 
+* Submission Success Confirmation for Team Members
+* Submission Confirmation for Submitters
+* Status Change Notifications
+* Notification for Draft Submission Team Members
 
 ## Reminders: 
 
