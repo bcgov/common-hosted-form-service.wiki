@@ -249,6 +249,27 @@ The stand-alone time field allows for manual input or can be replaced with a tim
 
 This multi-valued component enables users to select one or multiple options in a checkbox-style format. You can configure the values within the Data tab of the settings. Additionally, you can apply unique settings such as value shortcuts and min/max value validation.
 
+<details>
+  <summary><strong>Unique Settings</strong></summary>
+
+**Values** - Set the options that can be picked for this component. Label is the front-end identifier and the Value is the backend identifier for the option. 
+When setting the option value, use only Strings or Numeric values. 
+
+**Shortcut** - Add a keyboard shortcut for the designated option.
+
+**Options Label Position:** Determines the position of the option label relative to it's checkbox
+
+**Inline Layout:** Displays the option values horizontally
+
+**Min/Max Checked Number:** Validation that determines the minimum and maximum amount of options to check. Checked options below the minimum will trigger front-end validation. When the maximum amount of options is checked, the remaining options will become disabled. 
+
+**Min/Max Checked Error Message:** Determines the validation message displayed to the user for the minimum or maximum option amount.
+  
+</details>
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/326aa32d-fd2b-4e65-a634-535485d12baa)
+
+
 
 ## Select
 **[Back to top](#top)**
