@@ -1,7 +1,9 @@
 [Home](.) > [CHEFS Capabilities](CHEFS-Capabilities) > **Form Accessibility** 
 ***
 
-- [Architecture & State Management](Architecture-&-State-Management) 
+- [Form Multilanguage](Form-Multilanguage) 
+
+## 
 
 Accessibility is important because it empowers everyone to use CHEFS forms. It ensures equal access and inclusion, enabling individuals to use forms on an equal footing. By making forms accessible, such as providing clear instructions and appropriate labels, we empower people to fully engage and participate. Accessibility not only benefits all users but also improves their experience and ensures compliance with accessibility standards. It fosters an inclusive environment where everyone can confidently and independently interact with CHEFS forms.
 
