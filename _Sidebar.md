@@ -12,8 +12,8 @@
   * [Form Management](Form-Managemet) 
   * [Data Management](Data-Management) 
   * [Accessibility](#Accessibility)
-  * [CHEFS Notifications and Reminders](CHEFS-Notifications-and-Reminders) 
   * [Power BI Integration](Power-BI-Integration) 
+  * [CHEFS Notifications and Reminders](CHEFS-Notifications-and-Reminders) 
 
 * [CHEFS Components](CHEFS-Components) 
   * [Form Builder Components](Form-Builder-Components)
