@@ -7,7 +7,7 @@
 * [Roadmap](Product-Roadmap)
 
 * [CHEFS Capabilities](CHEFS-Capabilities)
-  * [Functionalities](#Functionalities)
+  * [Functionalities](CHEFS-Functionalities)
   * [Intergration](#Integration)
   * [Accessibility](#Accessibility) 
   * [Form Management](Form-Managemet) 
