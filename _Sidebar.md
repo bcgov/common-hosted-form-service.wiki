@@ -11,7 +11,6 @@
   * [CHEFS functionalities](CHEFS-functionalities) 
   * [Form Management](Form-Managemet) 
   * [Data Management](Data-Management) 
-  * [Multi language Support](Form-multilanguage)
   * [Accessibility](#Accessibility)
   * [CHEFS Notifications and Reminders](CHEFS-Notifications-and-Reminders) 
   * [Power BI Integration](Power-BI-Integration) 
