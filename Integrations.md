@@ -1,3 +1,4 @@
-
+[Home](.) > [CHEFS Capabilities](CHEFS-Capabilities) > Intergrations
+***
 
   * [Power BI Integration](Power-BI-Integration) 
