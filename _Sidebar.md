@@ -12,7 +12,7 @@
   * [Form Management](Form-Managemet) 
   * [Data Management](Data-Management) 
   * [Multi language Support](Form-multilanguage)
-  * [Form Accessibility](Form-Accessibility)
+  * [Accessibility](Accessibility)
   * [CHEFS Notifications and Reminders](CHEFS-Notifications-and-Reminders) 
   * [Power BI Integration](Power-BI-Integration) 
 
