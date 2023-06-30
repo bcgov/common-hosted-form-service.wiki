@@ -239,10 +239,22 @@ Select - User will select a value relative to the field.
 
 ## Time
 **[Back to top](#top)**
+
+The stand-alone time field allows for manual input or can be replaced with a time selector widget for easier selection.
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/bb376c7e-b036-4226-9d68-dc6d61e2b17c)
+
+
 ## Select Boxes
 **[Back to top](#top)**
+
+This multi-valued component enables users to select one or multiple options in a checkbox-style format. You can configure the values within the Data tab of the settings. Additionally, you can apply unique settings such as value shortcuts and min/max value validation.
+
+
 ## Select
 **[Back to top](#top)**
+
+
+
 
 ## Currency
 **[Back to top](#top)**
