@@ -8,8 +8,8 @@
 
 * [CHEFS Capabilities](CHEFS-Capabilities)
   * [Functionalities](CHEFS-Functionalities)
-  * [Integration](#Integration)
-  * [Accessibility](#Accessibility) 
+  * [Integration](# Integration)
+  * [Accessibility](# Accessibility) 
   * [Form Management](Form-Managemet) 
   * [Data Management](Data-Management) 
   * [Architecture & State Management](Architecture-&-State-Management) 
