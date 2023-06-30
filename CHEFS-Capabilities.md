@@ -6,7 +6,6 @@
 - [CHEFS functionalities](CHEFS-functionalities) 
 - [Form Management](Form-Managemet) 
 - [Data Management](Data-Management) 
-- [CHEFS Notifications and Reminders](CHEFS-Notifications-and-Reminders) 
 - [Accessibility](#Accessibility)
 - [Power BI Integration](Power-BI-Integration)
 
