@@ -8,3 +8,4 @@
 * [Download a submission with custom format (CDOGS)](Download-a-submission-with-custom-format-(CDOGS))
 * [Printing from a browser](Printing-from-a-browser)
 * [Restoring a deleted submission](Restoring-a-deleted-submission)
+* [CHEFS Notifications and Reminders](CHEFS-Notifications-and-Reminders) 
