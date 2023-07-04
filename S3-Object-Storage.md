@@ -72,3 +72,151 @@ Rclone is a command-line program to manage files on cloud storage. It is a featu
 
 ### Download
 Navigate to the [Rclone downloads](https://rclone.org/downloads/) page and download Rclone on your local machine.
+
+## Usage
+The following documentation provides an example of using Rclone on a Windows machine. 
+
+### Command prompt
+
+Go to the downloaded file and extract it where you want the rclone to reside on the computer.
+
+cd rclone <destination> in command prompt e.g. cd C:\**\**\***\***\rclone\rclone-v1.59.0-windows-amd64
+
+Type any of the rclone commands e.g. rclone config
+
+### Rclone GUI
+
+Go to the downloaded file and extract it where you want the rclone to reside on the computer.
+
+cd rclone destination in command prompt e.g. cd C:\**\**\***\***\rclone\rclone-v1.59.0-windows-amd64
+
+and type rclone rcd --rc-web-gui
+
+### Using Rclone with S3
+
+Note: For S3 bucket objects transfer, you will need to follow steps 1 - 18 for both the source bucket and the destination bucket. 
+
+ cd rclone destination
+
+Enter rclone config and you will be asked if you want to create New Remote, Delete Remote, Rename Remote, Copy Remote, etc. as shown in the image below.
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/91819146-a618-4aa6-9411-12ebef146c9b)
+
+Enter the remote name
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/71dea8d6-509a-45cf-829f-a8e1d5433479)
+
+Choose your storage option number. Since we are working with s3, we will select number 5 and enter it below, as shown in the second image
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/739fb11b-eba6-4289-a1f6-a372f0d66cb3)
+
+Choose your S3 Provider, and in this scenario, we will pick number 1
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/43be6d3c-e001-4449-b2c0-8f6b28d14466)
+
+You will be asked if you want to provide S3 Credentials or want the credentials to the fetched from the environment
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/b970e8ad-698f-4f85-8f30-6ec110ed0f61)
+
+Provide access key
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/1ce23b6b-7339-40aa-9f0b-5abbbf73efbd)
+
+Provide secret key
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/a3f3334d-419e-4737-b795-83f1668d38ec)
+
+Provide region
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/807e86e9-094e-4391-9cdc-a656122225a4)
+
+Provide your S3 endpoint
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/6c6fdda1-7fe7-430f-8264-c2848c96120b)
+
+Provide location constraints. This is needed if you are creating a new bucket. Otherwise, leave it blank
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/c3b0d145-090d-4393-978b-217b8ef22bea)
+
+Provide access control options
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/5c8585f3-e5de-4fef-acf8-00242056a033)
+
+Provide server-side encryption option
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/fd7162a7-78fe-4c48-975a-aa6320a7ef30)
+
+provide SSE KMS KEY ID
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/1ae516d0-467b-43c2-94df-881bb0108522)
+
+provide S3 storage class 
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/20c97730-dc0d-481c-9354-85fd97ca14c9)
+
+you will be asked if you want to edit advanced config?. We will not do that in this documentation but if you want to edit advanced config, enter ‘y’
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/c577671b-505c-4dc4-bbbb-246362956e88)
+
+You are done with the setup. Enter “Y” for yes to save your setup
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/0b2f5348-4701-4118-8e5a-06ca64b8c522)
+
+Quit the configuration setup
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/f67cc34a-b14a-4513-9ca6-cfa94b4ab9aa)
+
+Note: You will be using remote created above with the commands below e.g. to list all objects: rclone ls <bucket_name>
+
+You can use any of the commands below to copy from one S3 Bucket to another
+
+rclone sync: make source and dest identical, modifying destination only
+
+e.g. rclone sync <remote-name>:<source-bucket-name> <remote-name><destination-bucket-name> (rclone sync formulatorsource:formulatorazure formulatordestination:formulatora)
+
+rclone copy: copy files from source to dest, skipping already copied
+
+rclone move: move files from source to dest 
+
+rclone copyTo: copy files from source to dest, skipping already copied
+
+You can use any of the commands to delete files and paths (Warning: Please do not use any of these files without permission)
+
+rclone delete: remove the contents of path
+
+e.g. rclone delete <your remote-name>:<bucket-name> (rclone delete formulatorsource:todeleteaa)
+
+rclone deletefile: remove a single file from remote 
+
+rclone purge: remove the path and all of its contents
+
+rclone rmdir -- remove the path
+
+rclone rmdirs -- remove any empty directories under the path
+
+You can use any of the commands to list bucket objects
+
+rclone ls: list the objects in the path with size and path
+
+rclone lsd: list all direction/containers/buckets in the path
+
+rclone lsf: list directories and objects in remote:path formatted parsing
+
+rclone lsjson: list the directories and objects in the path in JSON format
+
+rclone lsl: list the objects in path with modification time, size and path
+
+You can confirm if the source bucket and destination bucket are in sync using this command
+
+rclone check: checks the files in the source and destination match
+
+e.g. 1 rclone check testa:formulatorazure testa:todeleteaa. In the image below the two buckets are not in sync
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/7abad2f0-426e-42e3-8087-1d58da1ed0c0)
+
+e.g 2 rclone check formulatorsource:formulatorazure formulatordestination:formulatora. In the image below the two buckets are in sync
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/c93e60bc-114b-4b4f-b6f8-a2131f81c027)
+
+To read more about rclone commands, go to this link: [Commands (rclone.org)](https://rclone.org/commands/)
+
+
+
