@@ -1,6 +1,7 @@
 [Home](.) >  [Developer](Developer) > **Contributors**
 ***
 
+* [Local CHEFS Instance Setup](Local-CHEFS-Instance-Setup)
 * README.file
 * Forking Repository
 * Partners Git Branching and Pull Request Workflow
