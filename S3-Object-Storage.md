@@ -220,3 +220,54 @@ To read more about rclone commands, go to this link: [Commands (rclone.org)](htt
 
 
 
+
+Creating a New User
+
+This article highlights the steps taken in the DELL EMC ECS console to create a new user. Note that a VPN is required to access the admin console. Contact your product owner to inquire about your team’s object storage access. 
+
+1. To create a new user, log in to the DellEMC ECS login page.
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/ced4367e-e18b-4b71-83ca-a10960d72f05)
+
+2. From the left sidebar, click on Manage > Identity and Access (S3)
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/4fbc96f3-9d73-4d56-a98f-f14ce9afa9b7)
+
+3. Select your Namespace from the dropdown (commonservices in this case) and click on ‘New User’
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/4670fa47-c02f-43a3-b39c-c32410293fd4)
+
+4. Enter a ‘Name’ and click on the ‘Next’ button
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/658c37e4-f258-4ac2-82d8-f4a95478d0fd)
+
+5. This section allows you to add the user to a group, copy permissions from a user, and attach policies. Click on ‘Attach Policies'
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/cf1a57c3-b147-47c3-992d-ccef9c000488)
+
+
+6. Select 'ECSS3FullAccess'
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/bc58b22b-10a1-49ef-ad1b-7b0d41d71555)
+
+7. Click on ‘Use a permission boundary to control the maximum user permissions’ and select 'ECSS3FullAccess.' Click the 'Next’ button. 
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/790adea5-3565-4b9f-8bed-4258d5e7b1a5)
+
+8. Optionally, add any tags in this section and click ‘Next’
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/a0167540-e0f6-42d8-99ad-6d5d99521966)
+
+9. Review all the details and click on ‘Create User’
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/e1abdac9-b2f4-40d9-95dd-e15ac956624e)
+
+
+10. The confirmation message confirms that the user has been created. The user security credentials can be downloaded and this is the only point at which they can be downloaded.
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/fa968a5c-0e4e-4b24-a87f-d20e18d97340)
+
+
+
+
+
