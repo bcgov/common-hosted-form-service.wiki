@@ -23,7 +23,8 @@
 
 
 * [Developer](Developer) 
-  * [Local CHEFS Instance Setup](Local-CHEFS-Instance-Setup)
-  * [Pathfinder SSO client](Pathfinder-SSO-client)
+  * [Contributors](Contributors)
+  * [Deployment](Deployment)
+  * [Form.io](Form.io)
   * [Developer Additional Resources](Developer-Additional-Resources)
 
