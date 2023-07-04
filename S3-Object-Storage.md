@@ -221,7 +221,8 @@ To read more about rclone commands, go to this link: [Commands (rclone.org)](htt
 
 
 
-Creating a New User
+
+## Creating a New User
 
 This article highlights the steps taken in the DELL EMC ECS console to create a new user. Note that a VPN is required to access the admin console. Contact your product owner to inquire about your team’s object storage access. 
 
