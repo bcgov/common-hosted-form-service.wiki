@@ -1,4 +1,4 @@
-[Home](.) >  [Deployment](Deployment) > **Contributors**
+[Home](.) >  [Developers](Developers) > **Contributors**
 ***
 
  * [Local CHEFS Instance Setup](Local-CHEFS-Instance-Setup)
