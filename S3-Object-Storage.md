@@ -1,4 +1,4 @@
-[Home](.) >  [Developer](Developer) > [S3 Object Storage](S3-Object-Storage) >**Deployment**
+[Home](.) >  [Developer](Developer) > [S3 Object Storage](S3-Object-Storage) > **Deployment**
 ***
 
 * Requesting S3 Object Storage
