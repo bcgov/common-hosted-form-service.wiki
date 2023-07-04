@@ -1,4 +1,4 @@
-[Home](.) >  [Developer](.) > **Contributors**
+[Home](.) >  [Developer](Developer) > **Contributors**
 ***
 
 * Forking Repository
