@@ -1,5 +1,5 @@
-[Home](.) >  **Deployment**
-*** 
+[Home](.) >  [Deployment](Deployment) > **Contributors**
+***
 
  * [Local CHEFS Instance Setup](Local-CHEFS-Instance-Setup)
   * [Pathfinder SSO client](Pathfinder-SSO-client)
