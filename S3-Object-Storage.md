@@ -284,6 +284,54 @@ This article highlights the steps taken in the DELL EMC ECS console to create a 
 
 
 
+
+
+## Create New S3 Bucket and Add User to ACL
+**[Back to top](#top)**
+
+This article highlights the steps taken in the DELL EMC ECS console to create a new S3 bucket and add a user to the Access Contol List (ACL). Note that a VPN is required to access the admin console. Contact your product owner to inquire about your team’s object storage access. 
+
+### Create New S3 Bucket
+
+1. Once logged in, navigate to Manage > Buckets from the left sidebar and click on ‘New Bucket’
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/66903332-8fa3-4294-a899-dd9ecce594dd)
+
+2. Name the bucket, and enter urn:ecs:iam::<NAMESPACE>:root in the ‘Bucket Owner’ field, where <NAMESPACE> is your Namespace. Click on ‘Next’
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/c8e64420-ff09-4588-ba1a-5a1d09fe9c1b)
+
+3. Ensure that the ‘Access During Outage’ toggle is turned on. 
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/98217544-73a6-43d2-88a2-b1301a7cda64)
+
+4. Toggle the ‘Quota’ on and set notifications at 1000 GB in the optional section. 
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/78e29266-26c2-477b-9c65-30c00371d38a)
+
+5. Click ‘Save’
+
+### Add User to the Access Control List (ACL)
+
+1. Navigate to Manage > Buckets from the left sidebar, and click on ‘Edit ACL’ from the dropdown under the ‘Actions’ tab. 
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/57063fe3-d02f-43cc-875d-91c46202fb28)
+
+2. In the ‘Bucket ACLs Management’ tab, click on ‘Add’
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/c4e890c0-b18a-4f19-b09e-25b1bbb0f5f0)
+
+3. Under ‘Permissions,’ select ‘Full Control’ and ‘Privileged Write’ and click ‘Save’
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/111f2a8a-7a26-4482-818b-f005542d7a90)
+
+
+
+
+
+
+
+
 ## S3 Bucket Validation
 **[Back to top](#top)**
 
