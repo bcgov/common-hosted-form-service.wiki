@@ -3,7 +3,7 @@
 
 
 * [Pathfinder SSO client](Pathfinder-SSO-client)
-* Openshift Deployment Prerequisites
+* [Openshift Deployment Prerequisites](Openshift-Deployment-Prerequisites)
 * [S3 Object Storage](S3-Object-Storage)
 * Keycloak and configuration page
 
