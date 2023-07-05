@@ -4,7 +4,7 @@
 * [Local CHEFS Instance Setup](Local-CHEFS-Instance-Setup)
 * [Forking Repository](Forking-Repository)
 * [Git Branching and Pull Request Workflow](Git-Branching-and-Pull-Request-Workflow)
-* [Keycloak and configuration page](Keycloak-and-configuration-page)
+* [Keycloak configuration](Keycloak-configuration)
 * [Pathfinder SSO client](Pathfinder-SSO-client) (Page stored under Deployment)
 * Partners' communication channels 
 
