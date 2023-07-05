@@ -289,7 +289,7 @@ A)
 
 **Step 2:** Run this command \c chefs to switch to the chefs database
 
-**Step 3: **Run this command \dt to list all the tables in the chefs database
+**Step 3:** Run this command \dt to list all the tables in the chefs database
 
 **Step 4:** Run this command \d file_storage to describe the file_storage table. it will list all the fields in the table
 
@@ -317,7 +317,7 @@ B)
 
 **Step 2:** Extract “path“ from file_storage in the Metabase objectskeyspaths.csv
 
-**Step 3: **wrote a javascript file that does the following
+**Step 3:** wrote a javascript file that does the following
 
 I) read this file objectskeyspaths.csv
 
