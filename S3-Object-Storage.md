@@ -12,9 +12,11 @@
 
 
 
+
 ## What is Object Storage?
 
 The Object Storage Service is for Ministry and Greater Public Sector clients to store data as objects using standard protocols including S3, NFS, and HTTPS. The S3 compatible storage is a Dell ECS Enterprise Object Storage, providing a scalable, secure, fully managed object storage platform with high availability and enterprise features. Data put into Object Storage will be mirrored by the OCIO between Calgary and Kamloops, with a failover function in the event that one data center is unavailable. The replication of data is asynchronous and constant. There are no data backups within Object Storage as it is meant for archival data.
+
 
 
 
@@ -51,6 +53,8 @@ Email the completed form to: [CITZIMBSD@gov.bc.ca](mailto:CITZIMBSD@gov.bc.ca)
 A confirmation Ticket Tracking Number will be sent to you from open to close of your ticket which must be referenced for correspondence with IMB about your request. 
 
 The status of your ticket can be tracked by visiting the [CITZ IMB Service Desk](https://imbsd.gov.bc.ca/).
+
+
 
 
 
@@ -222,6 +226,8 @@ To read more about rclone commands, go to this link: [Commands (rclone.org)](htt
 
 
 
+
+
 ## Creating a New User
 
 This article highlights the steps taken in the DELL EMC ECS console to create a new user. Note that a VPN is required to access the admin console. Contact your product owner to inquire about your team’s object storage access. 
@@ -272,3 +278,51 @@ This article highlights the steps taken in the DELL EMC ECS console to create a 
 
 
 
+
+## S3 Bucket Validation
+
+Validation Process
+
+A)
+
+**Step 1:** Log in to chefs database pods in the openshift
+
+**Step 2:** Run this command \c chefs to switch to the chefs database
+
+**Step 3: **Run this command \dt to list all the tables in the chefs database
+
+**Step 4:** Run this command \d file_storage to describe the file_storage table. it will list all the fields in the table
+
+**Step 5:** Run this command select "path" from file_storage;
+
+**Step 6:** Copy and paste the
+
+formSubmissionId (all the objects keys) above into a file named objectskeyspaths.txt
+
+**Step 7:** wrote a javascript file that does the following
+
+I) read this file objectskeyspaths.txt
+
+II) access the bucket and get the metadata of each object in the bucket
+
+III) extract the key the for each object metadata
+
+IV) compare the keys extracted in III) with the keys extracted in I)
+
+Attached is the script:
+
+B)
+
+**Step 1:** Log in to Metabase through this URL https://chefs-metabase.apps.silver.devops.gov.bc.ca/
+
+**Step 2:** Extract “path“ from file_storage in the Metabase objectskeyspaths.csv
+
+**Step 3: **wrote a javascript file that does the following
+
+I) read this file objectskeyspaths.csv
+
+II) access the bucket and get the metadata of each object in the bucket
+
+III) extract the key the for each object metadata
+
+IV) compare the keys extracted in III) with the keys extracted in I)
