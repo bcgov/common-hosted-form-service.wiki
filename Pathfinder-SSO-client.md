@@ -1,4 +1,4 @@
-[Home](.) > [Deployment](Deployment) > **Pathfinder SSO client**
+[Home](.) > [Developer](Developer) > [Deployment](Deployment) > **Pathfinder SSO client**
 ***
 
 CHEFS requires single sign on authentication which is done through the Pathfinder SSO. You require an IDIR account to register. You must first head to this link https://bcgov.github.io/sso-requests and request SSO integration. However, if you’re joining a team then you’ll need to request an invitation from another team member.
