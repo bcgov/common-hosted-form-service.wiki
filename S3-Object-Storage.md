@@ -23,7 +23,7 @@ The Object Storage Service is for Ministry and Greater Public Sector clients to 
 
 
 
-## Requesting Object Storage
+## Requesting S3 Object Storage
 **[Back to top](#top)**
 
 Object Storage requests are handled through the Information Management Branch (IMB) Service Desk, the iStore preparer for several business areas within CITZ. The person submitting the request must be a MySC authorized requestor. 
