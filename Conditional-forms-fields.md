@@ -16,12 +16,12 @@ You can show or hide components based on choices a user makes while filling out 
 This can be done by using simple fields or advanced JavaScript logic.
 
 On this page
-* [Simple fields](#Simple-fields)
-* [Advanced fields](#Advanced-fields)
+* [Simple conditional logic](#Simple-conditional-logic)
+* [Advanced conditional logic](#Advanced-conditional-logic)
 
 
 
-## Simple Fields
+## Simple Conditional Logic
 **[Back to top](#top)**
 
 ### Select List
@@ -44,7 +44,7 @@ When you choose "other" from the select list, the "Other" form field will appear
 
 Conditional logic **does not work** in the form designer view, you must save the form and view it.
 
-## Advanced Fields
+## Advanced Conditional Logic
 **[Back to top](#top)**
 
 ### JavaScript
