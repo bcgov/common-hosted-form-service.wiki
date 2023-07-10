@@ -80,3 +80,9 @@ The submitter can invite other team members to collaborate on the form draft. To
 Once the submitter selects a specific identity provider and adds members who will be working on the draft, CHEFS  will send an invitation email with the following content:
 
 ![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/f0fffd8e-10a6-43d6-8348-080e26934dea)
+
+
+If the submitter chooses to remove an added member, CHEFS will notify that member that they have been removed from the form draft.
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/cb2ca766-0203-4473-a528-3b56dcd213eb)
+
