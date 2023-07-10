@@ -10,4 +10,11 @@
 
 ## Reminders: 
 
-![image](https://user-images.githubusercontent.com/87393930/236027850-e5d681fc-126a-47d5-b6d4-286a4c6991c6.png)
+
+## Submission Success Confirmation for Team Members
+
+Form owners have the option to set up email notifications for team members whenever a submission is successful. These notifications can be enabled when the form is initially created or later through the form settings. 
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/3ea80b31-6dce-4071-a48c-84ea3ee5f441)
+
+To receive notifications, team members' email addresses must be manually added to the appropriate field.
