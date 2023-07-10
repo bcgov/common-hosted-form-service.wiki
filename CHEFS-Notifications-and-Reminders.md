@@ -33,7 +33,7 @@ After successfully submitting a form, submitters have the option to send themsel
 
 ## Status Change Notifications
 
-Notifications will be sent whenever the Reviewer changes the status of a submission. The specific notifications depend on the status change:
+Email notifications will be sent whenever the Reviewer changes the status of a submission. The specific notifications depend on the status change:
 
 **Completed Status:** If the status is changed to "Completed," the person who drafted the submission will be automatically notified.
 
