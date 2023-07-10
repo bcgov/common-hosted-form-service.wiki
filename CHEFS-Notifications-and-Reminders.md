@@ -45,7 +45,7 @@ If the status is changed to "Completed," the person who submitted the submission
 
 
 ### Revising Status: 
-**[Back to top](#top)**
+
 
 If the status is changed to "Revising," the Reviewer has the option to notify either the initial drafter or another person who was involved in the draft.
 
@@ -57,7 +57,7 @@ After selecting the "Revise" option, the recipient will receive the following em
 
 
 ### Assigned Status: 
-**[Back to top](#top)**
+
 
 If the status is changed to "Assigned," the Reviewer can only send notifications to other reviewers who have been added to the form.
 
