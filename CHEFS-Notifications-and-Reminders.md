@@ -3,12 +3,12 @@
 
 ## Notifications:
 
-* Submission Success Confirmation for Team Members
-* Submission Confirmation for Submitters
-* Status Change Notifications
-* Notification for Draft Submission Team Members
+* [Submission Success Confirmation for Team Members](Submission-Success-Confirmation-for-Team-Members)
+* [Submission Confirmation for Submitters](Submission-Confirmation-for-Submitters)
+* [Status Change Notifications](Status-Change-Notifications)
+* [ Notification for Draft Submission Team Members]( Notification-for-Draft-Submission-Team-Members)
 
-
+##
 
 ## Submission Success Confirmation for Team Members
 
