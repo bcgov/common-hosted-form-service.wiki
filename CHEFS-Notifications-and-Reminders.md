@@ -35,17 +35,26 @@ After successfully submitting a form, submitters have the option to send themsel
 
 Email notifications will be sent whenever the Reviewer changes the status of a submission. The specific notifications depend on the status change:
 
-**Completed Status:** If the status is changed to "Completed," the person who drafted the submission will be automatically notified.
+### Completed Status: 
+
+If the status is changed to "Completed," the person who submitted the submission will be automatically notified.
 
 ![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/3604acfa-a701-49ea-91a2-2919f79a2acb)
 
 
-**Revising Status:** If the status is changed to "Revising," the Reviewer has the option to notify either the initial drafter or another person who was involved in the draft.
+### Revising Status: 
+
+If the status is changed to "Revising," the Reviewer has the option to notify either the initial drafter or another person who was involved in the draft.
 
 ![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/1bf543b6-321d-427a-84ed-f53f92515f77)
+
+After selecting the "Revise" option, the recipient will receive the following email notification:
+
 ![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/8752c145-d21d-4051-9a2a-3241cf4d640e)
 
 
-**Assigned Status:** If the status is changed to "Assigned," the Reviewer can only send notifications to other reviewers who have been added to the form.
+### Assigned Status: 
+
+If the status is changed to "Assigned," the Reviewer can only send notifications to other reviewers who have been added to the form.
 
 ![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/fae1db7f-1705-49b8-af39-c98bae1625a8)
