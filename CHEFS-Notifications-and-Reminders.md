@@ -6,7 +6,7 @@
 * [Submission Success Confirmation for Team Members](#Submission-Success-Confirmation-for-Team-Members)
 * [Submission Confirmation for Submitters](#Submission-Confirmation-for-Submitters)
 * [Status Change Notifications](#Status-Change-Notifications)
-* [ Notification for Draft Submission Team Members](#Notification-for-Draft-Submission-Team-Members)
+* [Notification for Draft Submission Team Members](#Notification-for-Draft-Submission-Team-Members)
 
 ##
 
@@ -62,4 +62,8 @@ After selecting the "Revise" option, the recipient will receive the following em
 
 If the status is changed to "Assigned," the Reviewer can only send notifications to other reviewers who have been added to the form.
 
+After selecting the reviewer, the recipient will receive the following email notification:
+
 ![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/fae1db7f-1705-49b8-af39-c98bae1625a8)
+
+## Notification for Draft Submission Team Members
