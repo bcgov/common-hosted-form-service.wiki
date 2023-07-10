@@ -1,7 +1,7 @@
 [Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components) >**Custom Components** 
 ***
 
-- [Conditional forms fields (experimental)](Conditional-forms-fields) 
+- [Conditional Show and Hide](Conditional-forms-fields) 
 - [Advanced Progress Bar (experimental)](Advanced-Progress-Bar) 
 - [Progress Bar (experimental)](Progress-Bar) 
 - [Calculated values (experimental)](Calculated-values) 
