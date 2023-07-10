@@ -24,6 +24,7 @@ Team members' email addresses must be manually added to the appropriate field to
 
 
 ## Submission Confirmation for Submitters
+**[Back to top](#top)**
 
 After successfully submitting a form, submitters have the option to send themselves a confirmation email that serves as a receipt for their records. This option becomes available after the user submits the form.
 
@@ -32,6 +33,7 @@ After successfully submitting a form, submitters have the option to send themsel
 
 
 ## Status Change Notifications
+**[Back to top](#top)**
 
 Email notifications will be sent whenever the Reviewer changes the status of a submission. The specific notifications depend on the status change:
 
@@ -43,6 +45,7 @@ If the status is changed to "Completed," the person who submitted the submission
 
 
 ### Revising Status: 
+**[Back to top](#top)**
 
 If the status is changed to "Revising," the Reviewer has the option to notify either the initial drafter or another person who was involved in the draft.
 
@@ -54,6 +57,7 @@ After selecting the "Revise" option, the recipient will receive the following em
 
 
 ### Assigned Status: 
+**[Back to top](#top)**
 
 If the status is changed to "Assigned," the Reviewer can only send notifications to other reviewers who have been added to the form.
 
