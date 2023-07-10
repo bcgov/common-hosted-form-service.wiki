@@ -6,7 +6,7 @@
 * [Submission Success Confirmation for Team Members](#Submission-Success-Confirmation-for-Team-Members)
 * [Submission Confirmation for Submitters](#Submission-Confirmation-for-Submitters)
 * [Status Change Notifications](#Status-Change-Notifications)
-* [Notification for Draft Submission Team Members](#Notification-for-Draft-Submission-Team-Members)
+* [Draft Invitation for Team Members](#Draft-Invitation-for-Team-Members)
 
 ##
 
@@ -29,6 +29,9 @@ Team members' email addresses must be manually added to the appropriate field to
 After successfully submitting a form, submitters have the option to send themselves a confirmation email that serves as a receipt for their records. This option becomes available after the user submits the form.
 
 ![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/e5f12830-fec7-4d91-8b3a-4c165d9c5cd8)
+
+
+
 
 
 
@@ -66,4 +69,14 @@ After selecting the reviewer, the recipient will receive the following email not
 
 ![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/fae1db7f-1705-49b8-af39-c98bae1625a8)
 
-## Notification for Draft Submission Team Members
+
+
+
+## Draft Invitation for Team Members
+**[Back to top](#top)**
+
+The submitter can invite other team members to collaborate on the form draft. To add members, the submitter should click on the team members icon located in the top right corner after saving the initial draft.
+
+Once the submitter selects a specific identity provider and adds members who will be working on the draft, CHEFS  will send an invitation email with the following content:
+
+![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/09eed051-ca12-42c8-81eb-561db12c2ace)
