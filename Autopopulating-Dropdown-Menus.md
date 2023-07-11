@@ -9,7 +9,7 @@
 > [example__autopopulating_dropdown_menus_schema.json](examples/example__autopopulating_dropdown_menus_schema.json)  
 > When you are ready to implement it into your existing form you can follow these instructions to recreate it.
 
-Autopopulates the values of select list drop-downs with some advanced settings. For instance, the list of ministry names, or the list of ministry sectors.  
+(Experimental Feature) Autopopulates the values of select list drop-downs with some advanced settings. For instance, the list of ministry names, or the list of ministry sectors.  
 Demonstrates how to implement the cascading dropdown menu effect, where the selected value of one dropdown populates the values of another select list.
 ***
 
