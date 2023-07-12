@@ -1,7 +1,7 @@
 [Home](.) > [CHEFS Capabilities](CHEFS-Capabilities) > **Form Multilanguage** 
 ***
 
-## Internalization  
+## Internationalization  
 > can be referred to as the design and development of the content, of a product, application, or document, so that it can be localized for target audiences that vary in culture, region, or language. It can also be referred to as the process of designing software to support multiple languages, cultures, and regions.  
 >
 > It involves considering various aspects of software development, such as user interface, data storage, and communication protocols, to ensure they are compatible with different languages and cultural norms. The benefits or importance of internalization is that  
