@@ -242,8 +242,35 @@ i18.addResources("vi", "translation", {
   "First Name": "Tên"
 });
 
+```
+How to Translate in HTML Element Component
 
+Steps: 
+   1. Drag the component called "Hidden" onto your Form (this is found on the "Advanced Data" section)
+   2. In the logic tab of the component, click on the "Add Logic" button  
+   3. For the Logic Name field let's type "translations"
+   4. For the Trigger type, select "javascript"  
+   4. copy and paste the code below into the Text Area of the javascript
 
 ```
+const { root} = instance;
+const i18 = root.i18next;
+i18.addResources("en", "translation", {"textWithTags":"This is test <p>This is test <a href=\"https://www.w3schools.com\">Visit W3Schools.com!</a></p>"
+}, true, true);
+i18.addResources("fr", "translation", {"textWithTags":"Ceci est le test <p>Ceci est le test <a href=\"https://www.w3schools.com\">Visitez W3Schools.com !</a></p>"
+}, true, true);
+root.triggerRedraw();
+```
+In the HTML Element Component content section, paste the sample code below.
 
+```
+<div> {{instance.t('textWithTags')}} </div>
+```
+See images below:
+
+![Screenshot 2023-07-12 102911](https://github.com/bcgov/common-hosted-form-service/assets/14250649/a6c278e7-625c-4b2a-a1df-f43c76d2f418)
+
+![Screenshot 2023-07-12 103410](https://github.com/bcgov/common-hosted-form-service/assets/14250649/5d1c152a-6c80-4df1-b5db-ad8ebea20a43)
+![Screenshot 2023-07-12 103432](https://github.com/bcgov/common-hosted-form-service/assets/14250649/67e9d076-a1ee-4c1b-bb4d-ad069ef69e01)
+![Screenshot 2023-07-12 103451](https://github.com/bcgov/common-hosted-form-service/assets/14250649/d79f4273-a32d-4067-b2b4-1ec685212426)
 
