@@ -156,8 +156,9 @@ If done correctly, selecting a value for Sector will autopopulate the values of 
 > we have specified ```item.name``` but if we had entered ```item.acronym``` then
 
 ### Troubleshooting  
-> I've followed the instructions but the second dropdown select component is still showing "No choices to choose from".  
-On the first Select components (either Ministry or Sector in this example) check that you have not entered anything in the field "Value Property" on the Data tab. Value Property should be blank. Entering a value there removes the other data elements of the JSON that the second dropdown are pulling from.  
+> I've followed the instructions but the second dropdown select component is still showing "No choices to choose from".   
+
+On the first Select components (either Ministry or Sector in this example) check that you have not entered anything in the field "Value Property" on the Data tab. **Value Property should be blank**. Entering a value there removes the other data elements of the JSON that the second dropdown are pulling from.  
 
 ### Conditional logic
 Show and hide form fields with [conditional logic](Conditional-forms-fields).
