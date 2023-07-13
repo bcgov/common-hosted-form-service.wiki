@@ -155,6 +155,10 @@ If done correctly, selecting a value for Sector will autopopulate the values of 
 > In the **Item Template** settings field we specific which attribute of the list of "items" we want to show up in the select list  
 > we have specified ```item.name``` but if we had entered ```item.acronym``` then
 
+### Troubleshooting  
+> I've followed the instructions but the second dropdown select component is still showing "No choices to choose from".  
+On the first Select components (either Ministry or Sector in this example) check that you have not entered anything in the field "Value Property" on the Data tab. Value Property should be blank. Entering a value there removes the other data elements of the JSON that the second dropdown are pulling from.  
+
 ### Conditional logic
 Show and hide form fields with [conditional logic](Conditional-forms-fields).
 In the provided example for this page we used a Simple Conditional for the "Secondary Sector" field which hides itself when "Primary Sector" has an empty value.  To express an empty value or a field that has nothing entered, just leave the "Has the value:" field blank.
