@@ -1,3 +1,6 @@
+[Home](.) > [CHEFS Capabilities](CHEFS-Capabilities) > **MS Teams Channel Integration** 
+***  
+
 > This page describe how to add to an MS Teams Channel a form  built with https://Submit.digital.gov.bc.ca
 
 1. integration is done by first goes the forms app and create your form. once created click publish. 
