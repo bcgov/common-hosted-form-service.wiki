@@ -2,3 +2,4 @@
 ***
 
   * [Power BI Integration](Power-BI-Integration) 
+  * [MS Teams Channel Integration](MS-Teams-Channel-Integration)
