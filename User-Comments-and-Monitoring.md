@@ -1,0 +1,29 @@
+[Home](.) > [About CHEFS](About-CHEFS) > **User Comments and Monitoring**
+***
+
+The CHEFS team monitors comments from a variety of sources, where "comments" includes:
+- _feature requests_: to influence the future of CHEFS
+- _bug reports_: to ensure that problems are promptly handled
+- _performance monitoring_: to check that CHEFS is running optimally
+- _security vulnerabilities_: to keep forms and submissions secure
+- _code analysis_: so that the CHEFS code follows best practices
+- and more!
+
+|Channel|Purpose|Source|Monitor #1|Monitor #2|Monitor #3|
+|---|---|---|---|---|---|
+|[submit.digital@gov.bc.ca](mailto:submit.digital@gov.bc.ca)|General comments|Users||||
+|[Microsoft Teams](https://teams.microsoft.com/l/channel/19%3a34b9d4b4deb54eebaa9be8bc1ccf02f7%40thread.tacv2/CHEFS%2520(Exchange%2520Lab%2520Team)?groupId=bef8086f-20c7-43a4-bd07-29ce764e818c&tenantId=6fdb5200-3d0d-4a8a-b036-d3685e359adc)|General comments|Users|[Walter Moar](https://teams.microsoft.com/l/chat/0/0?users=walter.moar@gov.bc.ca)|||
+|[#common-components](https://chat.developer.gov.bc.ca/channel/common-components) (rocket.chat)|General comments|Users|[Walter Moar](https://teams.microsoft.com/l/chat/0/0?users=walter.moar@gov.bc.ca)|||
+|[Stack Overflow](https://stackoverflow.developer.gov.bc.ca/)|General comments|Users||||
+|[Feedback](https://chefs-fider.apps.silver.devops.gov.bc.ca/) (Fider)|Feature requests|Users||||
+|[GitHub Issues](https://github.com/bcgov/common-hosted-form-service/issues)|Bug reports|Users|[Walter Moar](https://teams.microsoft.com/l/chat/0/0?users=walter.moar@gov.bc.ca)|||
+|Sysdig|Application resources|Automated||||
+|#chefs-sysdig (rocket.chat)|Sysdig alerts|Automated|[Walter Moar](https://teams.microsoft.com/l/chat/0/0?users=walter.moar@gov.bc.ca)|||
+|Kibana|Application logs|Automated||||
+|GitHub Dependabot|Dependency vulnerabilities|Automated|[Walter Moar](https://teams.microsoft.com/l/chat/0/0?users=walter.moar@gov.bc.ca)|||
+|OWASP Zap Scan|Web vulnerabilities|Automated||||
+|Code Climate|Code quality|Automated||||
+|Red Hat Advanced Cluster Security (ACS)|Image vulnerabilities|Automated|[Walter Moar](https://teams.microsoft.com/l/chat/0/0?users=walter.moar@gov.bc.ca)|||
+<!--|CodeQL|Unknown!!! TBD!|Automated||||-->
+
+The CHEFS team members who monitor the channels have a goal of responding as quickly as possible, and hopefully within the same day.
