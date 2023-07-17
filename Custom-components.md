@@ -7,6 +7,7 @@
 - [Advanced Progress Bar (experimental)](Advanced-Progress-Bar)  
 
 ## Form Logic and Automation
+- [Address with Latitude and Longitude](Address-with-Lat-Long): Address search and autocomplete with autopopulated lat and long 
 - [Calculated values (experimental)](Calculated-values)  
 - [Conditional Show and Hide](Conditional-forms-fields)  
 - [Autopopulating Select field Dropdown Menus (experimental)](Autopopulating-Dropdown-Menus)
