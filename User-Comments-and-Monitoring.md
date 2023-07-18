@@ -18,6 +18,7 @@ Everything reported by users or by automated systems will be used in our sprint 
 |[#common-components](https://chat.developer.gov.bc.ca/channel/common-components)|General comments|Users|[Walter Moar](https://teams.microsoft.com/l/chat/0/0?users=walter.moar@gov.bc.ca)|||
 |[Stack Overflow](https://stackoverflow.developer.gov.bc.ca/)|General comments|Users|[Ayobami Idowu](https://teams.microsoft.com/l/chat/0/0?users=ayobamii.idowu@gov.bc.ca)|||
 |[Feedback](https://chefs-fider.apps.silver.devops.gov.bc.ca/)|Feature requests|Users| [Ayobami Idowu](https://teams.microsoft.com/l/chat/0/0?users=ayobamii.idowu@gov.bc.ca)|||
+|[Partner Issues](https://bcdevex.atlassian.net/wiki/spaces/CCP/pages/1180172299/Bugs+Defect+Tracker)|Bug reports|Users||||
 |[GitHub Issues](https://github.com/bcgov/common-hosted-form-service/issues)|Bug reports|Users|[Walter Moar](https://teams.microsoft.com/l/chat/0/0?users=walter.moar@gov.bc.ca)|||
 |Sysdig|Application resources|Automated||||
 |#chefs-sysdig|Sysdig alerts|Automated|[Walter Moar](https://teams.microsoft.com/l/chat/0/0?users=walter.moar@gov.bc.ca)|||
