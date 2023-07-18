@@ -22,7 +22,7 @@ Everything reported by users or by automated systems will be used in our sprint 
 |[GitHub Issues](https://github.com/bcgov/common-hosted-form-service/issues)|Bug reports|Users|[Walter Moar](https://teams.microsoft.com/l/chat/0/0?users=walter.moar@gov.bc.ca)|||
 |Sysdig|Application resources|Automated||||
 |#chefs-sysdig|Sysdig alerts|Automated|[Walter Moar](https://teams.microsoft.com/l/chat/0/0?users=walter.moar@gov.bc.ca)|||
-|Kibana|Application logs|Automated||||
+|Kibana|Application logs|Automated|[Walter Moar](https://teams.microsoft.com/l/chat/0/0?users=walter.moar@gov.bc.ca)|||
 |GitHub Dependabot|Dependency vulnerabilities|Automated|[Walter Moar](https://teams.microsoft.com/l/chat/0/0?users=walter.moar@gov.bc.ca)|||
 |OWASP Zap Scan|Web vulnerabilities|Automated||||
 |Code Climate|Code quality|Automated||||
