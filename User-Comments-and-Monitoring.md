@@ -9,6 +9,8 @@ The CHEFS team monitors comments from a variety of sources, where "comments" inc
 - _code analysis_: so that the CHEFS code follows best practices
 - and more!
 
+Everything reported by users or by automated systems will be used in our sprint planning to improve and expand CHEFS.
+
 |Channel|Purpose|Source|Monitor #1|Monitor #2|Monitor #3|
 |---|---|---|---|---|---|
 |[submit.digital@gov.bc.ca](mailto:submit.digital@gov.bc.ca)|General comments|Users|[Matthew Hall](https://teams.microsoft.com/l/chat/0/0?users=matthew.hall@gov.bc.ca)|||
