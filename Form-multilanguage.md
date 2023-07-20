@@ -10,25 +10,29 @@
    3. it improves localization, and  
    4. it expands reach.
 
-The list of languages currently supported by CHEFS is below:
-   - Arabic : keyword: 'ar'
-   - German : keyword: 'de'
-   - English : keyword: 'en' 
-   - Español (Spanish) : keyword: 'es'
-   - فارسی (Farsi) : keyword: 'fa' 
-   - Français (French) : keyword: 'fr'
-   - हिंदी (Hindi) : keyword: 'hi'
-   - Italian : keyword: 'it'
-   - 日本語 (Japanese) : keyword: 'ja'
-   - 한국어 (Korean) : keyword: 'ko'
-   - ਪੰਜਾਬੀ (Punjabi) : keyword: 'pa'
-   - Portuguese: keyword: 'pt'
-   - Русский (Russian) : keyword: 'ru'
-   - Tagalog (Filipino) : keyword: 'tl'
-   - Українська (Ukrainian) : keyword: 'uk' 
-   - Tiếng Việt (Vietnamese) : keyword: 'vi'  
-   - 简体中文 (Simplified Chinese) : keyword: 'zh'
-   - 繁體中文 (Traditional Chinese) : keyword: 'zhTW'
+<details>
+<summary> Supported language translations</summary>  
+
+   - Arabic : keyword: 'ar'  
+   - German : keyword: 'de'  
+   - English : keyword: 'en'  
+   - Español (Spanish) : keyword: 'es'  
+   - فارسی (Farsi) : keyword: 'fa'  
+   - Français (French) : keyword: 'fr'  
+   - हिंदी (Hindi) : keyword: 'hi'  
+   - Italian : keyword: 'it'  
+   - 日本語 (Japanese) : keyword: 'ja'  
+   - 한국어 (Korean) : keyword: 'ko'  
+   - ਪੰਜਾਬੀ (Punjabi) : keyword: 'pa'  
+   - Portuguese: keyword: 'pt'  
+   - Русский (Russian) : keyword: 'ru'  
+   - Tagalog (Filipino) : keyword: 'tl'  
+   - Українська (Ukrainian) : keyword: 'uk'  
+   - Tiếng Việt (Vietnamese) : keyword: 'vi'   
+   - 简体中文 (Simplified Chinese) : keyword: 'zh'  
+   - 繁體中文 (Traditional Chinese) : keyword: 'zhTW'  
+
+</details>
 
 The example below shows the CHEFS homepage in the English language, and after the language switch to the French language, it shows looks like in the French Language.
 
@@ -55,7 +59,10 @@ Steps:
 6. Change "fr" to the [shortcode](https://support.microsoft.com/en-us/topic/country-region-and-language-codes-add36afe-804a-44f1-ae68-cfb9c9b72f8b) of the languages you want in your translation  
 7. put in the comma separated list of translations ("English phrase" : "translated phrase",)  
 
-If you had lots of phrases to translate you can format your translation file like this
+If you had lots of phrases to translate you can created a formatted translation file:  
+<details>
+<summary> show code </summary>  
+
 ``` 
    const { root} = instance;
    const i18 = root.i18next;
@@ -67,11 +74,14 @@ If you had lots of phrases to translate you can format your translation file lik
    });
    // end repeat section for each language
 ```  
+</details>
 
+If you want the sample code for the top 14 languages in BC you copy the following code to get you started:   
 
-If you want the sample code for the top 14 languages in BC you copy the following code to get you started:  
-```
-
+<details>  
+<summary>Show code</summary>  
+ 
+```json
 const { root } = instance;
 const i18 = root.i18next;
 
@@ -242,7 +252,9 @@ i18.addResources("vi", "translation", {
   "First Name": "Tên"
 });
 
-```
+```  
+</details>
+
 How to Translate in HTML Element Component
 
 Steps: 
