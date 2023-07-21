@@ -1,1 +1,1 @@
-[Terms of Use]() | [Privacy]() | [Security]() | [Service Agreement]()
+[Terms of Use](terms-of-use) | [Privacy](privacy) | [Security](security) | [Service Agreement](service-agreement)
