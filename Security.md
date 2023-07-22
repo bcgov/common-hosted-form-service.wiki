@@ -1,3 +1,5 @@
+[Terms of Use](terms-of-use) | [Privacy](privacy) | Security | [Service Agreement](service-agreement)
+
 ## Security Controls
 * Confidentiality: Preventing unauthorized access to information.
 * Integrity: Preventing changes to or removal of information.
