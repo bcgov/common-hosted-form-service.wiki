@@ -1,4 +1,4 @@
-*terms of use are in draft*
+Terms of Use | [Privacy](privacy) | [Security](security) | [Service Agreement](service-agreement)
 
 ## Your responsibilities   
 
