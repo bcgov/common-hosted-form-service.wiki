@@ -287,8 +287,27 @@ See images below:
 ![Screenshot 2023-07-12 103451](https://github.com/bcgov/common-hosted-form-service/assets/14250649/d79f4273-a32d-4067-b2b4-1ec685212426)
 
 
-Languages Translation Model
-   | Language      | Model          | Real Human being |
-   |---------------|----------------|------------------|
-   | Arabic (ar)   | google & DeepL |  No              |
+Languages Translation Model:
+
+   | Language                   | Model          | Real Human being |
+   |----------------------------|----------------|------------------|
+   | Arabic (ar)                | Google & DeepL |  No              |
+   | English (en)               | Google & DeepL |  No              |
+   | Spanish (es)               | Google & DeepL |  No              |
+   | Farsi (fa)                 | Google & DeepL |  No              |
+   | German (de)                | Google & DeepL |  No              |
+   | French (fr)                | Google & DeepL |  No              |
+   | Hindi (hi)                 | Google & DeepL |  No              |
+   | Italian (it)               | Google & DeepL |  No              |
+   | Japanese (ja)              | Google & DeepL |  No              |
+   | Korean (ko)                | Google & DeepL |  No              |
+   | Punjabi (pa)               | Google & DeepL |  No              |
+   | Portuguese (pt)            | Google & DeepL |  No              |
+   | Russian (ru)               | Google & DeepL |  No              |
+   | Filipino (tl)              | Google & DeepL |  No              |
+   | Ukrainian (uk)             | Google & DeepL |  No              |
+   | Vietnamese (vi)            | Google & DeepL |  No              |
+   | Simplified Chinese (zh)    | Google & DeepL |  No              |
+   | Traditional Chinese (zhTW) | Google & DeepL |  No              |
+ 
 
