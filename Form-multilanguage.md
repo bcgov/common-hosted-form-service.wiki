@@ -289,7 +289,7 @@ See images below:
 
 Languages Translation Model:
 
-   | Language                   | Model          | Real Human being |
+   |Language                    |Model           |Real Human being  |
    |----------------------------|----------------|------------------|
    | Arabic (ar)                | Google & DeepL |  No              |
    | English (en)               | Google & DeepL |  No              |
