@@ -289,5 +289,6 @@ See images below:
 
 Languages Translation Model
    | Language      | Model          | Real Human being |
+   |---------------|----------------|------------------|
    | Arabic (ar)   | google & DeepL |  No              |
 
