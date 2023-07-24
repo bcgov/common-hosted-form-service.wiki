@@ -286,3 +286,8 @@ See images below:
 ![Screenshot 2023-07-12 103432](https://github.com/bcgov/common-hosted-form-service/assets/14250649/67e9d076-a1ee-4c1b-bb4d-ad069ef69e01)
 ![Screenshot 2023-07-12 103451](https://github.com/bcgov/common-hosted-form-service/assets/14250649/d79f4273-a32d-4067-b2b4-1ec685212426)
 
+
+Languages Translation Model
+   | Language      | Model          | Real Human being |
+   | Arabic (ar)   | google & DeepL |  No              |
+
