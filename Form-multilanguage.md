@@ -260,7 +260,7 @@ i18.addResources("vi", "translation", {
 ```  
 </details>
 
-How to Translate in HTML Element Component
+### How to Translate in HTML Element Component
 
 Steps: 
    1. Drag the component called "Hidden" onto your Form (this is found on the "Advanced Data" section)
@@ -269,6 +269,9 @@ Steps:
    4. For the Trigger type, select "javascript"  
    5. copy and paste the code below into the Text Area of the javascript
    6. in the code the variables "textWithTags1" and "textWithTags2" are used. you can change those to be more descriptive of your content.
+
+<details>
+<summary>Show code</summary>  
 
 ```
 const { root} = instance;
@@ -287,13 +290,19 @@ i18.addResources("fr", "translation", {
 // end repeat this section for each language
 
 root.triggerRedraw();
-```
-     7. In the HTML Element Component content section, copy and paste the sample code below.
+```  
+</details>
 
+     7. In the HTML Element Component content section, copy and paste the sample code below.  
+
+<details>  
+<summary>Show code</summary>
 ```
 <div> {{instance.t('textWithTags1')}} </div> 
 <div> {{instance.t('textWithTags2')}} </div> 
-```
+```  
+</details>
+
 <details>
 <summary>Example Screenshots</summary>
 
@@ -302,7 +311,8 @@ root.triggerRedraw();
 ![image of the published form in French](https://github.com/bcgov/common-hosted-form-service/assets/14250649/d79f4273-a32d-4067-b2b4-1ec685212426)
 </details>
 
-## Languages Translation Model:
+## Languages Translation Model
+The languages translated were those with higher populations in BC. For the CHEFS admin console as a minimum viable product we used some automated translation tools for a first cut, and are now having native speakers do a review of each for us. The following tables shows our progress having native speakers review.
 
    | Language                   | Model          | Proofread by native speaker  |
    |----------------------------|----------------|------------------|
