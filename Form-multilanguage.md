@@ -34,32 +34,37 @@
 
 </details>
 
-The example below shows the CHEFS homepage in the English language, and after the language switch to the French language, it shows looks like in the French Language.
+<details>   
+<summary>Example</summary>   
+The example below shows the CHEFS homepage in the English language, and after the language switch to the French language, it shows looks like in the French Language.  
 
-**After the switching to the French language**
-![Screenshot 2023-05-26 143204](https://github.com/bcgov/common-hosted-form-service/assets/14250649/a0f26b6c-ff16-4e93-be81-bcd8c5e9bdb4)
+![An example of text translated to French](https://github.com/bcgov/common-hosted-form-service/assets/14250649/a0f26b6c-ff16-4e93-be81-bcd8c5e9bdb4)  
 
-****Attention Form Designers:****
+</details>  
 
-Designing multi-language forms is a different process from translation in CHEFS and Form.io. Please follow the steps below on how to design one
+### How to add translations to your form   
 
-Steps: 
+The following steps will give the basic structure for doing translation of the content that will be in your form. The effort to actually write the translations for each block of text is still up to you to do.  If you want to try it out, you can start with some simple sentences that don't have a complex grammatical structure, and are free of acronyms and words that might only make sense within the context of your organization or specialized body of knowledge.
+
+This example will allow you to switch the translation for the words "First Name" and "Last Name" between French and English:  
+
    1. Drag the component called "Hidden" onto your Form (this is found on the "Advanced Data" section)
    2. In the logic tab of the component, click on the "Add Logic" button  
    3. For the Logic Name field let's type "translations"
    4. For the Trigger type, select "javascript"  
-   4. copy and paste the code below into the Text Area of the javascript   
+   5. copy and paste the code below into the Text Area of the javascript   
+
 ```
    const { root} = instance;
    const i18 = root.i18next;
    i18.addResources("en", "translation", {"Last Name": "Last Name", "First Name": "First Name" });
    i18.addResources("fr", "translation", {"Last Name": "Nom de famille", "First Name": "Prénom" });
-```
-5. Add more language(s) by copying and pasting a new line to the end of the file,   
-6. Change "fr" to the [shortcode](https://support.microsoft.com/en-us/topic/country-region-and-language-codes-add36afe-804a-44f1-ae68-cfb9c9b72f8b) of the languages you want in your translation  
-7. put in the comma separated list of translations ("English phrase" : "translated phrase",)  
+```  
+   6. Add more language(s) by copying and pasting a new line to the end of the file,   
+   7. Change "fr" to the [shortcode](https://support.microsoft.com/en-us/topic/country-region-and-language-codes-add36afe-804a-44f1-ae68-cfb9c9b72f8b) of the languages you want in your translation   
+   8. put in the comma separated list of translations ("English phrase" : "translated phrase",)   
 
-If you had lots of phrases to translate you can created a formatted translation file:  
+If you had lots of phrases to translate you can use this alternate formatting:  
 <details>
 <summary> show code </summary>  
 
@@ -262,21 +267,30 @@ Steps:
    2. In the logic tab of the component, click on the "Add Logic" button  
    3. For the Logic Name field let's type "translations"
    4. For the Trigger type, select "javascript"  
-   4. copy and paste the code below into the Text Area of the javascript
+   5. copy and paste the code below into the Text Area of the javascript
 
 ```
 const { root} = instance;
 const i18 = root.i18next;
-i18.addResources("en", "translation", {"textWithTags":"This is test <p>This is test <a href=\"https://www.w3schools.com\">Visit W3Schools.com!</a></p>"
+i18.addResources("en", "translation", { 
+     "textWithTags1":"First block of text in html element <p>learn about html formatting: <a href=\"https://www.w3schools.com\">Visit W3Schools.com!</a></p>",  
+     "textWithTags2":"Second block of text <p>This is a test <a href=\"[https://docs.github.com/en/get-started\](https://docs.github.com/en/get-started/)">Quickstart for writing on github</a></p>"      
+     // add more text blocks to translate here
+}, true, true);  
+// repeat this section for each language to translate to
+i18.addResources("fr", "translation", { 
+     "textWithTags1":"Premier bloc de texte dans un élément HTML. <p>Apprenez le formatage HTML. <a href=\"https://www.w3schools.com\">Visitez W3Schools.com !</a></p>",  
+     "textWithTags2":"deuxième bloc de texte. <p>Ceci est un test. <a href=\"[https://docs.github.com/en/get-started\](https://docs.github.com/en/get-started/)">Guide de démarrage rapide pour écrire sur GitHub</a></p>"  
+     // add more french translated blocks of text here. remember to add a comma after the last one.
 }, true, true);
-i18.addResources("fr", "translation", {"textWithTags":"Ceci est le test <p>Ceci est le test <a href=\"https://www.w3schools.com\">Visitez W3Schools.com !</a></p>"
-}, true, true);
+// end repeat this section for each language
+
 root.triggerRedraw();
 ```
 In the HTML Element Component content section, paste the sample code below.
 
 ```
-<div> {{instance.t('textWithTags')}} </div>
+<div> {{instance.t('textWithTags1')}} </div>
 ```
 See images below:
 
