@@ -268,11 +268,12 @@ Steps:
    3. For the Logic Name field let's type "translations"
    4. For the Trigger type, select "javascript"  
    5. copy and paste the code below into the Text Area of the javascript
+   6. in the code the variables "textWithTags1" and "textWithTags2" are used. you can change those to be more descriptive of your content.
 
 ```
 const { root} = instance;
 const i18 = root.i18next;
-i18.addResources("en", "translation", { 
+i18.addResources("en", "translation", {  
      "textWithTags1":"First block of text in html element <p>learn about html formatting: <a href=\"https://www.w3schools.com\">Visit W3Schools.com!</a></p>",  
      "textWithTags2":"Second block of text <p>This is a test <a href=\"[https://docs.github.com/en/get-started\](https://docs.github.com/en/get-started/)">Quickstart for writing on github</a></p>"      
      // add more text blocks to translate here
@@ -287,30 +288,30 @@ i18.addResources("fr", "translation", {
 
 root.triggerRedraw();
 ```
-In the HTML Element Component content section, paste the sample code below.
+     7. In the HTML Element Component content section, copy and paste the sample code below.
 
 ```
-<div> {{instance.t('textWithTags1')}} </div>
+<div> {{instance.t('textWithTags1')}} </div> 
+<div> {{instance.t('textWithTags2')}} </div> 
 ```
-See images below:
+<details>
+<summary>Example Screenshots</summary>
 
-![Screenshot 2023-07-12 102911](https://github.com/bcgov/common-hosted-form-service/assets/14250649/a6c278e7-625c-4b2a-a1df-f43c76d2f418)
+![image of the form in design view](https://github.com/bcgov/common-hosted-form-service/assets/14250649/5d1c152a-6c80-4df1-b5db-ad8ebea20a43)
+![image of the published form in English](https://github.com/bcgov/common-hosted-form-service/assets/14250649/67e9d076-a1ee-4c1b-bb4d-ad069ef69e01)
+![image of the published form in French](https://github.com/bcgov/common-hosted-form-service/assets/14250649/d79f4273-a32d-4067-b2b4-1ec685212426)
+</details>
 
-![Screenshot 2023-07-12 103410](https://github.com/bcgov/common-hosted-form-service/assets/14250649/5d1c152a-6c80-4df1-b5db-ad8ebea20a43)
-![Screenshot 2023-07-12 103432](https://github.com/bcgov/common-hosted-form-service/assets/14250649/67e9d076-a1ee-4c1b-bb4d-ad069ef69e01)
-![Screenshot 2023-07-12 103451](https://github.com/bcgov/common-hosted-form-service/assets/14250649/d79f4273-a32d-4067-b2b4-1ec685212426)
+## Languages Translation Model:
 
-
-Languages Translation Model:
-
-   |Language                    |Model           |Real Human being  |
+   | Language                   | Model          | Proofread by native speaker  |
    |----------------------------|----------------|------------------|
    | Arabic (ar)                | Google & DeepL |  No              |
    | English (en)               | Google & DeepL |  No              |
    | Spanish (es)               | Google & DeepL |  No              |
-   | Farsi (fa)                 | Google & DeepL |  No              |
+   | Farsi (fa)                 | Google & DeepL |  Yes             |
    | German (de)                | Google & DeepL |  No              |
-   | French (fr)                | Google & DeepL |  No              |
+   | French (fr)                | Google & DeepL |  Yes             |
    | Hindi (hi)                 | Google & DeepL |  No              |
    | Italian (it)               | Google & DeepL |  No              |
    | Japanese (ja)              | Google & DeepL |  No              |
