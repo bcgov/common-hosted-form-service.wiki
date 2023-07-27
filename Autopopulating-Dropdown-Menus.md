@@ -32,6 +32,7 @@ This example uses JSON data from a BCGov github repo called [Ministry Org Names]
 | Lazy Load Data      | your choice    | checked                    |  
 | Data Path           || ```items[0].organizations[5].ministries``` |   
 | Storage Type        | your choice    |  ```Autotype```            |   
+| Value Property      |can be ```name``` or ```acronym```|```name```|   
 | Item Template       || ```<span>{{ item.name }}</span>```         |   
 | Enable Static Search| your choice    | checked                    |   
 
@@ -51,9 +52,10 @@ This example uses JSON data from a BCGov github repo called [Ministry Org Names]
 | ------------------- | -------------- | ------------------------ |  
 | Data Source Type    |                | URL                      |  
 | Data Source URL     || ```https://raw.githubusercontent.com/bcgov/ministry-org-names/main/organization-groups.json``` |   
-| Lazy Load Data      | your choice    | checked                  |  
+| Lazy Load Data      | your choice    | unchecked                |  
 | Data Path           |                | ```items[1].sectors```   |   
-| Storage Type        | your choice    |  ```Autotype```          |   
+| Storage Type        | your choice    | ```Autotype```           |   
+| Value Property      |                | ```sectorname```         |   
 | Item Template       || ```<span>{{ item.sectorname }}</span>``` |   
 | Enable Static Search| your choice    | checked                  |   
 
@@ -71,15 +73,18 @@ This example uses JSON data from a BCGov github repo called [Ministry Org Names]
 | Calculated Value > JavaScript || ```value = data.ministry.sectors[0].sectorname;``` |   
 
 For all other values use the defaults.  
-If done correctly, selecting a value for Sector will autopopulate the values of this select list drop-down.  
+If done correctly, selecting a value for Sector will auto populate the values of this select list drop-down.  
 **NOTE** THIS FEATURE MUST BE TESTED BY SAVING THE FORM AND LAUNCHING A PREVIEW  
 
-> **TLDR** (explaining the Javascript code)
-> Ministry is the property value from the API tab of the field being referenced. 
-> data.ministry contains a JSON object with the following
-> - ministry name  
-> - ministry acronym  
-> - a list of sectors that the ministry is part of for example:    
+<details> 
+<summary> **TLDR** explanation of the Javascript code</summary>
+Ministry is the property value from the API tab of the field being referenced. 
+data.ministry contains a JSON object with the following  
+
+- ministry name  
+- ministry acronym  
+- a list of sectors that the ministry is part of for example:    
+
 ```json  
            {
               "name": "Finance",
@@ -94,23 +99,14 @@ If done correctly, selecting a value for Sector will autopopulate the values of 
               ]
             }
 ```  
+Items in the JSON data can referenced and assigned to the value of this field by one these three statements   
 
->
-> items in this list can referenced and assigned to the value of this field by one these three statements   
->  
+Ministry Name: ```value = data.ministry.name;```  
+Ministry Acronym: ```value = data.ministry.acronym;```  
+Sector Name: ```value = data.ministry.sectors[0].sectorname;```   
+</details>  
 
-```   
-// three options:  
-// value = data.ministry.name;
-// value = data.ministry.acronym;
-// value = data.ministry.sectors[0].sectorname; shows the first sector in the list  
-// value = data.ministry.sectors[1].sectorname; shows the second sector in the list  
-
-value = data.ministry.sectors[0].sectorname;  
-```   
-  
-
-## Option 4 - Autopopulate the values of a "Ministry" Select component based on the selected Sector name  
+## Option 4 - Auto populate the values of a "Ministry" Select component based on the selected Sector name  
 ### Uses the selected value (a JSON object) of Option 2 as the source for your "Text Field" component value   
 
 1. Drag on a new Text Field from the Advanced Fields section
@@ -121,19 +117,39 @@ value = data.ministry.sectors[0].sectorname;
 | Configuration Field            | Comments       | Value to Enter or Select   |     
 | ------------------------------ | -------------- | -------------------------- |  
 | Data Source Type               |                | Custom                     |  
-| Custom Values                  || ```values = data.sector.ministries;```     |     
-| Item Template                  || ```<span>{{ item.name }}</span>```         |   
+| Storage Type                   |                | Autotype                   |   
+| Item Template                  |clear this field|                            |   
 | Refresh Option On              |                | Sector                     |  
 | Clear Value On Refresh Options |                | checked                    |  
 | Enable Static Search           | your choice    | unchecked                  |   
+| Custom Values                  | javascript code| see below                  |  
+
+<details> 
+<summary> show Custom Values JavaScript code</summary>  
+
+```javascript
+if (data.sector !== "") {
+  values = Promise.resolve(
+    fetch('https://raw.githubusercontent.com/bcgov/ministry-org-names/main/organization-groups.json')
+      .then((response) => response.json())
+      .then((json) => {
+          const ministries = json.items[1].sectors.filter(sector => sector.sectorname === data.sector)[0].ministries;
+          return ministries.map(m => m.name);
+      })
+    );
+}
+```
+</details>
 
 For all other values use the defaults.  
 If done correctly, selecting a value for Sector will autopopulate the values of this select list drop-down.   
-**NOTE** THIS FEATURE MUST BE TESTED BY SAVING THE FORM AND LAUNCHING A PREVIEW    
 
-> **TLDR** Explanation of the **Custom Value** JavaScript and **Item Template**   
-> data.sector contains the value that was selected for the question named "sector".   
-> The value is actually a JSON Object that contain the sectorname as well as a list of ministries   
+<details>
+<summary>**TLDR** Explanation of the **Custom Values** JavaScript</summary>     
+```data.sector``` contains the value that was selected for the question named "sector".   
+The value contains a JSON Object that consisting of the sectorname as well as a list of ministries.  
+
+Example for the Natural Resource Sector:  
 
 ```json  
     {
@@ -151,14 +167,9 @@ If done correctly, selecting a value for Sector will autopopulate the values of 
         }
       ]
     }  
-```
-> In the **Item Template** settings field we specific which attribute of the list of "items" we want to show up in the select list  
-> we have specified ```item.name``` but if we had entered ```item.acronym``` then
-
-### Troubleshooting  
-> I've followed the instructions but the second dropdown select component is still showing "No choices to choose from".   
-
-On the first Select components (either Ministry or Sector in this example) check that you have not entered anything in the field "Value Property" on the Data tab. **Value Property should be blank**. Entering a value there removes the other data elements of the JSON that the second dropdown are pulling from.  
+```  
+The block of JavaScript fetches the full list of all sectors and ministries and uses the data.sector value to filter the list of values that it will display as the options in this Select component.   
+</details>
 
 ### Conditional logic
 Show and hide form fields with [conditional logic](Conditional-forms-fields).
