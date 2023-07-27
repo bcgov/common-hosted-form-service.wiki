@@ -124,8 +124,7 @@ Sector Name: ```value = data.ministry.sectors[0].sectorname;```
 | Enable Static Search           | your choice    | unchecked                  |   
 | Custom Values                  | javascript code| see below                  |  
 
-<details> 
-<summary> show Custom Values JavaScript code</summary>  
+Custom Values JavaScript code  
 
 ```javascript
 if (data.sector !== "") {
@@ -139,7 +138,6 @@ if (data.sector !== "") {
     );
 }
 ```
-</details>
 
 For all other values use the defaults.  
 If done correctly, selecting a value for Sector will autopopulate the values of this select list drop-down.   
