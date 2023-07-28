@@ -1,4 +1,4 @@
-Terms of Use | [Privacy](privacy) | [Security](security) | [Service Agreement](service-agreement)
+Terms of Use | [Privacy](privacy) | [Security](security) | [Service Agreement](service-agreement) | [Accessibility](Accessibility)
 
 ## Your responsibilities   
 
