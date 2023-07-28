@@ -1,4 +1,4 @@
-[Terms of Use](terms-of-use) | [Privacy](privacy) | [Security](security) | Service Agreement  
+[Terms of Use](terms-of-use) | [Privacy](privacy) | [Security](security) | Service Agreement | [Accessibility](Accessibility)  
 
 # CHEFS Service Agreement  (DRAFT)
   
