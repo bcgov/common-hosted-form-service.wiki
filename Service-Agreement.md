@@ -9,7 +9,15 @@ For your responsibilities read the CHEFS [Terms of Use](terms-of-use)
 * Software as a Service (SaaS) system operated by the Office of the Chief Information Officer (OCIO)  
 * Private Cloud-hosted system using Openshift Container Platform (OCP). OCP hosts on their services an instance of CHEFS at Submit.digital.gov.bc.ca     
 * Able to support the need for medium integrity, and medium availability services
-* Urgent and emergency use cases requiring higher levels of integrity or availability may be considered on a case by case basis, with best efforts  
+* Urgent and emergency use cases requiring higher levels of integrity or availability may be considered on a case by case basis, with best efforts 
+
+### Is CHEFS really free?  
+#### Licences or Fees  
+The teams that develop and support the CHEFS software are funded through the OCIO. The Licence for the software is free. There are no plans to ever switch to another funding model.  
+
+#### What does the CHEFS team not pay for?  
+* CHEF's clients using the product accept the cost of designing, testing, publishing, marketing, reviewing submissions, or exporting data for or from the individual forms that are built with CHEFS  
+* In some cases there are Ministry teams who are contributing code to the CHEFS product. The OCIO welcomes these contributions but these contributions are not compensated. If you want to contribute code to improve CHEFS, you will need to pay your own staff or contractors to developer those new features or fixes.  
 
 ### You’re a CHEFS client if you’re
 * An employee or contractor of the BC Government using **submit.digital.gov.bc.ca**  
