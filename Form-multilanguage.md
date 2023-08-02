@@ -340,5 +340,7 @@ The languages translated were those with higher populations in BC. For the CHEFS
    | Vietnamese (vi)            | Google & DeepL |  No              |
    | Simplified Chinese (zh)    | Google & DeepL |  No              |
    | Traditional Chinese (zhTW) | Google & DeepL |  No              |
+
+<summary> Demo </summary> 
  
 
