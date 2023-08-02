@@ -341,6 +341,8 @@ The languages translated were those with higher populations in BC. For the CHEFS
    | Simplified Chinese (zh)    | Google & DeepL |  No              |
    | Traditional Chinese (zhTW) | Google & DeepL |  No              |
 
+<details> 
 <summary> Demo </summary> 
+</details> 
  
 
