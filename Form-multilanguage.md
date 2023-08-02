@@ -343,7 +343,7 @@ The languages translated were those with higher populations in BC. For the CHEFS
 
 <details>
 <summary> Demo </summary>
-> Download this example file and [import](Multi_Language_RTL_Support) it into your design<br>
+> Download this example file and [import](Importing-and-exporting-form-designs) it into your design<br>
 > [example_multilangrtlsupport_schema.json](examples/example_multilangrtlsupport_schema.json)
 </details>
 
