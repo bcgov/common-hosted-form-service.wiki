@@ -269,6 +269,8 @@ Steps:
    4. For the Trigger type, select "javascript"  
    5. copy and paste the code below into the Text Area of the javascript
    6. in the code the variables "textWithTags1" and "textWithTags2" are used. you can change those to be more descriptive of your content.
+   7. Drag another "Hidden" component onto your form (this is found on the "Advanced Data" section), and in the label field (found on the Display tab) 
+      add this "PreventRedraw" Also, set the default value to false.
 
 <details>
 <summary>Show code</summary>  
@@ -280,16 +282,20 @@ i18.addResources("en", "translation", {
      "textWithTags1":"First block of text in html element <p>learn about html formatting: <a href=\"https://www.w3schools.com\">Visit W3Schools.com!</a></p>",  
      "textWithTags2":"Second block of text <p>This is a test <a href=\"[https://docs.github.com/en/get-started\](https://docs.github.com/en/get-started/)">Quickstart for writing on github</a></p>"      
      // add more text blocks to translate here
-}, true, true);  
+});  
 // repeat this section for each language to translate to
 i18.addResources("fr", "translation", { 
      "textWithTags1":"Premier bloc de texte dans un élément HTML. <p>Apprenez le formatage HTML. <a href=\"https://www.w3schools.com\">Visitez W3Schools.com !</a></p>",  
      "textWithTags2":"deuxième bloc de texte. <p>Ceci est un test. <a href=\"[https://docs.github.com/en/get-started\](https://docs.github.com/en/get-started/)">Guide de démarrage rapide pour écrire sur GitHub</a></p>"  
      // add more french translated blocks of text here. remember to add a comma after the last one.
-}, true, true);
+});
 // end repeat this section for each language
 
-root.triggerRedraw();
+if(data.preventRedraw==="false") {
+  let comp = root.getComponent('preventRedraw');
+  comp.setValue(true);
+  root.redraw();
+}
 ```  
 </details>
 
