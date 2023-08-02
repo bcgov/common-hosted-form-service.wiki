@@ -348,6 +348,6 @@ The languages translated were those with higher populations in BC. For the CHEFS
 </details>
 
 > Download this example file and [import](Importing-and-exporting-form-designs) it into your design<br>
-> [example__dynamic_select_lists_schema.json](examples/example__dynamic_select_lists_schema.json)
+> [example__dynamic_select_lists_schema.json](examples/example_multilangrtlsupport_schema.json)
 
 
