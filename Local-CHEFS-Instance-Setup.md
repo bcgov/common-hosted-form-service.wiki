@@ -11,6 +11,8 @@ This document will help developers looking to install CHEFS on their local machi
 # Prerequisites
 **[Back to top](#top)**
 
+Node v16. You can't go any higher than this as some of the dependencies rely on an older OpenSSL routine which is only available in Node v16.
+
 An IDIR account is required to access CHEFS. 
 
 Request an SSO Integration from the [Common Hosted Single Sign-on (CSS)](https://bcgov.github.io/sso-requests) page in order to obtain a resource and secret that will be used for authentication when building CHEFS. View the [detailed documentation](https://github.com/bcgov/common-hosted-form-service/wiki/Pathfinder-SSO-client) about requesting the Pathfinder SSO integration. 
