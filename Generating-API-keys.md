@@ -1,4 +1,4 @@
-[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Capabilities](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Capabilities) > [Data Management](https://github.com/bcgov/common-hosted-form-service/wiki/Data-Management) >  [**Generating API keys**](https://github.com/bcgov/common-hosted-form-service/wiki/Generating-API-keys)
+[Home](.) > [CHEFS Capabilities](CHEFS-Capabilities) > [Data Management](Data-Management) > **Generating API keys**
 ***
 
 
