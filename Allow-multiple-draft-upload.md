@@ -1,4 +1,4 @@
-[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Capabilities](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Capabilities) >[CHEFS functionalities](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-functionalities) > **Allow multiple draft upload**
+[Home](.) > [CHEFS Capabilities](CHEFS-Capabilities) > [CHEFS functionalities](CHEFS-functionalities) > **Allow multiple draft upload**
 ***
 
 
