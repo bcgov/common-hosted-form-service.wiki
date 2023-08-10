@@ -33,6 +33,7 @@ This component organizes different sets of fields into separate tabs. It works s
 
 ![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/1a284da7-e8e8-43cb-b8c1-ddb75f678720)
 
+It is also possible to control the current tab using "Previous" and "Next" [Navigation Buttons](Navigation-Buttons).
 
 ## Panel
 **[Back to top](#top)**
