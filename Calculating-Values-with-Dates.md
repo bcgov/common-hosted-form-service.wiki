@@ -10,6 +10,9 @@
 ***
 ## Number of days between two dates.  
 
+**IMPORTANT NOTE**: for the following example, if you have your fields inside of a layout component then you have to reference them using the following
+```row.startDateTime``` instead of ```data.startDateTime```  
+
 Here is the code you will need:
 
 ``` 
