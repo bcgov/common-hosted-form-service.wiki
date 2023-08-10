@@ -3,4 +3,4 @@
 
   * [Power BI Integration](Power-BI-Integration)  
   * [MS Teams Channel Integration](MS-Teams-Channel-Integration)  
-  * [Event Subscription](Event-Subscription)  
+  * [Event Subscription](Event-Subscription)  (Experimental - Coming Soon)
