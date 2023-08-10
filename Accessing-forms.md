@@ -1,4 +1,4 @@
-[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Capabilities](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Capabilities) > [Form Management](https://github.com/bcgov/common-hosted-form-service/wiki/Form-Management) >  [**Accessing forms**](https://github.com/bcgov/common-hosted-form-service/wiki/Accessing-forms)
+[Home](.) > [CHEFS Capabilities](CHEFS-Capabilities) > [Form Management](Form-Management) > **Accessing forms**
 ***
 
 On this page:
