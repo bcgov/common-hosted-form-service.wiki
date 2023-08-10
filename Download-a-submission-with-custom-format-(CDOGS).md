@@ -1,4 +1,4 @@
-[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Capabilities](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Capabilities) >[CHEFS functionalities](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-functionalities) > **Download a submission with custom format (CDOGS)**
+[Home](.) > [CHEFS Capabilities](CHEFS-Capabilities) > [CHEFS functionalities](CHEFS-functionalities) > **Download a submission with custom format (CDOGS)**
 ***
 
 * [Formatting a submission](#Formatting-a-submission)
