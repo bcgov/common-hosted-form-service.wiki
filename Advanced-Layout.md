@@ -81,6 +81,8 @@ This component groups different sets of fields together into separate tabs. Simi
 
 ![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/932d1ed0-11d0-4c23-af5f-3facec12ad11)
 
+It is also possible to control the current tab using "Previous" and "Next" [Navigation Buttons](Navigation-Buttons).
+
 
 ## Well
 **[Back to top](#top)**
