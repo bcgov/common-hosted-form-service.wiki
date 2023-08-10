@@ -1,4 +1,5 @@
-[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Capabilities](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Capabilities) > [Form Management](https://github.com/bcgov/common-hosted-form-service/wiki/Form-Management) >  [**Workflows and Statuses**](https://github.com/bcgov/common-hosted-form-service/wiki/Workflows-and-Statuses)
+[Home](.) > [CHEFS Capabilities](CHEFS-Capabilities) > [Form Management](Form-Management) > **Workflows and Statuses**
+
 ***
 
 Workflows and statuses allow you to communicate with your clients and administrative team to complete a CHEFS submissions.
