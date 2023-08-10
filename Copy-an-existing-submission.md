@@ -1,4 +1,4 @@
-[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Capabilities](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Capabilities) >[CHEFS functionalities](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-functionalities) > **Copy an existing submission**
+[Home](.) > [CHEFS Capabilities](CHEFS-Capabilities) > [CHEFS functionalities](CHEFS-functionalities) > **Copy an existing submission**
 ***
 
 
