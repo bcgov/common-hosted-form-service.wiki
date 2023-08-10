@@ -1,4 +1,4 @@
-[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Capabilities](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Capabilities) > [Data Management](https://github.com/bcgov/common-hosted-form-service/wiki/Data-Management) >  [**Privacy and data collection**](https://github.com/bcgov/common-hosted-form-service/wiki/Privacy-and-data-collection)
+[Home](.) > [CHEFS Capabilities](CHEFS-Capabilities) > [Data Management](Data-Management) > **Privacy and data collection**
 ***
 
 * [Privacy](#Privacy)
