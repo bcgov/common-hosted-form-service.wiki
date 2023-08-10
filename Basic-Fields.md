@@ -1,4 +1,4 @@
-[Home](https://github.com/bcgov/common-hosted-form-service/wiki)> [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components)  > [Form Builder Components](https://github.com/bcgov/common-hosted-form-service/wiki/Form-Builder-Components) > **[Basic Fields](https://github.com/bcgov/common-hosted-form-service/wiki/Basic-Fields)**
+[Home](.) > [CHEFS Components](CHEFS-Components)  > [Form Builder Components](Form-Builder-Components) > **[Basic Fields](Basic-Fields)**
 ***
 
 | ![image](https://user-images.githubusercontent.com/87393930/233499716-8587992d-9cd3-4e8f-b842-29827ef10a96.png) | The basic fields in the Form Builder are commonly used in traditional web forms. You'll likely be familiar with these components if you've used a Form Builder before.  |
@@ -6,17 +6,17 @@
 
 **Page content:**
 
-* [Text Field](#Text-Field)
-* [A Multi-Line Text](#A-Multi-Line-Text)
-* [Select List](#Select-List)
-* [Checkbox](#Checkbox)
-* [Checkbox Group](#Checkbox-Group)
-* [Radio Group](#Radio-Group)
-* [Number](#Number)
-* [Phone Number](#Phone-Number)
-* [Email](#Email)
-* [Date Time](#Date-Time)
-* [Day](#Day)
+* [Text Field](#text-field)
+* [Multi-Line Text](#multi-line-text)
+* [Select List](#select-list)
+* [Checkbox](#checkbox)
+* [Checkbox Group](#checkbox-group)
+* [Radio Group](#radio-group)
+* [Number](#number)
+* [Phone Number](#phone-number)
+* [Email](#email)
+* [Date Time](#date-time)
+* [Day](#day)
 
 ## Text Field
 **[Back to top](#top)**
@@ -25,7 +25,7 @@
 
 ![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/f9179d5e-1d21-43e7-940f-9bd03d1fccfe)
 
-## A Multi-Line Text 
+## Multi-Line Text 
 **[Back to top](#top)**
 
 A multi-line input field, also known as a Text Area, provides users with a larger space to input and edit text compared to a regular single-line Text Field. It allows users to enter multiple lines of text, making it suitable for longer messages, descriptions, or comments.
