@@ -1,5 +1,6 @@
-[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components) > [Custom Components](https://github.com/bcgov/common-hosted-form-service/wiki/Custom-components) > [**Tooltip**](https://github.com/bcgov/common-hosted-form-service/wiki/Tooltip)
+[Home](.) > [CHEFS Components](CHEFS-Components) > [Custom Components](Custom-components) > **Tooltip**
 ***
+
 ##  Examples
 > Try a working example<br>
 > [View example](https://submit.digital.gov.bc.ca/app/form/submit?f=3897ab9e-b9f2-43d5-ab95-3d1344c1516e)
