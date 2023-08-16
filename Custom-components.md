@@ -1,4 +1,4 @@
-[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components) > **Custom Components** 
+[Home](.) > [CHEFS Components](CHEFS-Components) > **Custom Components** 
 ***
 
 ## Navigation  
