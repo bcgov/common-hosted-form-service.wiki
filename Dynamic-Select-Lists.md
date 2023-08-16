@@ -1,4 +1,4 @@
-[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components) > [Custom Components](https://github.com/bcgov/common-hosted-form-service/wiki/Custom-components) > [**Dynamic Select Lists**](https://github.com/bcgov/common-hosted-form-service/wiki/Dynamic-Select-Lists)
+[Home](.) > [CHEFS Components](CHEFS-Components) > [Custom Components](Custom-components) > **Dynamic Select Lists**
 ***
 
 ## Examples
