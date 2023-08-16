@@ -1,4 +1,4 @@
-[Home](.) > [CHEFS Components](CHEFS-Components) > [Custom Components](Custom-components) > **Address-with-Latitude-Longitude**
+[Home](.) > [CHEFS Components](CHEFS-Components) > [Custom Components](Custom-components) > **Address with Lat Long**
 ***
 
 ## Examples
