@@ -1,4 +1,4 @@
-[Home](.) > [CHEFS Components](CHEFS-Components) > [Form Builder Components](Form-Builder-Components) > Basic Layout
+[Home](.) > [CHEFS Components](CHEFS-Components) > [Form Builder Components](Form-Builder-Components) > **Basic Layout**
 ***
 
 | ![image](https://user-images.githubusercontent.com/87393930/233499617-0d4680dc-de0e-4100-b18d-a34c0a411501.png) | The Basic Layout includes commonly used form components such as Text/Images, Columns, Tabs, and Panels. It serves as a solid foundation for designing visually appealing and well-structured forms. |
