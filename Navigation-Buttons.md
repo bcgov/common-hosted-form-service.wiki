@@ -1,4 +1,4 @@
-[Home](.) > [CHEFS Components](CHEFS-Components) > [Custom Components](Custom-components) > [**Navigation Buttons**](Navigation-Buttons)
+[Home](.) > [CHEFS Components](CHEFS-Components) > [Custom Components](Custom-components) > **Navigation Buttons**
 ***
 
 ## Examples
