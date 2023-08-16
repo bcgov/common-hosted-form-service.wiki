@@ -1,4 +1,4 @@
-[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components) > [Custom Components](https://github.com/bcgov/common-hosted-form-service/wiki/Custom-components) > [**Advanced Progress Bar**](https://github.com/bcgov/common-hosted-form-service/wiki/Advanced-Progress-Bar)
+[Home](.) > [CHEFS Components](CHEFS-Components) > [Custom Components](Custom-components) > **Advanced Progress Bar**
 ***
 
 ## Examples
