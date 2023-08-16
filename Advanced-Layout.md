@@ -1,4 +1,4 @@
-[Home](.) > [CHEFS Components](CHEFS-Components)  > [Form Builder Components](Form-Builder-Components) > **[Advanced Layout](Advanced-Layout)**
+[Home](.) > [CHEFS Components](CHEFS-Components) > [Form Builder Components](Form-Builder-Components) > **Advanced Layout**
 ***
 
 | ![image](https://user-images.githubusercontent.com/87393930/233499790-7a31eb33-e64e-4c25-86a4-28a179a192c0.png) | Layout components in form builders allow users to structure and organize the various elements of a form effectively. They serve distinct purposes in defining the layout and presentation of form fields. |
