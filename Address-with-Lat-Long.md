@@ -1,4 +1,4 @@
-[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components) > [Custom Components](https://github.com/bcgov/common-hosted-form-service/wiki/Custom-components) > [**Address-with-Latitude-Longitude**](https://github.com/bcgov/common-hosted-form-service/wiki/Address-with-Lat-Long)
+[Home](.) > [CHEFS Components](CHEFS-Components) > [Custom Components](Custom-components) > **Address-with-Latitude-Longitude**
 ***
 
 ## Examples
