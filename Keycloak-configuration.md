@@ -1,4 +1,4 @@
-[Home](.) >  [Developer](Developer) > [Contributors](Contributors)  > **Keycloak configuration**
+[Home](.) > [Developer](Developer) > [Contributors](Contributors) > **Keycloak configuration**
 ***
 
 In a fresh install of Keycloak, you’ll need to start by creating a realm. You will need to remember this name or use the name chefs.
@@ -15,7 +15,7 @@ Then you’ll need to create your clients by going to the clients tab, and click
 
 ![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/bc2f2a43-3345-4840-860d-ee5eca2424e8)
 
-you’ll be creating one called chefs which will be your back end and one called chefs-frontend which will be your front end.
+You’ll be creating one called chefs which will be your back end and one called chefs-frontend which will be your front end.
 
 ![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/cc66e74c-7f28-461a-b5e5-e6a12f1fe49d)
 
