@@ -1,4 +1,4 @@
-[Home](.) >  [Developer](Developer) > [Contributors](Contributors)  > **Local CHEFS Instance Setup**
+[Home](.) > [Developer](Developer) > [Contributors](Contributors) > **Local CHEFS Instance Setup**
 ***
 
 This document will help developers looking to install CHEFS on their local machines for testing and development. Following this documentation will set up an isolated sandbox CHEFS instance for investigation and research prior to preparing pull requests or code commits. 
@@ -26,7 +26,7 @@ Start by cloning the [CHEFS source code](https://github.com/bcgov/common-hosted-
 
 [build_package.zip](https://github.com/bcgov/common-hosted-form-service/files/11479953/build_package.zip)
 
-Unzip the file and move the `local.json` file such that the CHEFS directory structure follows `/common-hosted-form-service/app/config/local.json` .The `chefs_build` directory contains the directory structure and docker file for building CHEFS.
+Unzip the file and move the `local.json` file such that the CHEFS directory structure follows `/common-hosted-form-service/app/config/local.json`. The `chefs_build` directory contains the directory structure and docker file for building CHEFS.
 
 Open `realm-export.json`  located at `chefs_build/docker/imports/keycloak` and search for `XXXXXXXXXXXX`. This value must match the `clientSecret` value in `local.json` so that the CHEFS API can connect to your Keycloak instance. By default, these are set to be equal and don’t need to be altered.
 
