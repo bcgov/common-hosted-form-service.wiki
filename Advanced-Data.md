@@ -1,4 +1,4 @@
-[Home](.) > [CHEFS Components](CHEFS-Components) > [Form Builder Components](Form-Builder-Components) > **[Advanced Data](Advanced-Data)**
+[Home](.) > [CHEFS Components](CHEFS-Components) > [Form Builder Components](Form-Builder-Components) > **Advanced Data**
 ***
 
 | ![image](https://user-images.githubusercontent.com/87393930/233499960-de7d2c9b-a3ad-43c8-90f7-cee8e64a4094.png) | Advanced data components are fields that manipulate the way Data is presented, saved, and organized. |
