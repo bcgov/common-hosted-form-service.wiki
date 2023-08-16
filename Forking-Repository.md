@@ -1,4 +1,4 @@
-[Home](.) >  [Developer](Developer) > [Contributors](Contributors)  > **Forking Repository**
+[Home](.) > [Developer](Developer) > [Contributors](Contributors) > **Forking Repository**
 ***
 
 ## Forking Repository
@@ -19,7 +19,7 @@ Note: The options below are suggestions on how Forminator partners can fork CHEF
 
 ![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/ff4da4f3-aac5-40c5-8f84-5d37e8e25e2e)
 
-* Create a fork of Chef's repository into the Ministry's Github.[Git Branching and Pull Request Workflow](https://bcdevex.atlassian.net/wiki/spaces/CCP/pages/963117057) 
+* Create a fork of CHEFS repository into the Ministry's Github.[Git Branching and Pull Request Workflow](https://bcdevex.atlassian.net/wiki/spaces/CCP/pages/963117057) 
 
 * Clone forked repo.
 
@@ -39,7 +39,7 @@ git push
 
 * When ready, create PR to merge changes from the feature|bug branch to the master of the forked repo.
 
-* Create PR from the Forked branch to the main Chef Repository master branch.
+* Create PR from the Forked branch to the main CHEFS Repository master branch.
 
 
 
@@ -51,7 +51,7 @@ git push
 ![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/7b95fc22-eafa-4294-aa13-205c3caf852c)
 
 
-* Create a fork of Chef's repository into the individual developer's Github. 
+* Create a fork of CHEFS repository into the individual developer's Github. 
 
 [Git Branching and Pull Request Workflow](https://bcdevex.atlassian.net/wiki/spaces/CCP/pages/963117057) 
 
@@ -81,7 +81,7 @@ git switch features
 
 git pull origin
 
-* Create PR from the feature branch to the main Chef Repository master branch.
+* Create PR from the feature branch to the main CHEFS Repository master branch.
 
 
 
@@ -93,7 +93,7 @@ git pull origin
 
 ![image](https://github.com/bcgov/common-hosted-form-service/assets/87393930/3782b91d-1f24-4970-9d15-66d56fdfe6d1)
 
-* Create a fork of Chef's repository into the individual developer's Github. 
+* Create a fork of CHEFS repository into the individual developer's Github. 
 
 [Git Branching and Pull Request Workflow](https://bcdevex.atlassian.net/wiki/spaces/CCP/pages/963117057) 
 
@@ -113,7 +113,7 @@ git commit -m "your commit message here"
 
 git push
 
-* Create PR from the feature branch to the main Chef Repository master branch.
+* Create PR from the feature branch to the main CHEFS Repository master branch.
 
 
 
