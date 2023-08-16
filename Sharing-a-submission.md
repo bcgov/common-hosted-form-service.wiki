@@ -1,9 +1,10 @@
 [Home](.) > [CHEFS Capabilities](CHEFS-Capabilities) > [Form Management](Form-Management) > **Sharing a submission**
 ***
+
 ![image](https://user-images.githubusercontent.com/87393930/235733786-f9b9ac58-08bc-42b7-8f9b-1028ee123451.png)
 
 
-This feature allows a group of people to fill in a submission. 
+This feature allows a group of people to fill in a submission.
 
 **On this page:**
 * [Enable submission sharing in the form settings](#Enable-submission-sharing-in-the-form-settings)
