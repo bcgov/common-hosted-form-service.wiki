@@ -1,5 +1,6 @@
-[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > [CHEFS Components](https://github.com/bcgov/common-hosted-form-service/wiki/CHEFS-Components) > [Custom Components](https://github.com/bcgov/common-hosted-form-service/wiki/Custom-components) > [**Styles**](https://github.com/bcgov/common-hosted-form-service/wiki/Styles)
+[Home](.) > [CHEFS Components](CHEFS-Components) > [Custom Components](Custom-components) > **Styles**
 ***
+
 ## Working Examples
 
 > Try a working example<br>
