@@ -1,4 +1,4 @@
-[Home](https://github.com/bcgov/common-hosted-form-service/wiki) > **About CHEFS**
+[Home](.) > **About CHEFS**
 ***
 ![img](https://user-images.githubusercontent.com/87393930/235485235-58ed057c-5b39-4bf0-a03d-e0dfcff841bd.png)
 
