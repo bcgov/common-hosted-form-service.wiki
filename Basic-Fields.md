@@ -1,4 +1,4 @@
-[Home](.) > [CHEFS Components](CHEFS-Components)  > [Form Builder Components](Form-Builder-Components) > **Basic Fields**
+[Home](.) > [CHEFS Components](CHEFS-Components) > [Form Builder Components](Form-Builder-Components) > **Basic Fields**
 ***
 
 | ![image](https://user-images.githubusercontent.com/87393930/233499716-8587992d-9cd3-4e8f-b842-29827ef10a96.png) | The basic fields in the Form Builder are commonly used in traditional web forms. You'll likely be familiar with these components if you've used a Form Builder before.  |
