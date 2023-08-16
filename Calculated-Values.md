@@ -18,7 +18,7 @@ Use the advanced field of the control you wish to populate with a calculated val
 
 **On the page:**
 * [Data](#data)
-* [Calculated Values](#Calculated-values) 
+* [Calculated Values](#calculated-values) 
 
 ## Data
 **[Back to top](#top)**
