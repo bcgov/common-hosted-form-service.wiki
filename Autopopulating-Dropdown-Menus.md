@@ -59,54 +59,8 @@ This example uses JSON data from a BCGov github repo called [Ministry Org Names]
 | Item Template       || ```<span>{{ item.sectorname }}</span>``` |   
 | Enable Static Search| your choice    | checked                  |   
 
-## Option 3 - Autopopulate a "Primary Sector" Text Field component based on the selected Ministry name  
-### Uses the selected value (a JSON object) of Option 1 as the source for your "select" component dropdown menu values  
 
-1. Drag on a new Select field from the Advanced Fields section
-2. Give it a label "Primary Sector"  
-3. On the Data tab use the following configuration for each of the required fields in the table below  
-
-| Configuration Field           | Comments               | Value to Enter or Select   |     
-| ----------------------------- | ---------------------- | -------------------------- |  
-| Redraw On                     |                        | Ministry                   |  
-| Clear Value When Hidden       |                        | checked                    |  
-| Calculated Value > JavaScript || ```value = data.ministry.sectors[0].sectorname;``` |   
-
-For all other values use the defaults.  
-If done correctly, selecting a value for Sector will auto populate the values of this select list drop-down.  
-**NOTE** THIS FEATURE MUST BE TESTED BY SAVING THE FORM AND LAUNCHING A PREVIEW  
-
-<details> 
-<summary> **TLDR** explanation of the Javascript code</summary>
-Ministry is the property value from the API tab of the field being referenced. 
-data.ministry contains a JSON object with the following  
-
-- ministry name  
-- ministry acronym  
-- a list of sectors that the ministry is part of for example:    
-
-```json  
-           {
-              "name": "Finance",
-              "acronym": "FIN",
-              "sectors": [
-                {
-                  "sectorname": "Governance Sector"
-                },
-                {
-                  "sectorname": "Economy Sector"                  
-                }
-              ]
-            }
-```  
-Items in the JSON data can referenced and assigned to the value of this field by one these three statements   
-
-Ministry Name: ```value = data.ministry.name;```  
-Ministry Acronym: ```value = data.ministry.acronym;```  
-Sector Name: ```value = data.ministry.sectors[0].sectorname;```   
-</details>  
-
-## Option 4 - Auto populate the values of a "Ministry" Select component based on the selected Sector name  
+## Option 3 - Auto populate the values of a "Ministry" Select component based on the selected Sector name  
 ### Uses the selected value (a JSON object) of Option 2 as the source for your "Text Field" component value   
 
 1. Drag on a new Text Field from the Advanced Fields section
@@ -121,7 +75,8 @@ Sector Name: ```value = data.ministry.sectors[0].sectorname;```
 | Item Template                  |clear this field|                            |   
 | Refresh Option On              |                | Sector                     |  
 | Clear Value On Refresh Options |                | checked                    |  
-| Enable Static Search           | your choice    | unchecked                  |   
+| Enable Static Search           | your choice    | unchecked                  |
+| Custom Default Value   | To automatically select first item in the prepopulated dropdown   |`value = instance.defaultDownloadedResources[0];`    |
 | Custom Values                  | javascript code| see below                  |  
 
 Custom Values JavaScript code  
