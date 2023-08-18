@@ -21,7 +21,8 @@ library: 'digital envelope routines',
 reason: 'unsupported',  
 code: 'ERR_OSSL_EVP_UNSUPPORTED'
 ```  
-> Possible resolution can be achieved by setting the env variable export NODE_OPTIONS=--openssl-legacy-provider.
+> Possible resolution can be achieved by setting the env variable in the developer's shell.    
+The command to run is  ``` export NODE_OPTIONS=--openssl-legacy-provider ```
 
 An IDIR account is required to access CHEFS. 
 
