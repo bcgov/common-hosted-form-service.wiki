@@ -124,6 +124,62 @@ Example for the Natural Resource Sector:
 The block of JavaScript fetches the full list of all sectors and ministries and uses the data.sector value to filter the list of values that it will display as the options in this Select component.   
 </details>
 
+## Option 4 - Auto populate the values of a "Primary Sector" Select component based on the selected Ministy name  
+### Uses the selected value (a JSON object) of Option 1 as the source for your "Select" component value   
+
+1. Drag on a new Select component from the Advanced Fields section
+2. Give it a label "Primary Sector"
+3. For the Placeholder, type ```To begin, first select a Ministry```
+4. On the Data tab use the following configuration for each of the required fields in the table below  
+
+| Configuration Field            | Comments       | Value to Enter or Select   |     
+| ------------------------------ | -------------- | -------------------------- |  
+| Data Source Type               |                | Custom                     |  
+| Storage Type                   |                | Autotype                   |   
+| Item Template                  |clear this field|                            |   
+| Refresh Option On              |                | Sector                     |  
+| Clear Value On Refresh Options |                | checked                    |  
+| Enable Static Search           | your choice    | unchecked                  |
+| Custom Default Value   | To automatically select first item in the prepopulated dropdown   |`value = instance.defaultDownloadedResources[0];`    |
+| Custom Values                  | javascript code| see below                  |  
+
+Custom Values JavaScript code  
+
+```javascript
+if (data.ministry !== "") {
+  values = Promise.resolve(
+    fetch('https://raw.githubusercontent.com/bcgov/ministry-org-names/main/organization-groups.json')
+      .then((response) => response.json())
+      .then((json) => {
+          return [json.items[0].organizations[5].ministries.filter(min => min.name === data.ministry)[0].sectors[0].sectorname];
+      })
+    );
+}
+```
+
+For all other values use the defaults.  
+If done correctly, selecting a value for Sector will autopopulate the values of this select list drop-down.   
+
+<details>
+<summary>**TLDR** Explanation of the **Custom Values** JavaScript</summary>     
+```data.sector``` contains the value that was selected for the question named "sector".   
+The value contains a JSON Object that consisting of the sectorname as well as a list of ministries.  
+
+Example for the Natural Resource Sector:  
+
+```json  
+"sectors": [
+    {
+     "sectorname": "Governance Sector"
+    },
+    {
+     "sectorname": "Economy Sector"
+     }
+   ] 
+```  
+The block of JavaScript fetches the full list of all sectors and ministries and uses the data.ministry value to filter the list of values that it will display as the options in this Select component.  
+</details>
+
 ### Conditional logic
 Show and hide form fields with [conditional logic](Conditional-forms-fields).
 In the provided example for this page we used a Simple Conditional for the "Secondary Sector" field which hides itself when "Primary Sector" has an empty value.  To express an empty value or a field that has nothing entered, just leave the "Has the value:" field blank.
