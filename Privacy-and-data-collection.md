@@ -25,5 +25,5 @@ To set your form responses to anonymous, open the "Manage Form" page and click "
 ## Data storage
 **[Back to top](#top)**
 
-The Office of the Chief Information Officer's (OCIO) [BCDevExchange](https://bcdevexchange.org/) hosts the data within Canada. The Information, Innovation and Technology Division (IIT) does not have access to view form submissions through the front end unless granted permission through the Team Management feature. Like other applications hosted with IIT, a developer or database administrator will have access to the data to maintain the database.
+The Office of the Chief Information Officer's (OCIO) [BCDevExchange](https://bcdevexchange.org/) hosts the data within Canada. The system admin team does not have any elevated permissions to view forms or form submissions through the frontend. Like other applications, a developer or database administrator will have access to the database passwords used to maintain the database. 
 
