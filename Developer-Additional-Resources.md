@@ -34,11 +34,11 @@ This can be accomplished as a more permanent solution by changing all the URL’
 
 Before running `docker compose`, you will need to start the Docker daemon.  
 ## Docker Desktop App  
-Most Linux distributions use `systemctl` to start services.  Use the command `sudo systemctl start docker` to run the Docker daemon.  
+Most Linux distributions use `systemctl` to start services.  Use the command `sudo systemctl start docker` to run the Docker daemon.  This command can be run in any folder using the command line program of your choice.
 If you are using the Docker desktop app, starting the application and then running `docker compose up` will also work. 
 
 ## MacOS Ventura
-Starting services in MacOS requires the `launchctl` command. Use the command `sudo launchctl start docker` to run the Docker daemon.  
+Starting services in MacOS requires the `launchctl` command. Use the command `sudo launchctl start docker` to run the Docker daemon.   This command can be run in any folder using the command line program of your choice.  
 If you are using MacOS Ventura and using launchctl or starting the docker daemon doesn't help with running docker compose up, then try the following:   
 1. Open Docker Desktop  
 2. go to Docker Engine  
