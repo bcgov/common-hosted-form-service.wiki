@@ -29,11 +29,11 @@ By default, the build files are set up to support the ‘Development’ Installa
 This can be accomplished as a more permanent solution by changing all the URL’s in `realm-export.json` from **https://dev.loginproxy.gov.bc.ca** to **https://test.loginproxy.gov.bc.ca**. If already built, this process will require you to delete the Docker containers and volumes, and rebuild CHEFS. 
 
 ***
-
 # Cannot Connect to the Docker Daemon
 **[Back to top](#top)**
 
 Before running `docker compose`, you will need to start the Docker daemon. Most Linux distributions use `systemctl` to start services and the macOS equivalent is `launchctl`. Use the command `sudo systemctl start docker` to run the Docker daemon (replace with `launchctl` for Mac). If you are using the Docker desktop app, starting the application and then running `docker compose up` will also work. 
+
 
 ***
 
