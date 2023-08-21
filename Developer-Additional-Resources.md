@@ -30,10 +30,21 @@ This can be accomplished as a more permanent solution by changing all the URL’
 
 ***
 # Cannot Connect to the Docker Daemon
-**[Back to top](#top)**
+**[Back to top](#top)**  
 
-Before running `docker compose`, you will need to start the Docker daemon. Most Linux distributions use `systemctl` to start services and the macOS equivalent is `launchctl`. Use the command `sudo systemctl start docker` to run the Docker daemon (replace with `launchctl` for Mac). If you are using the Docker desktop app, starting the application and then running `docker compose up` will also work. 
+Before running `docker compose`, you will need to start the Docker daemon.  
+## Docker Desktop App  
+Most Linux distributions use `systemctl` to start services.  Use the command `sudo systemctl start docker` to run the Docker daemon.  
+If you are using the Docker desktop app, starting the application and then running `docker compose up` will also work. 
 
+## MacOS Ventura
+Starting services in MacOS requires the `launchctl` command. Use the command `sudo launchctl start docker` to run the Docker daemon.  
+If you are using MacOS Ventura and using launchctl or starting the docker daemon doesn't help with running docker compose up, then try the following:   
+1. Open Docker Desktop  
+2. go to Docker Engine  
+3. Click on "Apply and Restart" (This will apply the json configurations)  
+
+> Source documentation for [Docker Engine](https://docs.docker.com/desktop/settings/mac/#docker-engine).
 
 ***
 
