@@ -21,7 +21,7 @@ Navigation ability can be added to your forms using the 'Tabs' component and pro
 
 ![nav3](https://user-images.githubusercontent.com/91633223/203415241-980110ae-4be5-4e5d-946a-93e15d1e84d5.png)
 
-**Step 2**: Add two 'Button' components that will switch the tabs back and forth. In this case, they are named 'Previous' and 'Next'.
+**Step 2**: Add two 'Button' components that will switch the tabs back and forth. In this case, they are named 'Previous' with an API name of 'previous', and 'Next' with an API name of 'next'.
 
 **Step 3**: Click on the Settings (gear) icon for each button, and select the 'Custom' option from the 'Action' dropdown in the 'Display' tab.
 
@@ -33,17 +33,25 @@ Navigation ability can be added to your forms using the 'Tabs' component and pro
 const tab = form.getComponent('tabs');
 const newIndex = tab.currentTab - 1;
 
+component.disabled = newIndex === 0;
+form.getComponent('next').component.disabled = false;
+
 tab.setTab(newIndex);
 window.scrollTo(0, 0);
 ```
 
 ![nav5](https://user-images.githubusercontent.com/91633223/203415546-b9e5223f-7c3e-44ef-a857-19fffc4baef0.png)
 
+and set the 'Previous' button to be disabled by default, since we always start on the first tab.
+
 **Step 5**: Similarly, add the following code to the 'Button Custom Logic' section for the 'Next' button.
 
 ```
 const tab = form.getComponent('tabs');
 const newIndex = tab.currentTab + 1;
+
+component.disabled = newIndex === tab.tabs.length - 1;
+form.getComponent('previous').component.disabled = false;
 
 tab.setTab(newIndex);
 window.scrollTo(0, 0);
@@ -55,6 +63,9 @@ If the buttons aren't working yet, then you probably have a different value for 
 ```
 const tab = form.getComponent('applicationSteps');
 const newIndex = tab.currentTab + 1;
+
+component.disabled = newIndex === tab.tabs.length - 1;
+form.getComponent('previous').component.disabled = false;
 
 tab.setTab(newIndex);
 window.scrollTo(0, 0);
