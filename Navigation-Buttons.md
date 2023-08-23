@@ -54,7 +54,7 @@ window.scrollTo(0, 0);
 If the buttons aren't working yet, then you probably have a different value for the name of your tab group. You can either change the code to match what you have named your tab group: e.g. if I name my tab group `applicationSteps` then the code for the next button would be 
 ```
 const tab = form.getComponent('applicationSteps');
-const newIndex = tab.currentTab;
+const newIndex = tab.currentTab + 1;
 
 tab.setTab(newIndex);
 window.scrollTo(0, 0);
