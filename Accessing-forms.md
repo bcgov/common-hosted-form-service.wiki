@@ -23,6 +23,7 @@ The public option gives anyone access to your from, whether inside or outside go
 Choose Public if you want to run an anonymous survey.
 
 Some of the limitations when choosing Public as your access level are:
+* The submitted cannot attach file uploads to their submission.
 * The submitter cannot save their submission to finish later.
 * The submitter cannot share their submission with others before they submit.
 
