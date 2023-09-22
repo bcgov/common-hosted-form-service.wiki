@@ -45,32 +45,12 @@ You will need this information about your form:
 * Scan the columns. Some nested data may need to be expanded further. Follow the same process to expand the data   
 ![excelPowerQuery10](https://github.com/bcgov/common-hosted-form-service/assets/25111805/0be5f675-cacc-4b9f-9692-c8af36f128b5)   
 ![excelPowerQuery11](https://github.com/bcgov/common-hosted-form-service/assets/25111805/5fdbee7e-73a8-401d-bed4-b20fe562d28d)  
-
-
-* Description automatically generated 
-* A screenshot of a computer screen
-
-* Description automatically generated 
-
 * Expanded data will be listed   
-![excelPowerQuery12](https://github.com/bcgov/common-hosted-form-service/assets/25111805/f9b1263a-951a-4585-9f99-625e903b3649)
-
-
-* Description automatically generated 
-
-* [Transform and/or Combine data](https://support.microsoft.com/en-us/office/about-power-query-in-excel-7104fbee-9e62-4cb9-a02e-5bfb1a6c536a) (optional, e.g. parse dates, format text, filter form version, etc) 
-
+![excelPowerQuery12](https://github.com/bcgov/common-hosted-form-service/assets/25111805/f9b1263a-951a-4585-9f99-625e903b3649)  
+* [Transform and/or Combine data](https://support.microsoft.com/en-us/office/about-power-query-in-excel-7104fbee-9e62-4cb9-a02e-5bfb1a6c536a) (optional, e.g. parse dates, format text, filter form version, etc)   
 * Close and Load the data 
-* A close and load icon
-
-* Description automatically generated 
-
-* Edit the query if needed 
-* A screenshot of a computer
-
-* Description automatically generated 
-
-* Refresh data on demand, or review Connection Properties to set a refresh schedule 
-* A screenshot of a computer
-
-* Description automatically generated
+![excelPowerQuery13](https://github.com/bcgov/common-hosted-form-service/assets/25111805/12fe1ccf-08a7-44c8-9ddd-841adfc8b109)  
+* Edit the query if needed   
+![excelPowerQuery14](https://github.com/bcgov/common-hosted-form-service/assets/25111805/c86e3498-673e-49b4-980e-bea143f7ee94)  
+* Refresh data on demand, or review Connection Properties to set a refresh schedule   
+![excelPowerQuery15](https://github.com/bcgov/common-hosted-form-service/assets/25111805/11733905-9530-4e89-9150-ec1124d12a1c)  
