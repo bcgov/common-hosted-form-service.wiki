@@ -1,4 +1,5 @@
-
+[Home](.) > [CHEFS Capabilities](CHEFS-Capabilities) > [Integrations](Integrations) > **Excel Power Query Integration**
+***
 
 ## Excel Integration 
 
