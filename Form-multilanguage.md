@@ -334,9 +334,9 @@ The languages translated were those with higher populations in BC. For the CHEFS
    | Korean (ko)                | Google & DeepL |  No              |
    | Punjabi (pa)               | Google & DeepL |  No              |
    | Portuguese (pt)            | Google & DeepL |  No              |
-   | Russian (ru)               | Google & DeepL |  No              |
+   | Russian (ru)               | Google & DeepL |  Yes             |
    | Filipino (tl)              | Google & DeepL |  No              |
-   | Ukrainian (uk)             | Google & DeepL |  No              |
+   | Ukrainian (uk)             | Google & DeepL |  Yes             |
    | Vietnamese (vi)            | Google & DeepL |  No              |
    | Simplified Chinese (zh)    | Google & DeepL |  No              |
    | Traditional Chinese (zhTW) | Google & DeepL |  No              |
