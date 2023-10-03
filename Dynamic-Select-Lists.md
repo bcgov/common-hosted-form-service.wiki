@@ -21,7 +21,105 @@ This example uses sample colour JSON data stored in an initial select list. A us
 
 Enter JSON data on the Data tab for the first select list. 
 * Data > Data Source Type: Raw JSON
-* Data > Item Type: `<span>{{ item.type }}</span>`<br>Use the appropriate JSON key. The example below uses `type`.<br>![](images/dynamic_json.png)
+* Data > Data Source Raw JSON:
+```json
+[
+  {
+    "type": "primary",
+    "colours": [
+      {
+        "code": {
+          "hex": "#000",
+          "rgba": [
+            255,
+            255,
+            255,
+            1
+          ]
+        },
+        "type": "primary",
+        "colour": "black",
+        "category": "hue"
+      },
+      {
+        "code": {
+          "hex": "#FFF",
+          "rgba": [
+            0,
+            0,
+            0,
+            1
+          ]
+        },
+        "colour": "white",
+        "category": "value"
+      },
+      {
+        "code": {
+          "hex": "#FF0",
+          "rgba": [
+            255,
+            0,
+            0,
+            1
+          ]
+        },
+        "type": "primary",
+        "colour": "red",
+        "category": "hue"
+      },
+      {
+        "code": {
+          "hex": "#00F",
+          "rgba": [
+            0,
+            0,
+            255,
+            1
+          ]
+        },
+        "type": "primary",
+        "colour": "blue",
+        "category": "hue"
+      },
+      {
+        "code": {
+          "hex": "#FF0",
+          "rgba": [
+            255,
+            255,
+            0,
+            1
+          ]
+        },
+        "type": "primary",
+        "colour": "yellow",
+        "category": "hue"
+      }
+    ]
+  },
+  {
+    "type": "secondary",
+    "colours": [
+      {
+        "code": {
+          "hex": "#0F0",
+          "rgba": [
+            0,
+            255,
+            0,
+            1
+          ]
+        },
+        "type": "secondary",
+        "colour": "green",
+        "category": "hue"
+      }
+    ]
+  }
+]
+```
+* Data > Item Type: `<span>{{ item.type }}</span>`
 * API > Property Name: `colourType`
 * If done correctly, the preview window will show the JSON data in the select list drop-down.
 
@@ -29,7 +127,8 @@ Enter JSON data on the Data tab for the first select list.
 With the first select list working, you can now start on the dynamic list. Choosing primary or secondary from the first select list will send all colours of that type to the second select list.
 
 * Data > Data Source Type: Custom 
-* Data > Custom Values: `values = (JSON.parse(JSON.stringify(data.colourType.colours)));`<br>Because we are using JSON data, the object needs to be put into a string and then parsed.
+* Data > Custom Values: `values = data.colourType.colours;`
+* Data > Item Type: `<span>{{ item.colour }}</span>`
 * API > Property Name: `colourChoice`
 * The form must be saved and previewed to see the dynamic list work.
 
@@ -38,10 +137,10 @@ Now that someone filling out the form has selected a colour, we can display the 
 
 * Create a new Text Field
 * Display > Disabled: Checked
-* Data > Calculated Value: `value = data.colourChoice.colour || "undefined";`
+* Data > Calculated Value: `value = data.colourChoice.colour || 'undefined';`
 
 Use JavaScript to format data, for example the rgba array can be joined with commas:
-* Data > Calculated Value: `value = data.colourChoice.code.rgba.join() || "undefined";`
+* Data > Calculated Value: `value = data.colourChoice.code.rgba.join() || 'undefined';`
 
 ### Conditional logic
 Show and hide form fields with [conditional logic](Conditional-forms-fields).
