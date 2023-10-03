@@ -5,7 +5,7 @@
 
 The Security Threat and Risk Assessment's (STRA) Statement of Acceptable Risks (SoAR) describes how the security of CHEFS is to be maintained. The following procedures are used to stay in compliance with the SoAR.
 
-## Assessment: Vulnerability Management
+## Dependabot
 
 The section "Assessment", subsection "Vulnerability Management" states:
 
@@ -21,11 +21,32 @@ CHEFS is on a two week sprint schedule, and this review happens before every spr
 
 Update the log at the end of this page to show that this step has been completed.
 
-During sprint planning arrange for the new JIRA items to be included in the sprint.
+During sprint planning arrange for the new JIRA item to be included in the sprint.
+
+## OWASP Zap Scan
+
+The section "Findings and Conclusion" states:
+
+> The CHEFS Team has remediated all medium vulnerabilities identified in OWASP ZAP scan conducted by NRS. Also, they have added the OWASP ZAP tool into the CHEFS development pipeline.
+
+Although the ZAP scan vulnerabilities were remediated, the scan results must be monitored for new vulnerabilities.
+
+CHEFS is on a two week sprint schedule, and this review happens before every sprint planning meeting. In the `common-hosted-form-service` GitHub repository open the `Issue` called `ZAP Full Scan Report`. At the bottom of the issue follow the link to retrieve the `zap_scan` artifact. Create a JIRA item in the Backlog for new alerts using the template:
+
+- Type: _Task_
+- Title: _OWASP ZAP Scan Vulnerability **<VULNERABILITY_NAME>**_
+- Description:<br>_The OWASP Zap Scan process has identified a **<VULNERABILITY_RISK_LEVEL>** risk level vulnerability:_<br>
+  \> _**<VULNERABILITY_DESCRIPTION>**_<br>
+  _To satisfy the requirements outlined in the Security Threat and Risk Assessment's (STRA) Statement of Acceptable Risks (SoAR), this vulnerability must be remediated._
+- Epic Link: _CHEFS DevOps_
+
+Update the log at the end of this page to show that this step has been completed.
+
+During sprint planning arrange for the new JIRA item to be included in the sprint.
 
 ## Log
 
 <!-- NOTE: The log is in reverse order by date (newest at top) -->
-|Date|Vulnerability Management|
-|---|---|
-|2023-10-12|<!-- &check; -->|
+|Date|Dependabot|OWASP Zap Scan|
+|---|---|--|
+|2023-10-12|<!-- &check; -->|<!-- &check; -->|
