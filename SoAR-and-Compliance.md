@@ -1,3 +1,6 @@
+[Home](.) > [About CHEFS](About-CHEFS) > **SoAR and Compliance**
+***
+
 # SoAR and Compliance Procedures
 
 The Security Threat and Risk Assessment's (STRA) Statement of Acceptable Risks (SoAR) describes how the security of CHEFS is to be maintained. The following procedures are used to stay in compliance with the SoAR.
