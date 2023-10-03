@@ -5,6 +5,23 @@
 
 The Security Threat and Risk Assessment's (STRA) Statement of Acceptable Risks (SoAR) describes how the security of CHEFS is to be maintained. The following procedures are used to stay in compliance with the SoAR.
 
+## Advanced Cluster Security (ACS)
+
+The section "Assessment", subsection "Vulnerability Management" states:
+
+> Advanced Cluster Security (ACS) is used by the CHEFS Team to identify, prioritize, and address security risks and vulnerabilities in the CHEFS application, including images, pods, and configurations.
+
+CHEFS is on a two week sprint schedule, and this review happens before every sprint planning meeting. In [Red Hat ACS](https://acs.developer.gov.bc.ca) ensure that the top item in the `Images most at risk` has a JIRA item created for it. If not, create a JIRA item in the Backlog using the template:
+
+- Type: _Task_
+- Title: _ACS Image most at risk: **<IMAGE_NAME>**_
+- Description:<br>_The Red Hat Advanced Cluster Security (ACS) application has identified the image **<IMAGE_NAME>** as being most at risk. To satisfy the requirements outlined in the Security Threat and Risk Assessment's (STRA) Statement of Acceptable Risks (SoAR), this image must be updated to resolve fixable vulnerabilities (or mitigated in some other way, if updating the image is not possible)._
+- Epic Link: _CHEFS DevOps_
+
+Update the log at the end of this page to show that this step has been completed.
+
+During sprint planning arrange for the new JIRA item to be included in the sprint.
+
 ## Dependabot
 
 The section "Assessment", subsection "Vulnerability Management" states:
@@ -47,6 +64,6 @@ During sprint planning arrange for the new JIRA item to be included in the sprin
 ## Log
 
 <!-- NOTE: The log is in reverse order by date (newest at top) -->
-|Date|Dependabot|OWASP Zap Scan|
-|---|---|--|
-|2023-10-12|<!-- &check; -->|<!-- &check; -->|
+|Date|ACS|Dependabot|OWASP Zap Scan|
+|---|---|---|--|
+|2023-10-12|<!-- &check; -->|<!-- &check; -->|<!-- &check; -->|
