@@ -17,6 +17,14 @@ CHEFS is on a two week sprint schedule, and this review happens every second spr
 - The `RoleBindings` in the OpenShift `-tools`, `-dev`, `-test`, and `-prod` environments of the `a12c97` and `a191b5` namespaces must only be for current `User` and `ServiceAccount` subjects
 - The SSO environments `dev`, `test`, and `prod` must only contain current users in the groups `Realm Administrator`, `Realm Viewer`, and `operations-team`
 - The SSO CSS app in the `My Teams` tab must only contain current users in the `CoCo Team`
+<!--
+#### TODO:
+- revoke access to GH service account
+- api.gov.bc.ca
+- Discord?
+- Confluence/JIRA
+- S3
+-->
 
 Update the log at the end of this page to show that this step has been completed.
 
