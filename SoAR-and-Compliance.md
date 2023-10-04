@@ -69,7 +69,7 @@ The section "Findings and Conclusion" states:
 
 > The CHEFS Team has remediated all medium vulnerabilities identified in OWASP ZAP scan conducted by NRS. Also, they have added the OWASP ZAP tool into the CHEFS development pipeline.
 
-Although the ZAP scan vulnerabilities were remediated, the scan results must be monitored for new vulnerabilities.
+The ZAP scan vulnerabilities were remediated, and the GitHub Actions now run the scans with every build. Manual steps are needed to check the scan results to see if new vulnerabilities exist.
 
 CHEFS is on a two week sprint schedule, and this review happens before every sprint planning meeting. In the `common-hosted-form-service` GitHub repository open the `Issue` called `ZAP Full Scan Report`. At the bottom of the issue follow the link to retrieve the `zap_scan` artifact. Create a JIRA item in the Backlog for new alerts using the template:
 
