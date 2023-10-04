@@ -9,7 +9,7 @@ The OpenShift Container Platform offers a Kibana interface for viewing that prev
 
 #### Application Problems:
 
-`kubernetes.namespace_labels.environment:prod AND kubernetes.container_name.raw:app AND level:/warn|error/`
+`kubernetes.namespace_labels.environment:prod AND kubernetes.container_name.raw:app AND level:/error|warn/`
 
 #### Database Problems:
 
