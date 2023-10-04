@@ -7,6 +7,10 @@ The OpenShift Container Platform offers a Kibana interface for viewing the previ
 
 `kubernetes.namespace_labels.environment:prod AND kubernetes.container_name.raw:app AND message:"\"statusCode\":500"`
 
+#### All Problems:
+
+`kubernetes.namespace_labels.environment:prod AND level:/error|warn/`
+
 #### Application Problems:
 
 `kubernetes.namespace_labels.environment:prod AND kubernetes.container_name.raw:app AND level:/error|warn/`
