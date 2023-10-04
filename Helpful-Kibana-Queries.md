@@ -1,7 +1,7 @@
 [Home](.) > [Developer](Developer) > [Deployment](Deployment) > **Helpful Kibana Queries**
 ***
 
-The OpenShift Container Platform offers a Kibana interface for viewing that previous week of logs. Some helpful queries are:
+The OpenShift Container Platform offers a Kibana interface for viewing the previous week of logs. Some helpful queries are:
 
 #### Application 500 Errors:
 
