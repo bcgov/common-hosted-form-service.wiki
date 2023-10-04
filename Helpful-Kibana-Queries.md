@@ -14,5 +14,3 @@ The OpenShift Container Platform offers a Kibana interface for viewing that prev
 #### Database Problems:
 
 `kubernetes.namespace_labels.environment:prod AND kubernetes.container_name.raw:postgresql AND level:/error|warn/`
-
-**[Back to top](#top)**
