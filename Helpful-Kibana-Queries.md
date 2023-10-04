@@ -1,4 +1,4 @@
-[Home](.) > [Developer](Developer) > [Deployment](Deployment) > **Helpful Kibana Queries**
+[Home](.) > [Developer](Developer) > [DevOps](DevOps) > **Helpful Kibana Queries**
 ***
 
 The OpenShift Container Platform offers a Kibana interface for viewing the previous week of logs. Some helpful queries are:
