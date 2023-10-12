@@ -7,7 +7,7 @@ The Security Threat and Risk Assessment's (STRA) Statement of Acceptable Risks (
 
 ## Access Review
 
-The section "Assessment", subsection "Access Control" states:
+The SoAR section "Assessment", subsection "Access Control" states:
 
 > Access reviews are done regularly every month to ensure accounts are removed when no longer required.
 
@@ -30,16 +30,16 @@ Update the log at the end of this page to show that this step has been completed
 
 ## Advanced Cluster Security (ACS)
 
-The section "Assessment", subsection "Vulnerability Management" states:
+The SoAR section "Assessment", subsection "Vulnerability Management" states:
 
 > Advanced Cluster Security (ACS) is used by the CHEFS Team to identify, prioritize, and address security risks and vulnerabilities in the CHEFS application, including images, pods, and configurations.
 
 CHEFS is on a two week sprint schedule, and this review happens before every sprint planning meeting. In [Red Hat ACS](https://acs.developer.gov.bc.ca) ensure that the top item in the `Images most at risk` has a JIRA item created for it. If not, create a JIRA item in the Backlog using the template:
 
-- Type: _Task_
-- Title: _ACS Image most at risk: **<IMAGE_NAME>**_
-- Description:<br>_The Red Hat Advanced Cluster Security (ACS) application has identified the image **<IMAGE_NAME>** as being most at risk. To satisfy the requirements outlined in the Security Threat and Risk Assessment's (STRA) Statement of Acceptable Risks (SoAR), this image must be updated to resolve fixable vulnerabilities (or mitigated in some other way, if updating the image is not possible)._
-- Epic Link: _CHEFS DevOps_
+- _Type_: Task
+- _Title_: ACS Image most at risk: **<IMAGE_NAME>**
+- _Description_:<br>The Red Hat Advanced Cluster Security (ACS) application has identified the image **<IMAGE_NAME>** as being most at risk. To satisfy the requirements outlined in the Security Threat and Risk Assessment's (STRA) Statement of Acceptable Risks (SoAR), this image must be updated to resolve fixable vulnerabilities (or mitigated in some other way, if updating the image is not possible).
+- _Epic Link_: CHEFS DevOps
 
 Update the log at the end of this page to show that this step has been completed.
 
@@ -47,17 +47,17 @@ During sprint planning arrange for the new JIRA item to be included in the sprin
 
 ## Dependabot
 
-The section "Assessment", subsection "Vulnerability Management" states:
+The SoAR section "Assessment", subsection "Vulnerability Management" states:
 
 > GitHub’s Dependabot is enabled for enforced for security alerts. Dependency package security audits are done periodically for the main CHEFS image which is updated regularly.
 
 CHEFS is on a two week sprint schedule, and this review happens before every sprint planning meeting. In the `common-hosted-form-service` GitHub repository check the `Security` > `Dependabot` alerts. Create a JIRA item in the Backlog for new alerts using the template:
 
-- Type: _Task_
-- Title: _Dependabot Vulnerability Alert for **<PACKAGE_NAME>**_
-- Description:<br>_The GitHub Dependabot process has created an alert for the **<PACKAGE_NAME>** dependency. To satisfy the requirements outlined in the Security Threat and Risk Assessment's (STRA) Statement of Acceptable Risks (SoAR), this vulnerability must be handled by updating the package version (or mitigated in some other way, if updating the package is not possible).<br>
-  ht<workaround>tps://gi</workaround>thub.com/bcgov/common-hosted-form-service/security/dependabot/**<DEPENDABOT_ID>**_
-- Epic Link: _CHEFS DevOps_
+- _Type_: Task
+- _Title_: Dependabot Vulnerability Alert for **<PACKAGE_NAME>** in **<MANIFEST_DIR>**
+- _Description_:<br>The GitHub Dependabot process has created an alert for the **<PACKAGE_NAME>** dependency. To satisfy the requirements outlined in the Security Threat and Risk Assessment's (STRA) Statement of Acceptable Risks (SoAR), this vulnerability must be handled by updating the package version (or mitigated in some other way, if updating the package is not possible).<br>
+  ht<workaround>tps://gi</workaround>thub.com/bcgov/common-hosted-form-service/security/dependabot/**<DEPENDABOT_ID>**
+- _Epic Link_: CHEFS DevOps
 
 Update the log at the end of this page to show that this step has been completed.
 
@@ -65,7 +65,7 @@ During sprint planning arrange for the new JIRA item to be included in the sprin
 
 ## OWASP Zap Scan
 
-The section "Findings and Conclusion" states:
+The SoAR section "Findings and Conclusion" states:
 
 > The CHEFS Team has remediated all medium vulnerabilities identified in OWASP ZAP scan conducted by NRS. Also, they have added the OWASP ZAP tool into the CHEFS development pipeline.
 
@@ -73,12 +73,12 @@ The ZAP scan vulnerabilities were remediated, and the GitHub Actions now run the
 
 CHEFS is on a two week sprint schedule, and this review happens before every sprint planning meeting. In the `common-hosted-form-service` GitHub repository open the `Issue` called `ZAP Full Scan Report`. At the bottom of the issue follow the link to retrieve the `zap_scan` artifact. Create a JIRA item in the Backlog for new alerts using the template:
 
-- Type: _Task_
-- Title: _OWASP ZAP Scan Vulnerability **<VULNERABILITY_NAME>**_
-- Description:<br>_The OWASP Zap Scan process has identified a **<VULNERABILITY_RISK_LEVEL>** risk level vulnerability:_<br>
-  \> _**<VULNERABILITY_DESCRIPTION>**_<br>
-  _To satisfy the requirements outlined in the Security Threat and Risk Assessment's (STRA) Statement of Acceptable Risks (SoAR), this vulnerability must be remediated._
-- Epic Link: _CHEFS DevOps_
+- _Type_: Task
+- _Title_: OWASP ZAP Scan Vulnerability **<VULNERABILITY_NAME>**
+- _Description_:<br>The OWASP Zap Scan process has identified a **<VULNERABILITY_RISK_LEVEL>** risk level vulnerability:<br>
+  \> **<VULNERABILITY_DESCRIPTION>**<br>
+  To satisfy the requirements outlined in the Security Threat and Risk Assessment's (STRA) Statement of Acceptable Risks (SoAR), this vulnerability must be remediated.
+- _Epic Link_: CHEFS DevOps
 
 Update the log at the end of this page to show that this step has been completed.
 
@@ -89,4 +89,4 @@ During sprint planning arrange for the new JIRA item to be included in the sprin
 <!-- NOTE: The log is in reverse order by date (newest at top) -->
 |Date|Access Review|ACS|Dependabot|OWASP Zap Scan|
 |---|---|---|---|---|
-|2023-10-12|<!-- &check; -->|<!-- &check; -->|<!-- &check; -->|<!-- &check; -->|
+|2023-10-12|&check;|&check;|&check;|Wait for Vue3|
