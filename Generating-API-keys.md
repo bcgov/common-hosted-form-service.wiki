@@ -7,6 +7,7 @@ Connect your 3rd party applications with CHEFS to give it access to any of your 
 **On this page:**
 * [How to generate and regenerate an API key](Generating-API-Keys#how-to-generate-and-regenerate-an-api-key)
 * [How to make a call to the CHEFS API](Generating-API-Keys#how-to-make-a-call-to-the-chefs-api)
+* [Managing API Keys](Managing-API-Keys)
 
 
 ## How to generate and regenerate an API key
