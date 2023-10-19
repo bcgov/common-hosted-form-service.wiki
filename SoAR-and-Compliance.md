@@ -15,6 +15,7 @@ CHEFS is on a two week sprint schedule, and this review happens every second spr
 
 - The `Collaborators` in the GitHub repo must only be current developers, and must not have more than `Write` access
 - The `RoleBindings` in the OpenShift `-tools`, `-dev`, `-test`, and `-prod` environments of the `a12c97` and `a191b5` namespaces must only be for current `User` and `ServiceAccount` subjects
+- The `SysdigTeam` in the OpenShift `a12c97-tools` and `a191b5-tools` namespaces must only be for current team users
 - The SSO environments `dev`, `test`, and `prod` must only contain current users in the groups `Realm Administrator`, `Realm Viewer`, and `operations-team`
 - The SSO CSS app in the `My Teams` tab must only contain current users in the `CoCo Team`
 <!--
