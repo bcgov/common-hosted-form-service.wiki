@@ -13,7 +13,8 @@
 - [Autopopulating Select field Dropdown Menus (experimental)](Autopopulating-Dropdown-Menus)
 - [Dynamic Select Lists (experimental)](Dynamic-Select-Lists)  
 - [Calculating values with Dates (experimental)](Calculating-values-with-Dates)  
-- [Custom Default Value (experimental)](Custom-Default-Value)  
+- [Custom Default Value (experimental)](Custom-Default-Value)
+- [Custom Validation](Custom-Validation)  
 
 ## Look and Feel
 - [Tooltip for Text Images Component (experimental)](Tooltip-for-Text-Images-Component)  
