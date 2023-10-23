@@ -13,6 +13,8 @@ if (!val.isValid() || val.format('YYYY') === '0000') {
   valid = 'Please, enter the valid date'
 }
 ```
+![Common Hosted Forms Service 2023-10-23 15-53-26](https://github.com/bcgov/common-hosted-form-service/assets/127142437/843b7c48-bf15-40a1-ac2d-8f3a842fb65c)
+
 This way we validate if user enter incorrect `Day` for example `e2, -2, +2` or leaves `Year` box empty
 
 
