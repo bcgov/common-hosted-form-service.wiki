@@ -61,7 +61,7 @@ Bug Fixes
 
 
 <details>
-  <summary><strong>v1.4.0 - New Sidebar, Features and Bug Fixes></summary>
+  <summary><strong>v1.4.0 - New Sidebar, Features and Bug Fixes</strong></summary>
   
  * [x] Improved documentation and tutorials
 * [x] Form Administrators are notified on status updates on forms AND can add an optional comment to submitter
@@ -120,7 +120,7 @@ Documentation
 
 
 <details>
-  <summary><strong>v1.1.0 - Drafts, Invitations, and Edit support></summary>
+  <summary><strong>v1.1.0 - Drafts, Invitations, and Edit support</strong></summary>
   
   User Improvements
 
