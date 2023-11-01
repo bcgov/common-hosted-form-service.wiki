@@ -51,6 +51,18 @@ You need to edit the Patroni configuration, which is fun because Patroni uses a 
     1. ```sh
        chmod 700 $EDITOR
        ```
-1. Run `patronictl edit-config` and add `shared_preload_libraries: pg_stat_statements` under `parameters`. This changes the file `/home/postgres/pgdata/pgroot/data/patroni.dynamic.json`, and then updates `/home/postgres/pgdata/pgroot/data/postgresql.conf`
-1. Delete the editor: `rm $EDITOR`
-1. Run `patronictl restart` 
+1. Now's the time to use the fancy Patroni editing:
+   ```sh
+   patronictl edit-config
+   ```
+1. Add `shared_preload_libraries: pg_stat_statements` under `parameters` (keep them in order - we love alphabetizing things!). Save the file and choose `Y` to apply the changes. This will update `/home/postgres/pgdata/pgroot/data/patroni.dynamic.json`, and then updates `/home/postgres/pgdata/pgroot/data/postgresql.conf`
+1. Delete the editor:
+   ```sh
+   rm $EDITOR
+   ```
+1. Restart Patroni - this does not restart the pods, there is no outage:
+   ```sh
+   patronictl restart master
+   ``` 
+
+Done! `pg_stat_statements` can now be used to find long-running queries.
