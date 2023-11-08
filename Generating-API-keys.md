@@ -49,7 +49,7 @@ You can only make requests to the endpoints that have a BasicAuth Authorization 
 
 The CHEFS API uses "Rate Limiting" to, as the name suggests, limit the rate at which the API will accept calls. This is to prevent malfunctioning code from accidentally overloading the API and affecting other users.
 
-As an example:
+Below is a simplified example:
 
 **Request #1**: when the API is called it returns two rate limiting HTTP headers:
 ```
@@ -95,9 +95,6 @@ These correspond to:
 
 Once the remaining 13 seconds in the window elapse, the counter is reset to 20 and API calls will again succeed.
 
-
-
-
-
+The example above is simplified, but in the real world there are always multiple containers that run the API. The count of requests is (currently) not shared between containers. In other words, if the limit is 60 requests and there are two containers running, then worst case is 60 requests per minute, best case is 120 per minute, and probably it will be close to - but under - 120. 
 
 **[Back to top](#top)**
