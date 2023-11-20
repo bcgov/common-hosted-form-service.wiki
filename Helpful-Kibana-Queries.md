@@ -25,17 +25,17 @@ kubernetes.namespace_labels.environment:prod AND kubernetes.container_name.raw:a
 #### All Problems:
 
 ```
-kubernetes.namespace_labels.environment:prod AND level:/error|warn/
+kubernetes.namespace_labels.environment:prod AND (message:"\"level\":\"error\"" OR message:"\"level\":\"warn\"")
 ```
 
 #### Application Problems:
 
 ```
-kubernetes.namespace_labels.environment:prod AND kubernetes.container_name.raw:app AND level:/error|warn/
+kubernetes.namespace_labels.environment:prod AND kubernetes.container_name.raw:app AND (message:"\"level\":\"error\"" OR message:"\"level\":\"warn\"")
 ```
 
 #### Database Problems:
 
 ```
-kubernetes.namespace_labels.environment:prod AND kubernetes.container_name.raw:postgresql AND level:/error|warn/
+kubernetes.namespace_labels.environment:prod AND kubernetes.container_name.raw:postgresql AND (message:"\"level\":\"error\"" OR message:"\"level\":\"warn\"")
 ```
