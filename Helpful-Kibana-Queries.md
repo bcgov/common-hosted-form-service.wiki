@@ -24,14 +24,10 @@ kubernetes.namespace_labels.environment:prod AND kubernetes.container_name.raw:a
 
 #### All Problems:
 
-```
-kubernetes.namespace_labels.environment:prod AND (message:"\"level\":\"error\"" OR message:"\"level\":\"warn\"")
-```
-
-#### Application Problems:
+This is complicated a bit due to there being files with "error" in the name. Perhaps there's a simpler query that uses a regex?
 
 ```
-kubernetes.namespace_labels.environment:prod AND kubernetes.container_name.raw:app AND (message:"\"level\":\"error\"" OR message:"\"level\":\"warn\"")
+kubernetes.namespace_labels.environment:prod AND /error|warn/ AND NOT message:"/app/assets/error" AND NOT message:"/app/js/error" AND NOT message:"/app/css/error" AND NOT message:"/app/error"
 ```
 
 #### Database Problems:
