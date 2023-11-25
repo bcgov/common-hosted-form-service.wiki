@@ -19,4 +19,8 @@ The Common Hosted Form Service (CHEFS) is an open source product built as part o
 It is your responsibility to comply with Privacy laws governing the collection, use and disclosure of personally identifiable information.
 Access to this form designer tool does not inherently grant permission to collect, use or disclose any personally identifiable information.
 It is your responsibility to obtain consent to collect information as required by law.
-Before publishing or distributing your form you are required to discuss the intention of the form with your Ministry Privacy Officer  and to complete assessments as required.   
+Before publishing or distributing your form you are required to discuss the intention of the form with your Ministry Privacy Officer and to complete assessments as required.   
+
+## Requesting a copy of the CHEFS Privacy Impact Assessment (PIA)  
+Privacy Impact Assessment can be requested by contacting Corporate Privacy Office in the Ministry of Citizens' Services (CPIAADMIN CITZ:EX).  
+They are the one who hold the official copies.  When they get your request, they may ask us to approve the sharing of it.  
