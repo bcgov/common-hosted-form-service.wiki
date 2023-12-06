@@ -14,7 +14,7 @@ The SoAR section "Assessment", subsection "Access Control" states:
 CHEFS is on a two week sprint schedule, and this review happens every second sprint before the sprint planning meeting. Check the following access controls and remove stale user accounts:
 
 - The `Collaborators` in the GitHub repo must only be current developers, and contractors must not have more than `Write` access
-- The `Test` and `Prod` Environments in GitHub have Required reviewers in the protection rules that must only be current users
+- The `test` and `prod` Environments in GitHub have `Required reviewers` in the protection rules that must only be current users
 - The `RoleBindings` in the OpenShift `-tools`, `-dev`, `-test`, and `-prod` environments of the `a12c97` and `a191b5` namespaces must only be for current `User` and `ServiceAccount` subjects
 - SysDig access must only be for current team users (`oc -n a12c97-tools get sysdig-team a12c97-sysdigteam -o yaml`)
 - The SSO environments `dev`, `test`, and `prod` must only contain current users in the groups `Realm Administrator`, `Realm Viewer`, and `operations-team`
