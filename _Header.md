@@ -1,0 +1,1 @@
+The documentation on this Wiki is no longer being updated. For the most up to date documentation, please visit: https://dev.developer.gov.bc.ca/docs/default/component/chefs-techdocs
