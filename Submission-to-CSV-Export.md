@@ -1,3 +1,5 @@
+_This documentation is no longer being updated. For the most up to date information please visit our [techdocs](https://dev.developer.gov.bc.ca/docs/default/component/chefs-techdocs)_
+
 **Note:** Nested grids (Components) such as Edit Grid, Data Grid, Container, etc., in your form will be converted to rows of data in submissions. 
 
 Template 1: When exporting your submission to CSV and you want these rows to be extracted (flattened) into multi rows in CSV, use this template. This template will backfill empty spaces in each row. See the video below:

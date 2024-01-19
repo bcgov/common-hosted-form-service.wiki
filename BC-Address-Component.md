@@ -1,3 +1,5 @@
+_This documentation is no longer being updated. For the most up to date information please visit our [techdocs](https://dev.developer.gov.bc.ca/docs/default/component/chefs-techdocs)_
+
 The BC Address component is a form.io custom component that autocompletes and suggests a list of BC addresses as users type into the field. 
 
 ## How it works

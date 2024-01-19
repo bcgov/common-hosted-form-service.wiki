@@ -1,3 +1,5 @@
+_This documentation is no longer being updated. For the most up to date information please visit our [techdocs](https://dev.developer.gov.bc.ca/docs/default/component/chefs-techdocs)_
+
 ## What is CHEFS?
 
 The Common Hosted Form Service (CHEFS) is Web-based application for creating Web forms and managing the data you collect.

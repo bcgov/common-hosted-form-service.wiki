@@ -1,3 +1,5 @@
+_This documentation is no longer being updated. For the most up to date information please visit our [techdocs](https://dev.developer.gov.bc.ca/docs/default/component/chefs-techdocs)_
+
 Learn more about some of your options for accessing and managing data through CHEFS
 
 * [Populating a form design with External Data](https://github.com/bcgov/common-hosted-form-service/wiki/Populating-a-form-design-with-External-Data)

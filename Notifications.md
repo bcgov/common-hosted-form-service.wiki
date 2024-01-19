@@ -1,3 +1,5 @@
+_This documentation is no longer being updated. For the most up to date information please visit our [techdocs](https://dev.developer.gov.bc.ca/docs/default/component/chefs-techdocs)_
+
 On this page:
 * [Sending form submission to an email](#Sending-form-submissions-to-an-email)
 * [Enabling email notifications](#enabling-email-notifications)

@@ -1,3 +1,5 @@
+_This documentation is no longer being updated. For the most up to date information please visit our [techdocs](https://dev.developer.gov.bc.ca/docs/default/component/chefs-techdocs)_
+
   - [Quick Start Guide](Quick-Start-Guide) - learn how to create a basic form
   - [Using the Menu Bar](Side-Menu-Buttons) - how to use the side menu buttons in the form designer
   - [Printing from a browser](Printing-from-a-browser) - options for printing your form results

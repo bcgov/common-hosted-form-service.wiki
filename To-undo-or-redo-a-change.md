@@ -1,3 +1,5 @@
+_This documentation is no longer being updated. For the most up to date information please visit our [techdocs](https://dev.developer.gov.bc.ca/docs/default/component/chefs-techdocs)_
+
 When creating or updating an existing form, mistakes happen. You can use the **Undo** or **Redo** feature to correct an error.
 
 To start using the **Undo** or **Redo** feature:

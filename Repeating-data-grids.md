@@ -1,3 +1,5 @@
+_This documentation is no longer being updated. For the most up to date information please visit our [techdocs](https://dev.developer.gov.bc.ca/docs/default/component/chefs-techdocs)_
+
 You can create multiple rows of data to create a set of Data points.
 Use the Data Grid Component in the Form Builder to start creating new rows.
 

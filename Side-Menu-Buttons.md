@@ -1,3 +1,5 @@
+_This documentation is no longer being updated. For the most up to date information please visit our [techdocs](https://dev.developer.gov.bc.ca/docs/default/component/chefs-techdocs)_
+
 CHEFS features a new enhanced sidebar to simplify the form design process. Users may now navigate to the top and bottom of the form, preview, manage, and publish the form directly from the sidebar. 
 
 ![side1](https://user-images.githubusercontent.com/91633223/203614803-4c51febd-b4bf-43b7-b453-0eb8639e1404.png)

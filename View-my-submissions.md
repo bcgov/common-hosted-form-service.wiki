@@ -1,3 +1,5 @@
+_This documentation is no longer being updated. For the most up to date information please visit our [techdocs](https://dev.developer.gov.bc.ca/docs/default/component/chefs-techdocs)_
+
 When viewing the submissions for a form, you can view the submissions that you submitted with your own account. This can be done by clicking on the checkbox for show my submissions when you're on the form submissions page.
 
 When you're on a form, click here to view submissions:

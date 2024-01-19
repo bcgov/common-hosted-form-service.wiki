@@ -1,3 +1,5 @@
+_This documentation is no longer being updated. For the most up to date information please visit our [techdocs](https://dev.developer.gov.bc.ca/docs/default/component/chefs-techdocs)_
+
 
 ![Group 1754](https://user-images.githubusercontent.com/87393930/234978702-c87971c7-f510-41ec-b2c7-b99f0595d009.png)
 

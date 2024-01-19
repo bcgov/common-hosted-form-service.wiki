@@ -1,3 +1,5 @@
+_This documentation is no longer being updated. For the most up to date information please visit our [techdocs](https://dev.developer.gov.bc.ca/docs/default/component/chefs-techdocs)_
+
 # Submission State Management
 
 This page outlines the general submission state workflow that the CHEFS application supports. It is  mainly intended for a technical audience, and for people who want to have a better understanding of how the system works.
