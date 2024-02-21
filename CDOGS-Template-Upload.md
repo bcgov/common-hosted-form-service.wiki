@@ -1,4 +1,4 @@
-_This documentation is no longer being updated. For the most up to date information please visit our [techdocs](https://dev.developer.gov.bc.ca/docs/default/component/chefs-techdocs)_
+_This documentation is no longer being updated. For the most up to date information please visit our [techdocs](https://mvp.developer.gov.bc.ca/docs/default/component/chefs-techdocs)_
 
 Provide your own CDOGS template so you can download a submission with custom formatting, and in a file type of your choice. 
 
