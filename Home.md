@@ -1,4 +1,4 @@
-_This documentation is no longer being updated. For the most up to date information please visit our [techdocs](https://mvp.developer.gov.bc.ca/docs/default/component/chefs-techdocs)_
+_This documentation is no longer being updated. For the most up to date information please visit our [techdocs](https://mvp.developer.gov.bc.ca/docs/default/component/chefs-techdocs?utm_source=chefs-wiki&utm_medium=web&utm_campaign=retirement-notice-chefs)_
 
 ![Group 1779](https://user-images.githubusercontent.com/87393930/236351586-971a7801-a96d-4925-b3a8-b119fb4d7aff.png)
 

@@ -1,4 +1,4 @@
-_This documentation is no longer being updated. For the most up to date information please visit our [techdocs](https://mvp.developer.gov.bc.ca/docs/default/component/chefs-techdocs)_
+_This documentation is no longer being updated. For the most up to date information please visit our [techdocs](https://mvp.developer.gov.bc.ca/docs/default/component/chefs-techdocs?utm_source=chefs-wiki&utm_medium=web&utm_campaign=retirement-notice-chefs)_
 
 Follow this guide if you want to learn how to quickly get started building forms.  You will require an IDIR attached to a valid email address to connect.
 
