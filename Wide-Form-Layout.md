@@ -1,3 +1,5 @@
+_This documentation is no longer being updated. For the most up to date information please visit our [techdocs](https://mvp.developer.gov.bc.ca/docs/default/component/chefs-techdocs?utm_source=chefs-wiki&utm_medium=web&utm_campaign=retirement-notice-chefs)_
+
 This feature adds the ability to toggle a wider layout, enhancing readability in larger forms. Select 'Wide Form Layout' from the 'Form Functionality' settings to enable this feature when creating a new form. 
 
 ![Screenshot 2024-03-26 at 12 00 14 PM](https://github.com/bcgov/common-hosted-form-service/assets/91633223/c3ab9936-9bdc-4cc2-9015-4e73573dcf93)
