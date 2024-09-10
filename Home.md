@@ -1,4 +1,6 @@
-_This documentation is no longer being updated. For the most up to date information please visit our [techdocs](https://developer.gov.bc.ca/docs/default/component/chefs-techdocs?utm_source=chefs-wiki&utm_medium=web&utm_campaign=retirement-notice-chefs)_
+_This documentation is being maintained in a new location. [https://github.com/bcgov/common-hosted-form-service-techdocs](https://github.com/bcgov/common-hosted-form-service-techdocs)_  
+
+The documentation in that new "techdocs" repository is published to the [BC Government Developer Experience website](https://developer.gov.bc.ca/docs/default/component/chefs-techdocs?utm_source=chefs-wiki&utm_medium=web&utm_campaign=retirement-notice-chefs).
 
 
 ## Contact Us
